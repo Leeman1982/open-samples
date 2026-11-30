@@ -1,0 +1,8 @@
+build/
+cmake-build-*/
+render-out/
+.vs/
+.idea/
+*.user
+# the repo root ignores *.zip; the groove archive is real content
+!Content/grooves.zip

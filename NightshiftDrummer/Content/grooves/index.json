@@ -1,0 +1,9253 @@
+{
+ "version": 1,
+ "ppq": 480,
+ "styles": [
+  {
+   "id": "grunge",
+   "name": "GRUNGE",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "count": 35
+  },
+  {
+   "id": "altrock",
+   "name": "ALT ROCK",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "count": 33
+  },
+  {
+   "id": "indie",
+   "name": "INDIE ROCK",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "count": 33
+  },
+  {
+   "id": "postpunk",
+   "name": "POST-PUNK",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "count": 33
+  },
+  {
+   "id": "punk",
+   "name": "PUNK",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "count": 33
+  },
+  {
+   "id": "garage",
+   "name": "GARAGE",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "count": 33
+  },
+  {
+   "id": "surf",
+   "name": "SURF",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "count": 33
+  },
+  {
+   "id": "dreampop",
+   "name": "DREAM POP",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "count": 33
+  },
+  {
+   "id": "shoegaze",
+   "name": "SHOEGAZE",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "count": 33
+  },
+  {
+   "id": "psych",
+   "name": "PSYCH ROCK",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "count": 33
+  },
+  {
+   "id": "stoner",
+   "name": "STONER / DOOM",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "count": 33
+  },
+  {
+   "id": "motorik",
+   "name": "MOTORIK",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "count": 33
+  },
+  {
+   "id": "dancepunk",
+   "name": "DANCE PUNK",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "count": 33
+  },
+  {
+   "id": "funkrock",
+   "name": "FUNK ROCK",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "count": 33
+  },
+  {
+   "id": "math78",
+   "name": "MATH ROCK 7/8",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "count": 33
+  },
+  {
+   "id": "math54",
+   "name": "MATH ROCK 5/4",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "count": 33
+  },
+  {
+   "id": "ballad68",
+   "name": "6/8 BALLAD",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "count": 33
+  },
+  {
+   "id": "shuffle",
+   "name": "SHUFFLE ROCK",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "count": 33
+  },
+  {
+   "id": "hardcore",
+   "name": "HARDCORE",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "count": 33
+  },
+  {
+   "id": "slowcore",
+   "name": "SLOWCORE",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "count": 33
+  },
+  {
+   "id": "noiserock",
+   "name": "NOISE ROCK",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "count": 33
+  }
+ ],
+ "grooves": [
+  {
+   "style": "grunge",
+   "section": "INTRO",
+   "name": "INTRO A",
+   "file": "01_grunge/01_intro_a.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "01_grunge/02_intro_count_in.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "01_grunge/03_intro_toms.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "01_grunge/04_intro_build.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "01_grunge/05_verse_a.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "01_grunge/06_verse_a_var.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "01_grunge/07_verse_a_fill.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "grunge",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "01_grunge/08_verse_b.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "01_grunge/09_verse_b_var.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "01_grunge/10_verse_b_fill.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "grunge",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "01_grunge/11_verse_c.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "01_grunge/12_verse_c_var.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "01_grunge/13_verse_c_fill.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "grunge",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "01_grunge/14_verse_xstick.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "01_grunge/15_pre_build.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "01_grunge/16_pre_toms.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "01_grunge/17_chorus_a.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "01_grunge/18_chorus_a_var.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "01_grunge/19_chorus_a_fill.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "grunge",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "01_grunge/20_chorus_b.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "01_grunge/21_chorus_b_var.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "01_grunge/22_chorus_b_fill.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "grunge",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "01_grunge/23_chorus_c.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "01_grunge/24_chorus_c_var.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "01_grunge/25_chorus_c_fill.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "grunge",
+   "section": "BRIDGE",
+   "name": "BRIDGE A",
+   "file": "01_grunge/26_bridge_a.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "01_grunge/27_bridge_half_time.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "01_grunge/28_bridge_toms.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "01_grunge/29_fill_snare_1b.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "grunge",
+   "section": "FILL",
+   "name": "FILL DOWN 2B",
+   "file": "01_grunge/30_fill_down_2b.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "grunge",
+   "section": "FILL",
+   "name": "FILL DOWN BAR",
+   "file": "01_grunge/31_fill_down_bar.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "grunge",
+   "section": "FILL",
+   "name": "FILL FLAM BAR",
+   "file": "01_grunge/32_fill_flam_bar.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "grunge",
+   "section": "FILL",
+   "name": "FILL TRIPLET BAR",
+   "file": "01_grunge/33_fill_triplet_bar.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "grunge",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "01_grunge/34_end_hit.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "grunge",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "01_grunge/35_end_roll.mid",
+   "bpm": 92,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "02_alt_rock/01_intro_count_in.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "02_alt_rock/02_intro_toms.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "02_alt_rock/03_intro_build.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "02_alt_rock/04_verse_a.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "02_alt_rock/05_verse_a_var.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "02_alt_rock/06_verse_a_fill.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "altrock",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "02_alt_rock/07_verse_b.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "02_alt_rock/08_verse_b_var.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "02_alt_rock/09_verse_b_fill.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "altrock",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "02_alt_rock/10_verse_c.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "02_alt_rock/11_verse_c_var.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "02_alt_rock/12_verse_c_fill.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "altrock",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "02_alt_rock/13_verse_xstick.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "02_alt_rock/14_pre_build.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "02_alt_rock/15_pre_toms.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "02_alt_rock/16_chorus_a.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "02_alt_rock/17_chorus_a_var.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "02_alt_rock/18_chorus_a_fill.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "altrock",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "02_alt_rock/19_chorus_b.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "02_alt_rock/20_chorus_b_var.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "02_alt_rock/21_chorus_b_fill.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "altrock",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "02_alt_rock/22_chorus_c.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "02_alt_rock/23_chorus_c_var.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "02_alt_rock/24_chorus_c_fill.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "altrock",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "02_alt_rock/25_bridge_half_time.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "02_alt_rock/26_bridge_toms.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "02_alt_rock/27_fill_snare_1b.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "altrock",
+   "section": "FILL",
+   "name": "FILL DOWN 2B",
+   "file": "02_alt_rock/28_fill_down_2b.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "altrock",
+   "section": "FILL",
+   "name": "FILL DOWN BAR",
+   "file": "02_alt_rock/29_fill_down_bar.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "altrock",
+   "section": "FILL",
+   "name": "FILL LINEAR BAR",
+   "file": "02_alt_rock/30_fill_linear_bar.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "altrock",
+   "section": "FILL",
+   "name": "FILL TRIPLET BAR",
+   "file": "02_alt_rock/31_fill_triplet_bar.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "altrock",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "02_alt_rock/32_end_hit.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "altrock",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "02_alt_rock/33_end_roll.mid",
+   "bpm": 118,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "03_indie_rock/01_intro_count_in.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "03_indie_rock/02_intro_toms.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "03_indie_rock/03_intro_build.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "03_indie_rock/04_verse_a.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "03_indie_rock/05_verse_a_var.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "03_indie_rock/06_verse_a_fill.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "indie",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "03_indie_rock/07_verse_b.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "03_indie_rock/08_verse_b_var.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "03_indie_rock/09_verse_b_fill.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "indie",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "03_indie_rock/10_verse_c.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "03_indie_rock/11_verse_c_var.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "03_indie_rock/12_verse_c_fill.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "indie",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "03_indie_rock/13_verse_xstick.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "03_indie_rock/14_pre_build.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "03_indie_rock/15_pre_toms.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "03_indie_rock/16_chorus_a.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "03_indie_rock/17_chorus_a_var.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "03_indie_rock/18_chorus_a_fill.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "indie",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "03_indie_rock/19_chorus_b.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "03_indie_rock/20_chorus_b_var.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "03_indie_rock/21_chorus_b_fill.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "indie",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "03_indie_rock/22_chorus_c.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "03_indie_rock/23_chorus_c_var.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "03_indie_rock/24_chorus_c_fill.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "indie",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "03_indie_rock/25_bridge_half_time.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "03_indie_rock/26_bridge_toms.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "03_indie_rock/27_fill_snare_1b.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "indie",
+   "section": "FILL",
+   "name": "FILL SNARE 2B",
+   "file": "03_indie_rock/28_fill_snare_2b.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "indie",
+   "section": "FILL",
+   "name": "FILL SNARE BAR",
+   "file": "03_indie_rock/29_fill_snare_bar.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "indie",
+   "section": "FILL",
+   "name": "FILL UNISON BAR",
+   "file": "03_indie_rock/30_fill_unison_bar.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "indie",
+   "section": "FILL",
+   "name": "FILL TRIPLET BAR",
+   "file": "03_indie_rock/31_fill_triplet_bar.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "indie",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "03_indie_rock/32_end_hit.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "indie",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "03_indie_rock/33_end_roll.mid",
+   "bpm": 126,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "04_post_punk/01_intro_count_in.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "04_post_punk/02_intro_toms.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "04_post_punk/03_intro_build.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "04_post_punk/04_verse_a.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "04_post_punk/05_verse_a_var.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "04_post_punk/06_verse_a_fill.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "postpunk",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "04_post_punk/07_verse_b.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "04_post_punk/08_verse_b_var.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "04_post_punk/09_verse_b_fill.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "postpunk",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "04_post_punk/10_verse_c.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "04_post_punk/11_verse_c_var.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "04_post_punk/12_verse_c_fill.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "postpunk",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "04_post_punk/13_verse_xstick.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "04_post_punk/14_pre_build.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "04_post_punk/15_pre_toms.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "04_post_punk/16_chorus_a.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "04_post_punk/17_chorus_a_var.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "04_post_punk/18_chorus_a_fill.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "postpunk",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "04_post_punk/19_chorus_b.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "04_post_punk/20_chorus_b_var.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "04_post_punk/21_chorus_b_fill.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "postpunk",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "04_post_punk/22_chorus_c.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "04_post_punk/23_chorus_c_var.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "04_post_punk/24_chorus_c_fill.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "postpunk",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "04_post_punk/25_bridge_half_time.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "04_post_punk/26_bridge_toms.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "04_post_punk/27_fill_snare_1b.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "postpunk",
+   "section": "FILL",
+   "name": "FILL TRIBAL 2B",
+   "file": "04_post_punk/28_fill_tribal_2b.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "postpunk",
+   "section": "FILL",
+   "name": "FILL TRIBAL BAR",
+   "file": "04_post_punk/29_fill_tribal_bar.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "postpunk",
+   "section": "FILL",
+   "name": "FILL DOWN BAR",
+   "file": "04_post_punk/30_fill_down_bar.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "postpunk",
+   "section": "FILL",
+   "name": "FILL TRIPLET BAR",
+   "file": "04_post_punk/31_fill_triplet_bar.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "postpunk",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "04_post_punk/32_end_hit.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "postpunk",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "04_post_punk/33_end_roll.mid",
+   "bpm": 148,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "05_punk/01_intro_count_in.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "05_punk/02_intro_toms.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "05_punk/03_intro_build.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "05_punk/04_verse_a.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "05_punk/05_verse_a_var.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "05_punk/06_verse_a_fill.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "punk",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "05_punk/07_verse_b.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "05_punk/08_verse_b_var.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "05_punk/09_verse_b_fill.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "punk",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "05_punk/10_verse_c.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "05_punk/11_verse_c_var.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "05_punk/12_verse_c_fill.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "punk",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "05_punk/13_verse_xstick.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "05_punk/14_pre_build.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "05_punk/15_pre_toms.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "05_punk/16_chorus_a.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "05_punk/17_chorus_a_var.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "05_punk/18_chorus_a_fill.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "punk",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "05_punk/19_chorus_b.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "05_punk/20_chorus_b_var.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "05_punk/21_chorus_b_fill.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "punk",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "05_punk/22_chorus_c.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "05_punk/23_chorus_c_var.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "05_punk/24_chorus_c_fill.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "punk",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "05_punk/25_bridge_half_time.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "05_punk/26_bridge_toms.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "05_punk/27_fill_snare_1b.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "punk",
+   "section": "FILL",
+   "name": "FILL UNISON 2B",
+   "file": "05_punk/28_fill_unison_2b.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "punk",
+   "section": "FILL",
+   "name": "FILL UNISON BAR",
+   "file": "05_punk/29_fill_unison_bar.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "punk",
+   "section": "FILL",
+   "name": "FILL SNARE BAR",
+   "file": "05_punk/30_fill_snare_bar.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "punk",
+   "section": "FILL",
+   "name": "FILL TRIPLET BAR",
+   "file": "05_punk/31_fill_triplet_bar.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "punk",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "05_punk/32_end_hit.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "punk",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "05_punk/33_end_roll.mid",
+   "bpm": 182,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "06_garage/01_intro_count_in.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "06_garage/02_intro_toms.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "06_garage/03_intro_build.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "06_garage/04_verse_a.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "06_garage/05_verse_a_var.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "06_garage/06_verse_a_fill.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "garage",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "06_garage/07_verse_b.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "06_garage/08_verse_b_var.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "06_garage/09_verse_b_fill.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "garage",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "06_garage/10_verse_c.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "06_garage/11_verse_c_var.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "06_garage/12_verse_c_fill.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "garage",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "06_garage/13_verse_xstick.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "06_garage/14_pre_build.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "06_garage/15_pre_toms.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "06_garage/16_chorus_a.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "06_garage/17_chorus_a_var.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "06_garage/18_chorus_a_fill.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "garage",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "06_garage/19_chorus_b.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "06_garage/20_chorus_b_var.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "06_garage/21_chorus_b_fill.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "garage",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "06_garage/22_chorus_c.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "06_garage/23_chorus_c_var.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "06_garage/24_chorus_c_fill.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "garage",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "06_garage/25_bridge_half_time.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "06_garage/26_bridge_toms.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "06_garage/27_fill_snare_1b.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "garage",
+   "section": "FILL",
+   "name": "FILL DOWN 2B",
+   "file": "06_garage/28_fill_down_2b.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "garage",
+   "section": "FILL",
+   "name": "FILL DOWN BAR",
+   "file": "06_garage/29_fill_down_bar.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "garage",
+   "section": "FILL",
+   "name": "FILL SNARE BAR",
+   "file": "06_garage/30_fill_snare_bar.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "garage",
+   "section": "FILL",
+   "name": "FILL TRIPLET BAR",
+   "file": "06_garage/31_fill_triplet_bar.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "garage",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "06_garage/32_end_hit.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "garage",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "06_garage/33_end_roll.mid",
+   "bpm": 138,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "07_surf/01_intro_count_in.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "07_surf/02_intro_toms.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "07_surf/03_intro_build.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "07_surf/04_verse_a.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "07_surf/05_verse_a_var.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "07_surf/06_verse_a_fill.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "surf",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "07_surf/07_verse_b.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "07_surf/08_verse_b_var.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "07_surf/09_verse_b_fill.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "surf",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "07_surf/10_verse_c.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "07_surf/11_verse_c_var.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "07_surf/12_verse_c_fill.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "surf",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "07_surf/13_verse_xstick.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "07_surf/14_pre_build.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "07_surf/15_pre_toms.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "07_surf/16_chorus_a.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "07_surf/17_chorus_a_var.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "07_surf/18_chorus_a_fill.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "surf",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "07_surf/19_chorus_b.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "07_surf/20_chorus_b_var.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "07_surf/21_chorus_b_fill.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "surf",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "07_surf/22_chorus_c.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "07_surf/23_chorus_c_var.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "07_surf/24_chorus_c_fill.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "surf",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "07_surf/25_bridge_half_time.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "07_surf/26_bridge_toms.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "07_surf/27_fill_snare_1b.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "surf",
+   "section": "FILL",
+   "name": "FILL TRIBAL 2B",
+   "file": "07_surf/28_fill_tribal_2b.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "surf",
+   "section": "FILL",
+   "name": "FILL TRIBAL BAR",
+   "file": "07_surf/29_fill_tribal_bar.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "surf",
+   "section": "FILL",
+   "name": "FILL SNARE BAR",
+   "file": "07_surf/30_fill_snare_bar.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "surf",
+   "section": "FILL",
+   "name": "FILL TRIPLET BAR",
+   "file": "07_surf/31_fill_triplet_bar.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "surf",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "07_surf/32_end_hit.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "surf",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "07_surf/33_end_roll.mid",
+   "bpm": 160,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "08_dream_pop/01_intro_count_in.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "08_dream_pop/02_intro_toms.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "08_dream_pop/03_intro_build.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "08_dream_pop/04_verse_a.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "08_dream_pop/05_verse_a_var.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "08_dream_pop/06_verse_a_fill.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "dreampop",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "08_dream_pop/07_verse_b.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "08_dream_pop/08_verse_b_var.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "08_dream_pop/09_verse_b_fill.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "dreampop",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "08_dream_pop/10_verse_c.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "08_dream_pop/11_verse_c_var.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "08_dream_pop/12_verse_c_fill.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "dreampop",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "08_dream_pop/13_verse_xstick.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "08_dream_pop/14_pre_build.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "08_dream_pop/15_pre_toms.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "08_dream_pop/16_chorus_a.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "08_dream_pop/17_chorus_a_var.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "08_dream_pop/18_chorus_a_fill.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "dreampop",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "08_dream_pop/19_chorus_b.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "08_dream_pop/20_chorus_b_var.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "08_dream_pop/21_chorus_b_fill.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "dreampop",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "08_dream_pop/22_chorus_c.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "08_dream_pop/23_chorus_c_var.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "08_dream_pop/24_chorus_c_fill.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "dreampop",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "08_dream_pop/25_bridge_half_time.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "08_dream_pop/26_bridge_toms.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "08_dream_pop/27_fill_snare_1b.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "dreampop",
+   "section": "FILL",
+   "name": "FILL TRIPLET 2B",
+   "file": "08_dream_pop/28_fill_triplet_2b.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "dreampop",
+   "section": "FILL",
+   "name": "FILL TRIPLET BAR",
+   "file": "08_dream_pop/29_fill_triplet_bar.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "dreampop",
+   "section": "FILL",
+   "name": "FILL DOWN BAR",
+   "file": "08_dream_pop/30_fill_down_bar.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "dreampop",
+   "section": "FILL",
+   "name": "FILL LINEAR BAR",
+   "file": "08_dream_pop/31_fill_linear_bar.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "dreampop",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "08_dream_pop/32_end_hit.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dreampop",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "08_dream_pop/33_end_roll.mid",
+   "bpm": 84,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "09_shoegaze/01_intro_count_in.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "09_shoegaze/02_intro_toms.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "09_shoegaze/03_intro_build.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "09_shoegaze/04_verse_a.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "09_shoegaze/05_verse_a_var.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "09_shoegaze/06_verse_a_fill.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "09_shoegaze/07_verse_b.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "09_shoegaze/08_verse_b_var.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "09_shoegaze/09_verse_b_fill.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "09_shoegaze/10_verse_c.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "09_shoegaze/11_verse_c_var.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "09_shoegaze/12_verse_c_fill.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "09_shoegaze/13_verse_xstick.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "09_shoegaze/14_pre_build.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "09_shoegaze/15_pre_toms.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "09_shoegaze/16_chorus_a.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "09_shoegaze/17_chorus_a_var.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "09_shoegaze/18_chorus_a_fill.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "09_shoegaze/19_chorus_b.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "09_shoegaze/20_chorus_b_var.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "09_shoegaze/21_chorus_b_fill.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "09_shoegaze/22_chorus_c.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "09_shoegaze/23_chorus_c_var.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "09_shoegaze/24_chorus_c_fill.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "09_shoegaze/25_bridge_half_time.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "09_shoegaze/26_bridge_toms.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "09_shoegaze/27_fill_snare_1b.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "FILL",
+   "name": "FILL DOWN 2B",
+   "file": "09_shoegaze/28_fill_down_2b.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "FILL",
+   "name": "FILL DOWN BAR",
+   "file": "09_shoegaze/29_fill_down_bar.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "FILL",
+   "name": "FILL UNISON BAR",
+   "file": "09_shoegaze/30_fill_unison_bar.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "FILL",
+   "name": "FILL TRIPLET BAR",
+   "file": "09_shoegaze/31_fill_triplet_bar.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "09_shoegaze/32_end_hit.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shoegaze",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "09_shoegaze/33_end_roll.mid",
+   "bpm": 104,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "10_psych_rock/01_intro_count_in.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "10_psych_rock/02_intro_toms.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "10_psych_rock/03_intro_build.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "10_psych_rock/04_verse_a.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "10_psych_rock/05_verse_a_var.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "10_psych_rock/06_verse_a_fill.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "psych",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "10_psych_rock/07_verse_b.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "10_psych_rock/08_verse_b_var.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "10_psych_rock/09_verse_b_fill.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "psych",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "10_psych_rock/10_verse_c.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "10_psych_rock/11_verse_c_var.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "10_psych_rock/12_verse_c_fill.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "psych",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "10_psych_rock/13_verse_xstick.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "10_psych_rock/14_pre_build.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "10_psych_rock/15_pre_toms.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "10_psych_rock/16_chorus_a.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "10_psych_rock/17_chorus_a_var.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "10_psych_rock/18_chorus_a_fill.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "psych",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "10_psych_rock/19_chorus_b.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "10_psych_rock/20_chorus_b_var.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "10_psych_rock/21_chorus_b_fill.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "psych",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "10_psych_rock/22_chorus_c.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "10_psych_rock/23_chorus_c_var.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "10_psych_rock/24_chorus_c_fill.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "psych",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "10_psych_rock/25_bridge_half_time.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "10_psych_rock/26_bridge_toms.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "10_psych_rock/27_fill_snare_1b.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "psych",
+   "section": "FILL",
+   "name": "FILL TRIPLET 2B",
+   "file": "10_psych_rock/28_fill_triplet_2b.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "psych",
+   "section": "FILL",
+   "name": "FILL TRIPLET BAR",
+   "file": "10_psych_rock/29_fill_triplet_bar.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "psych",
+   "section": "FILL",
+   "name": "FILL LINEAR BAR",
+   "file": "10_psych_rock/30_fill_linear_bar.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "psych",
+   "section": "FILL",
+   "name": "FILL DOWN BAR",
+   "file": "10_psych_rock/31_fill_down_bar.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "psych",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "10_psych_rock/32_end_hit.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "psych",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "10_psych_rock/33_end_roll.mid",
+   "bpm": 112,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "11_stoner_doom/01_intro_count_in.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "11_stoner_doom/02_intro_toms.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "11_stoner_doom/03_intro_build.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "11_stoner_doom/04_verse_a.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "11_stoner_doom/05_verse_a_var.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "11_stoner_doom/06_verse_a_fill.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "stoner",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "11_stoner_doom/07_verse_b.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "11_stoner_doom/08_verse_b_var.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "11_stoner_doom/09_verse_b_fill.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "stoner",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "11_stoner_doom/10_verse_c.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "11_stoner_doom/11_verse_c_var.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "11_stoner_doom/12_verse_c_fill.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "stoner",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "11_stoner_doom/13_verse_xstick.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "11_stoner_doom/14_pre_build.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "11_stoner_doom/15_pre_toms.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "11_stoner_doom/16_chorus_a.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "11_stoner_doom/17_chorus_a_var.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "11_stoner_doom/18_chorus_a_fill.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "stoner",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "11_stoner_doom/19_chorus_b.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "11_stoner_doom/20_chorus_b_var.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "11_stoner_doom/21_chorus_b_fill.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "stoner",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "11_stoner_doom/22_chorus_c.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "11_stoner_doom/23_chorus_c_var.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "11_stoner_doom/24_chorus_c_fill.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "stoner",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "11_stoner_doom/25_bridge_half_time.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "11_stoner_doom/26_bridge_toms.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "11_stoner_doom/27_fill_snare_1b.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "stoner",
+   "section": "FILL",
+   "name": "FILL FLAM 2B",
+   "file": "11_stoner_doom/28_fill_flam_2b.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "stoner",
+   "section": "FILL",
+   "name": "FILL FLAM BAR",
+   "file": "11_stoner_doom/29_fill_flam_bar.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "stoner",
+   "section": "FILL",
+   "name": "FILL TRIPLET BAR",
+   "file": "11_stoner_doom/30_fill_triplet_bar.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "stoner",
+   "section": "FILL",
+   "name": "FILL DOWN BAR",
+   "file": "11_stoner_doom/31_fill_down_bar.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "stoner",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "11_stoner_doom/32_end_hit.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "stoner",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "11_stoner_doom/33_end_roll.mid",
+   "bpm": 72,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "12_motorik/01_intro_count_in.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "12_motorik/02_intro_toms.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "12_motorik/03_intro_build.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "12_motorik/04_verse_a.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "12_motorik/05_verse_a_var.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "12_motorik/06_verse_a_fill.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "motorik",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "12_motorik/07_verse_b.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "12_motorik/08_verse_b_var.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "12_motorik/09_verse_b_fill.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "motorik",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "12_motorik/10_verse_c.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "12_motorik/11_verse_c_var.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "12_motorik/12_verse_c_fill.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "motorik",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "12_motorik/13_verse_xstick.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "12_motorik/14_pre_build.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "12_motorik/15_pre_toms.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "12_motorik/16_chorus_a.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "12_motorik/17_chorus_a_var.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "12_motorik/18_chorus_a_fill.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "motorik",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "12_motorik/19_chorus_b.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "12_motorik/20_chorus_b_var.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "12_motorik/21_chorus_b_fill.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "motorik",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "12_motorik/22_chorus_c.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "12_motorik/23_chorus_c_var.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "12_motorik/24_chorus_c_fill.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "motorik",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "12_motorik/25_bridge_half_time.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "12_motorik/26_bridge_toms.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "12_motorik/27_fill_snare_1b.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "motorik",
+   "section": "FILL",
+   "name": "FILL SNARE 2B",
+   "file": "12_motorik/28_fill_snare_2b.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "motorik",
+   "section": "FILL",
+   "name": "FILL SNARE BAR",
+   "file": "12_motorik/29_fill_snare_bar.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "motorik",
+   "section": "FILL",
+   "name": "FILL DOWN BAR",
+   "file": "12_motorik/30_fill_down_bar.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "motorik",
+   "section": "FILL",
+   "name": "FILL TRIPLET BAR",
+   "file": "12_motorik/31_fill_triplet_bar.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "motorik",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "12_motorik/32_end_hit.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "motorik",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "12_motorik/33_end_roll.mid",
+   "bpm": 136,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "13_dance_punk/01_intro_count_in.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "13_dance_punk/02_intro_toms.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "13_dance_punk/03_intro_build.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "13_dance_punk/04_verse_a.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "13_dance_punk/05_verse_a_var.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "13_dance_punk/06_verse_a_fill.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "13_dance_punk/07_verse_b.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "13_dance_punk/08_verse_b_var.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "13_dance_punk/09_verse_b_fill.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "13_dance_punk/10_verse_c.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "13_dance_punk/11_verse_c_var.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "13_dance_punk/12_verse_c_fill.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "13_dance_punk/13_verse_xstick.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "13_dance_punk/14_pre_build.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "13_dance_punk/15_pre_toms.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "13_dance_punk/16_chorus_a.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "13_dance_punk/17_chorus_a_var.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "13_dance_punk/18_chorus_a_fill.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "13_dance_punk/19_chorus_b.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "13_dance_punk/20_chorus_b_var.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "13_dance_punk/21_chorus_b_fill.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "13_dance_punk/22_chorus_c.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "13_dance_punk/23_chorus_c_var.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "13_dance_punk/24_chorus_c_fill.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "13_dance_punk/25_bridge_half_time.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "13_dance_punk/26_bridge_toms.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "13_dance_punk/27_fill_snare_1b.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "FILL",
+   "name": "FILL SNARE 2B",
+   "file": "13_dance_punk/28_fill_snare_2b.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "FILL",
+   "name": "FILL SNARE BAR",
+   "file": "13_dance_punk/29_fill_snare_bar.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "FILL",
+   "name": "FILL UNISON BAR",
+   "file": "13_dance_punk/30_fill_unison_bar.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "FILL",
+   "name": "FILL TRIPLET BAR",
+   "file": "13_dance_punk/31_fill_triplet_bar.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "13_dance_punk/32_end_hit.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "dancepunk",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "13_dance_punk/33_end_roll.mid",
+   "bpm": 124,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "14_funk_rock/01_intro_count_in.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "14_funk_rock/02_intro_toms.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "14_funk_rock/03_intro_build.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "14_funk_rock/04_verse_a.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "14_funk_rock/05_verse_a_var.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "14_funk_rock/06_verse_a_fill.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "funkrock",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "14_funk_rock/07_verse_b.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "14_funk_rock/08_verse_b_var.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "14_funk_rock/09_verse_b_fill.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "funkrock",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "14_funk_rock/10_verse_c.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "14_funk_rock/11_verse_c_var.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "14_funk_rock/12_verse_c_fill.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "funkrock",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "14_funk_rock/13_verse_xstick.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "14_funk_rock/14_pre_build.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "14_funk_rock/15_pre_toms.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "14_funk_rock/16_chorus_a.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "14_funk_rock/17_chorus_a_var.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "14_funk_rock/18_chorus_a_fill.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "funkrock",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "14_funk_rock/19_chorus_b.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "14_funk_rock/20_chorus_b_var.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "14_funk_rock/21_chorus_b_fill.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "funkrock",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "14_funk_rock/22_chorus_c.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "14_funk_rock/23_chorus_c_var.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "14_funk_rock/24_chorus_c_fill.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "funkrock",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "14_funk_rock/25_bridge_half_time.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "14_funk_rock/26_bridge_toms.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "14_funk_rock/27_fill_snare_1b.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "funkrock",
+   "section": "FILL",
+   "name": "FILL LINEAR 2B",
+   "file": "14_funk_rock/28_fill_linear_2b.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "funkrock",
+   "section": "FILL",
+   "name": "FILL LINEAR BAR",
+   "file": "14_funk_rock/29_fill_linear_bar.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "funkrock",
+   "section": "FILL",
+   "name": "FILL DRAG BAR",
+   "file": "14_funk_rock/30_fill_drag_bar.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "funkrock",
+   "section": "FILL",
+   "name": "FILL TRIPLET BAR",
+   "file": "14_funk_rock/31_fill_triplet_bar.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "funkrock",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "14_funk_rock/32_end_hit.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "funkrock",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "14_funk_rock/33_end_roll.mid",
+   "bpm": 100,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "math78",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "15_math_rock_7_8/01_intro_count_in.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "15_math_rock_7_8/02_intro_toms.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "15_math_rock_7_8/03_intro_build.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "15_math_rock_7_8/04_verse_a.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "15_math_rock_7_8/05_verse_a_var.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "15_math_rock_7_8/06_verse_a_fill.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 4,
+   "len_qn": 14.0
+  },
+  {
+   "style": "math78",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "15_math_rock_7_8/07_verse_b.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "15_math_rock_7_8/08_verse_b_var.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "15_math_rock_7_8/09_verse_b_fill.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 4,
+   "len_qn": 14.0
+  },
+  {
+   "style": "math78",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "15_math_rock_7_8/10_verse_c.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "15_math_rock_7_8/11_verse_c_var.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "15_math_rock_7_8/12_verse_c_fill.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 4,
+   "len_qn": 14.0
+  },
+  {
+   "style": "math78",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "15_math_rock_7_8/13_verse_xstick.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "15_math_rock_7_8/14_pre_build.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "15_math_rock_7_8/15_pre_toms.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "15_math_rock_7_8/16_chorus_a.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "15_math_rock_7_8/17_chorus_a_var.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "15_math_rock_7_8/18_chorus_a_fill.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 4,
+   "len_qn": 14.0
+  },
+  {
+   "style": "math78",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "15_math_rock_7_8/19_chorus_b.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "15_math_rock_7_8/20_chorus_b_var.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "15_math_rock_7_8/21_chorus_b_fill.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 4,
+   "len_qn": 14.0
+  },
+  {
+   "style": "math78",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "15_math_rock_7_8/22_chorus_c.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "15_math_rock_7_8/23_chorus_c_var.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "15_math_rock_7_8/24_chorus_c_fill.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 4,
+   "len_qn": 14.0
+  },
+  {
+   "style": "math78",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "15_math_rock_7_8/25_bridge_half_time.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "15_math_rock_7_8/26_bridge_toms.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "15_math_rock_7_8/27_fill_snare_1b.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 1,
+   "len_qn": 3.5
+  },
+  {
+   "style": "math78",
+   "section": "FILL",
+   "name": "FILL LINEAR 2B",
+   "file": "15_math_rock_7_8/28_fill_linear_2b.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 1,
+   "len_qn": 3.5
+  },
+  {
+   "style": "math78",
+   "section": "FILL",
+   "name": "FILL LINEAR BAR",
+   "file": "15_math_rock_7_8/29_fill_linear_bar.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 1,
+   "len_qn": 3.5
+  },
+  {
+   "style": "math78",
+   "section": "FILL",
+   "name": "FILL DOWN BAR",
+   "file": "15_math_rock_7_8/30_fill_down_bar.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 1,
+   "len_qn": 3.5
+  },
+  {
+   "style": "math78",
+   "section": "FILL",
+   "name": "FILL TRIPLET BAR",
+   "file": "15_math_rock_7_8/31_fill_triplet_bar.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 1,
+   "len_qn": 3.5
+  },
+  {
+   "style": "math78",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "15_math_rock_7_8/32_end_hit.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math78",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "15_math_rock_7_8/33_end_roll.mid",
+   "bpm": 140,
+   "sig": [
+    7,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 7.0
+  },
+  {
+   "style": "math54",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "16_math_rock_5_4/01_intro_count_in.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "16_math_rock_5_4/02_intro_toms.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "16_math_rock_5_4/03_intro_build.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "16_math_rock_5_4/04_verse_a.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "16_math_rock_5_4/05_verse_a_var.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "16_math_rock_5_4/06_verse_a_fill.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 20.0
+  },
+  {
+   "style": "math54",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "16_math_rock_5_4/07_verse_b.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "16_math_rock_5_4/08_verse_b_var.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "16_math_rock_5_4/09_verse_b_fill.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 20.0
+  },
+  {
+   "style": "math54",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "16_math_rock_5_4/10_verse_c.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "16_math_rock_5_4/11_verse_c_var.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "16_math_rock_5_4/12_verse_c_fill.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 20.0
+  },
+  {
+   "style": "math54",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "16_math_rock_5_4/13_verse_xstick.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "16_math_rock_5_4/14_pre_build.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "16_math_rock_5_4/15_pre_toms.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "16_math_rock_5_4/16_chorus_a.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "16_math_rock_5_4/17_chorus_a_var.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "16_math_rock_5_4/18_chorus_a_fill.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 20.0
+  },
+  {
+   "style": "math54",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "16_math_rock_5_4/19_chorus_b.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "16_math_rock_5_4/20_chorus_b_var.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "16_math_rock_5_4/21_chorus_b_fill.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 20.0
+  },
+  {
+   "style": "math54",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "16_math_rock_5_4/22_chorus_c.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "16_math_rock_5_4/23_chorus_c_var.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "16_math_rock_5_4/24_chorus_c_fill.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 20.0
+  },
+  {
+   "style": "math54",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "16_math_rock_5_4/25_bridge_half_time.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "16_math_rock_5_4/26_bridge_toms.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "16_math_rock_5_4/27_fill_snare_1b.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 5.0
+  },
+  {
+   "style": "math54",
+   "section": "FILL",
+   "name": "FILL LINEAR 2B",
+   "file": "16_math_rock_5_4/28_fill_linear_2b.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 5.0
+  },
+  {
+   "style": "math54",
+   "section": "FILL",
+   "name": "FILL LINEAR 4B",
+   "file": "16_math_rock_5_4/29_fill_linear_4b.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 5.0
+  },
+  {
+   "style": "math54",
+   "section": "FILL",
+   "name": "FILL TRIPLET 4B",
+   "file": "16_math_rock_5_4/30_fill_triplet_4b.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 5.0
+  },
+  {
+   "style": "math54",
+   "section": "FILL",
+   "name": "FILL DOWN 4B",
+   "file": "16_math_rock_5_4/31_fill_down_4b.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 5.0
+  },
+  {
+   "style": "math54",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "16_math_rock_5_4/32_end_hit.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "math54",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "16_math_rock_5_4/33_end_roll.mid",
+   "bpm": 120,
+   "sig": [
+    5,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 10.0
+  },
+  {
+   "style": "ballad68",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "17_6_8_ballad/01_intro_count_in.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "17_6_8_ballad/02_intro_toms.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "17_6_8_ballad/03_intro_build.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "17_6_8_ballad/04_verse_a.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "17_6_8_ballad/05_verse_a_var.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "17_6_8_ballad/06_verse_a_fill.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 4,
+   "len_qn": 12.0
+  },
+  {
+   "style": "ballad68",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "17_6_8_ballad/07_verse_b.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "17_6_8_ballad/08_verse_b_var.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "17_6_8_ballad/09_verse_b_fill.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 4,
+   "len_qn": 12.0
+  },
+  {
+   "style": "ballad68",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "17_6_8_ballad/10_verse_c.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "17_6_8_ballad/11_verse_c_var.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "17_6_8_ballad/12_verse_c_fill.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 4,
+   "len_qn": 12.0
+  },
+  {
+   "style": "ballad68",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "17_6_8_ballad/13_verse_xstick.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "17_6_8_ballad/14_pre_build.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "17_6_8_ballad/15_pre_toms.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "17_6_8_ballad/16_chorus_a.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "17_6_8_ballad/17_chorus_a_var.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "17_6_8_ballad/18_chorus_a_fill.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 4,
+   "len_qn": 12.0
+  },
+  {
+   "style": "ballad68",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "17_6_8_ballad/19_chorus_b.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "17_6_8_ballad/20_chorus_b_var.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "17_6_8_ballad/21_chorus_b_fill.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 4,
+   "len_qn": 12.0
+  },
+  {
+   "style": "ballad68",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "17_6_8_ballad/22_chorus_c.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "17_6_8_ballad/23_chorus_c_var.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "17_6_8_ballad/24_chorus_c_fill.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 4,
+   "len_qn": 12.0
+  },
+  {
+   "style": "ballad68",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "17_6_8_ballad/25_bridge_half_time.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "17_6_8_ballad/26_bridge_toms.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "17_6_8_ballad/27_fill_snare_1b.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 1,
+   "len_qn": 3.0
+  },
+  {
+   "style": "ballad68",
+   "section": "FILL",
+   "name": "FILL DOWN 2B",
+   "file": "17_6_8_ballad/28_fill_down_2b.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 1,
+   "len_qn": 3.0
+  },
+  {
+   "style": "ballad68",
+   "section": "FILL",
+   "name": "FILL DOWN BAR",
+   "file": "17_6_8_ballad/29_fill_down_bar.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 1,
+   "len_qn": 3.0
+  },
+  {
+   "style": "ballad68",
+   "section": "FILL",
+   "name": "FILL FLAM BAR",
+   "file": "17_6_8_ballad/30_fill_flam_bar.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 1,
+   "len_qn": 3.0
+  },
+  {
+   "style": "ballad68",
+   "section": "FILL",
+   "name": "FILL TRIPLET BAR",
+   "file": "17_6_8_ballad/31_fill_triplet_bar.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 1,
+   "len_qn": 3.0
+  },
+  {
+   "style": "ballad68",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "17_6_8_ballad/32_end_hit.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "ballad68",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "17_6_8_ballad/33_end_roll.mid",
+   "bpm": 114,
+   "sig": [
+    6,
+    8
+   ],
+   "bars": 2,
+   "len_qn": 6.0
+  },
+  {
+   "style": "shuffle",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "18_shuffle_rock/01_intro_count_in.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "18_shuffle_rock/02_intro_toms.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "18_shuffle_rock/03_intro_build.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "18_shuffle_rock/04_verse_a.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "18_shuffle_rock/05_verse_a_var.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "18_shuffle_rock/06_verse_a_fill.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "shuffle",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "18_shuffle_rock/07_verse_b.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "18_shuffle_rock/08_verse_b_var.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "18_shuffle_rock/09_verse_b_fill.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "shuffle",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "18_shuffle_rock/10_verse_c.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "18_shuffle_rock/11_verse_c_var.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "18_shuffle_rock/12_verse_c_fill.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "shuffle",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "18_shuffle_rock/13_verse_xstick.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "18_shuffle_rock/14_pre_build.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "18_shuffle_rock/15_pre_toms.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "18_shuffle_rock/16_chorus_a.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "18_shuffle_rock/17_chorus_a_var.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "18_shuffle_rock/18_chorus_a_fill.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "shuffle",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "18_shuffle_rock/19_chorus_b.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "18_shuffle_rock/20_chorus_b_var.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "18_shuffle_rock/21_chorus_b_fill.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "shuffle",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "18_shuffle_rock/22_chorus_c.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "18_shuffle_rock/23_chorus_c_var.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "18_shuffle_rock/24_chorus_c_fill.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "shuffle",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "18_shuffle_rock/25_bridge_half_time.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "18_shuffle_rock/26_bridge_toms.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "18_shuffle_rock/27_fill_snare_1b.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "shuffle",
+   "section": "FILL",
+   "name": "FILL TRIPLET 2B",
+   "file": "18_shuffle_rock/28_fill_triplet_2b.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "shuffle",
+   "section": "FILL",
+   "name": "FILL TRIPLET BAR",
+   "file": "18_shuffle_rock/29_fill_triplet_bar.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "shuffle",
+   "section": "FILL",
+   "name": "FILL DOWN BAR",
+   "file": "18_shuffle_rock/30_fill_down_bar.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "shuffle",
+   "section": "FILL",
+   "name": "FILL LINEAR BAR",
+   "file": "18_shuffle_rock/31_fill_linear_bar.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "shuffle",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "18_shuffle_rock/32_end_hit.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "shuffle",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "18_shuffle_rock/33_end_roll.mid",
+   "bpm": 128,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "19_hardcore/01_intro_count_in.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "19_hardcore/02_intro_toms.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "19_hardcore/03_intro_build.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "19_hardcore/04_verse_a.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "19_hardcore/05_verse_a_var.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "19_hardcore/06_verse_a_fill.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "hardcore",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "19_hardcore/07_verse_b.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "19_hardcore/08_verse_b_var.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "19_hardcore/09_verse_b_fill.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "hardcore",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "19_hardcore/10_verse_c.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "19_hardcore/11_verse_c_var.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "19_hardcore/12_verse_c_fill.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "hardcore",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "19_hardcore/13_verse_xstick.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "19_hardcore/14_pre_build.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "19_hardcore/15_pre_toms.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "19_hardcore/16_chorus_a.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "19_hardcore/17_chorus_a_var.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "19_hardcore/18_chorus_a_fill.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "hardcore",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "19_hardcore/19_chorus_b.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "19_hardcore/20_chorus_b_var.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "19_hardcore/21_chorus_b_fill.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "hardcore",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "19_hardcore/22_chorus_c.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "19_hardcore/23_chorus_c_var.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "19_hardcore/24_chorus_c_fill.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "hardcore",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "19_hardcore/25_bridge_half_time.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "19_hardcore/26_bridge_toms.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "19_hardcore/27_fill_snare_1b.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "hardcore",
+   "section": "FILL",
+   "name": "FILL UNISON 2B",
+   "file": "19_hardcore/28_fill_unison_2b.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "hardcore",
+   "section": "FILL",
+   "name": "FILL UNISON BAR",
+   "file": "19_hardcore/29_fill_unison_bar.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "hardcore",
+   "section": "FILL",
+   "name": "FILL SNARE BAR",
+   "file": "19_hardcore/30_fill_snare_bar.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "hardcore",
+   "section": "FILL",
+   "name": "FILL TRIPLET BAR",
+   "file": "19_hardcore/31_fill_triplet_bar.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "hardcore",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "19_hardcore/32_end_hit.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "hardcore",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "19_hardcore/33_end_roll.mid",
+   "bpm": 176,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "20_slowcore/01_intro_count_in.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "20_slowcore/02_intro_toms.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "20_slowcore/03_intro_build.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "20_slowcore/04_verse_a.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "20_slowcore/05_verse_a_var.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "20_slowcore/06_verse_a_fill.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "slowcore",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "20_slowcore/07_verse_b.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "20_slowcore/08_verse_b_var.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "20_slowcore/09_verse_b_fill.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "slowcore",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "20_slowcore/10_verse_c.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "20_slowcore/11_verse_c_var.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "20_slowcore/12_verse_c_fill.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "slowcore",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "20_slowcore/13_verse_xstick.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "20_slowcore/14_pre_build.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "20_slowcore/15_pre_toms.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "20_slowcore/16_chorus_a.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "20_slowcore/17_chorus_a_var.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "20_slowcore/18_chorus_a_fill.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "slowcore",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "20_slowcore/19_chorus_b.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "20_slowcore/20_chorus_b_var.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "20_slowcore/21_chorus_b_fill.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "slowcore",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "20_slowcore/22_chorus_c.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "20_slowcore/23_chorus_c_var.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "20_slowcore/24_chorus_c_fill.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "slowcore",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "20_slowcore/25_bridge_half_time.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "20_slowcore/26_bridge_toms.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "20_slowcore/27_fill_snare_1b.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "slowcore",
+   "section": "FILL",
+   "name": "FILL FLAM 2B",
+   "file": "20_slowcore/28_fill_flam_2b.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "slowcore",
+   "section": "FILL",
+   "name": "FILL FLAM BAR",
+   "file": "20_slowcore/29_fill_flam_bar.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "slowcore",
+   "section": "FILL",
+   "name": "FILL TRIPLET BAR",
+   "file": "20_slowcore/30_fill_triplet_bar.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "slowcore",
+   "section": "FILL",
+   "name": "FILL DOWN BAR",
+   "file": "20_slowcore/31_fill_down_bar.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "slowcore",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "20_slowcore/32_end_hit.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "slowcore",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "20_slowcore/33_end_roll.mid",
+   "bpm": 70,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "INTRO",
+   "name": "INTRO COUNT-IN",
+   "file": "21_noise_rock/01_intro_count_in.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "INTRO",
+   "name": "INTRO TOMS",
+   "file": "21_noise_rock/02_intro_toms.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "INTRO",
+   "name": "INTRO BUILD",
+   "file": "21_noise_rock/03_intro_build.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "VERSE",
+   "name": "VERSE A",
+   "file": "21_noise_rock/04_verse_a.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "VERSE",
+   "name": "VERSE A VAR",
+   "file": "21_noise_rock/05_verse_a_var.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "VERSE",
+   "name": "VERSE A + FILL",
+   "file": "21_noise_rock/06_verse_a_fill.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "noiserock",
+   "section": "VERSE",
+   "name": "VERSE B",
+   "file": "21_noise_rock/07_verse_b.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "VERSE",
+   "name": "VERSE B VAR",
+   "file": "21_noise_rock/08_verse_b_var.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "VERSE",
+   "name": "VERSE B + FILL",
+   "file": "21_noise_rock/09_verse_b_fill.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "noiserock",
+   "section": "VERSE",
+   "name": "VERSE C",
+   "file": "21_noise_rock/10_verse_c.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "VERSE",
+   "name": "VERSE C VAR",
+   "file": "21_noise_rock/11_verse_c_var.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "VERSE",
+   "name": "VERSE C + FILL",
+   "file": "21_noise_rock/12_verse_c_fill.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "noiserock",
+   "section": "VERSE",
+   "name": "VERSE XSTICK",
+   "file": "21_noise_rock/13_verse_xstick.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "PRE",
+   "name": "PRE BUILD",
+   "file": "21_noise_rock/14_pre_build.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "PRE",
+   "name": "PRE TOMS",
+   "file": "21_noise_rock/15_pre_toms.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "CHORUS",
+   "name": "CHORUS A",
+   "file": "21_noise_rock/16_chorus_a.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "CHORUS",
+   "name": "CHORUS A VAR",
+   "file": "21_noise_rock/17_chorus_a_var.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "CHORUS",
+   "name": "CHORUS A + FILL",
+   "file": "21_noise_rock/18_chorus_a_fill.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "noiserock",
+   "section": "CHORUS",
+   "name": "CHORUS B",
+   "file": "21_noise_rock/19_chorus_b.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "CHORUS",
+   "name": "CHORUS B VAR",
+   "file": "21_noise_rock/20_chorus_b_var.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "CHORUS",
+   "name": "CHORUS B + FILL",
+   "file": "21_noise_rock/21_chorus_b_fill.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "noiserock",
+   "section": "CHORUS",
+   "name": "CHORUS C",
+   "file": "21_noise_rock/22_chorus_c.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "CHORUS",
+   "name": "CHORUS C VAR",
+   "file": "21_noise_rock/23_chorus_c_var.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "CHORUS",
+   "name": "CHORUS C + FILL",
+   "file": "21_noise_rock/24_chorus_c_fill.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 4,
+   "len_qn": 16.0
+  },
+  {
+   "style": "noiserock",
+   "section": "BRIDGE",
+   "name": "BRIDGE HALF-TIME",
+   "file": "21_noise_rock/25_bridge_half_time.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "BRIDGE",
+   "name": "BRIDGE TOMS",
+   "file": "21_noise_rock/26_bridge_toms.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "FILL",
+   "name": "FILL SNARE 1B",
+   "file": "21_noise_rock/27_fill_snare_1b.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "noiserock",
+   "section": "FILL",
+   "name": "FILL STOP 2B",
+   "file": "21_noise_rock/28_fill_stop_2b.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "noiserock",
+   "section": "FILL",
+   "name": "FILL STOP BAR",
+   "file": "21_noise_rock/29_fill_stop_bar.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "noiserock",
+   "section": "FILL",
+   "name": "FILL LINEAR BAR",
+   "file": "21_noise_rock/30_fill_linear_bar.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "noiserock",
+   "section": "FILL",
+   "name": "FILL TRIPLET BAR",
+   "file": "21_noise_rock/31_fill_triplet_bar.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 1,
+   "len_qn": 4.0
+  },
+  {
+   "style": "noiserock",
+   "section": "ENDING",
+   "name": "END HIT",
+   "file": "21_noise_rock/32_end_hit.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  },
+  {
+   "style": "noiserock",
+   "section": "ENDING",
+   "name": "END ROLL",
+   "file": "21_noise_rock/33_end_roll.mid",
+   "bpm": 116,
+   "sig": [
+    4,
+    4
+   ],
+   "bars": 2,
+   "len_qn": 8.0
+  }
+ ]
+}

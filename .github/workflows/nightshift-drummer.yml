@@ -1,0 +1,84 @@
+name: Nightshift Drummer
+
+on:
+  push:
+    paths:
+      - "NightshiftDrummer/**"
+      - ".github/workflows/nightshift-drummer.yml"
+  workflow_dispatch:
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: windows-latest, name: windows }
+          - { os: macos-latest,   name: macos }
+          - { os: ubuntu-24.04,   name: linux }
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      # The repo holds ~14 GB of samples; fetch only the plugin folder.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: NightshiftDrummer
+          sparse-checkout-cone-mode: true
+
+      - name: Linux packages
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libasound2-dev libxrandr-dev libxinerama-dev libxcursor-dev \
+            libfreetype-dev libfontconfig1-dev libgl1-mesa-dev libx11-dev libxext-dev xvfb
+
+      - name: Configure
+        shell: bash
+        run: |
+          ARGS=(-S NightshiftDrummer -B build -DCMAKE_BUILD_TYPE=Release)
+          if [ "$RUNNER_OS" = "macOS" ]; then ARGS+=("-DCMAKE_OSX_ARCHITECTURES=arm64;x86_64"); fi
+          if [ "$RUNNER_OS" = "Linux" ]; then ARGS+=(-DNS_BUILD_TESTS=ON); fi
+          cmake "${ARGS[@]}"
+
+      - name: Build
+        shell: bash
+        run: |
+          TARGETS=(NightshiftDrummer_VST3 NightshiftDrummer_Standalone)
+          if [ "$RUNNER_OS" = "macOS" ]; then TARGETS+=(NightshiftDrummer_AU); fi
+          if [ "$RUNNER_OS" = "Linux" ]; then TARGETS+=(NsRenderTest); fi
+          for t in "${TARGETS[@]}"; do cmake --build build --config Release --target "$t" --parallel 4; done
+
+      - name: Offline render + UI test
+        if: runner.os == 'Linux'
+        run: xvfb-run -a ./build/NsRenderTest_artefacts/Release/NsRenderTest render-out
+
+      - name: Ad-hoc sign
+        if: runner.os == 'macOS'
+        run: |
+          cd build/NightshiftDrummer_artefacts/Release
+          codesign --force --deep -s - "VST3/Nightshift 84 Drummer.vst3"
+          codesign --force --deep -s - "AU/Nightshift 84 Drummer.component"
+          codesign --force --deep -s - "Standalone/Nightshift 84 Drummer.app"
+
+      - name: Package
+        shell: bash
+        run: |
+          mkdir -p dist
+          R=build/NightshiftDrummer_artefacts/Release
+          cp -R "$R/VST3/Nightshift 84 Drummer.vst3" dist/
+          if [ -d "$R/AU" ]; then cp -R "$R/AU/Nightshift 84 Drummer.component" dist/; fi
+          mkdir -p dist/Standalone && cp -R "$R/Standalone/." dist/Standalone/
+          cp NightshiftDrummer/README.md dist/
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nightshift84-drummer-${{ matrix.name }}
+          path: dist
+
+      - uses: actions/upload-artifact@v4
+        if: runner.os == 'Linux'
+        with:
+          name: nightshift84-render-test
+          path: render-out

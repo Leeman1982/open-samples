@@ -1,0 +1,1967 @@
+{
+ "version": 1,
+ "samplerate": 48000,
+ "sources": [
+  {
+   "id": "cat_kick",
+   "name": "CAT KICK",
+   "family": "kick",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": -2.78,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_kick_r0_kick.flac",
+       "SNARE": "cat_kick_r0_snare.flac",
+       "TOM1": "cat_kick_r0_tom1.flac",
+       "TOM2": "cat_kick_r0_tom2.flac",
+       "TOM3": "cat_kick_r0_tom3.flac",
+       "HAT": "cat_kick_r0_hat.flac",
+       "OH": "cat_kick_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - kick (8 mics)"
+  },
+  {
+   "id": "cat_snare",
+   "name": "CAT SNARE",
+   "family": "snare",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": -1.51,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_snare_r0_kick.flac",
+       "SNARE": "cat_snare_r0_snare.flac",
+       "TOM1": "cat_snare_r0_tom1.flac",
+       "TOM2": "cat_snare_r0_tom2.flac",
+       "TOM3": "cat_snare_r0_tom3.flac",
+       "HAT": "cat_snare_r0_hat.flac",
+       "OH": "cat_snare_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - snare (8 mics)"
+  },
+  {
+   "id": "cat_snare_off",
+   "name": "CAT SN OFF",
+   "family": "snare",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": -2.03,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_snare_off_r0_kick.flac",
+       "SNARE": "cat_snare_off_r0_snare.flac",
+       "TOM1": "cat_snare_off_r0_tom1.flac",
+       "TOM2": "cat_snare_off_r0_tom2.flac",
+       "TOM3": "cat_snare_off_r0_tom3.flac",
+       "HAT": "cat_snare_off_r0_hat.flac",
+       "OH": "cat_snare_off_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - snare snares off (8 mics)"
+  },
+  {
+   "id": "cat_rim",
+   "name": "CAT RIM",
+   "family": "snare",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": 10.57,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_rim_r0_kick.flac",
+       "SNARE": "cat_rim_r0_snare.flac",
+       "TOM1": "cat_rim_r0_tom1.flac",
+       "TOM2": "cat_rim_r0_tom2.flac",
+       "TOM3": "cat_rim_r0_tom3.flac",
+       "HAT": "cat_rim_r0_hat.flac",
+       "OH": "cat_rim_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - snare rim (8 mics)"
+  },
+  {
+   "id": "cat_rim_off",
+   "name": "CAT RIM OFF",
+   "family": "snare",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": 12.13,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_rim_off_r0_kick.flac",
+       "SNARE": "cat_rim_off_r0_snare.flac",
+       "TOM1": "cat_rim_off_r0_tom1.flac",
+       "TOM2": "cat_rim_off_r0_tom2.flac",
+       "TOM3": "cat_rim_off_r0_tom3.flac",
+       "HAT": "cat_rim_off_r0_hat.flac",
+       "OH": "cat_rim_off_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - snare snares off rim (8 mics)"
+  },
+  {
+   "id": "cat_xstick",
+   "name": "CAT XSTICK",
+   "family": "snare",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": 0.26,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_xstick_r0_kick.flac",
+       "SNARE": "cat_xstick_r0_snare.flac",
+       "TOM1": "cat_xstick_r0_tom1.flac",
+       "TOM2": "cat_xstick_r0_tom2.flac",
+       "TOM3": "cat_xstick_r0_tom3.flac",
+       "HAT": "cat_xstick_r0_hat.flac",
+       "OH": "cat_xstick_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - snare sidestick (8 mics)"
+  },
+  {
+   "id": "cat_xstick_off",
+   "name": "CAT XSTK OFF",
+   "family": "snare",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": -1.02,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_xstick_off_r0_kick.flac",
+       "SNARE": "cat_xstick_off_r0_snare.flac",
+       "TOM1": "cat_xstick_off_r0_tom1.flac",
+       "TOM2": "cat_xstick_off_r0_tom2.flac",
+       "TOM3": "cat_xstick_off_r0_tom3.flac",
+       "HAT": "cat_xstick_off_r0_hat.flac",
+       "OH": "cat_xstick_off_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - snare snares off sidestick (8 mics)"
+  },
+  {
+   "id": "cat_clap",
+   "name": "CAT CLAP",
+   "family": "perc",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": 6.95,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_clap_r0_kick.flac",
+       "SNARE": "cat_clap_r0_snare.flac",
+       "TOM1": "cat_clap_r0_tom1.flac",
+       "TOM2": "cat_clap_r0_tom2.flac",
+       "TOM3": "cat_clap_r0_tom3.flac",
+       "HAT": "cat_clap_r0_hat.flac",
+       "OH": "cat_clap_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - hand clap (8 mics)"
+  },
+  {
+   "id": "cat_sticks",
+   "name": "CAT STICKS",
+   "family": "perc",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": -2.48,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_sticks_r0_kick.flac",
+       "SNARE": "cat_sticks_r0_snare.flac",
+       "TOM1": "cat_sticks_r0_tom1.flac",
+       "TOM2": "cat_sticks_r0_tom2.flac",
+       "TOM3": "cat_sticks_r0_tom3.flac",
+       "HAT": "cat_sticks_r0_hat.flac",
+       "OH": "cat_sticks_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - stick click (8 mics)"
+  },
+  {
+   "id": "cat_hat_cl",
+   "name": "CAT HAT CL",
+   "family": "hat",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": -2.31,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_hat_cl_r0_kick.flac",
+       "SNARE": "cat_hat_cl_r0_snare.flac",
+       "TOM1": "cat_hat_cl_r0_tom1.flac",
+       "TOM2": "cat_hat_cl_r0_tom2.flac",
+       "TOM3": "cat_hat_cl_r0_tom3.flac",
+       "HAT": "cat_hat_cl_r0_hat.flac",
+       "OH": "cat_hat_cl_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - hh closed (8 mics)"
+  },
+  {
+   "id": "cat_hat_pd",
+   "name": "CAT HAT PD",
+   "family": "hat",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": 2.8,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_hat_pd_r0_kick.flac",
+       "SNARE": "cat_hat_pd_r0_snare.flac",
+       "TOM1": "cat_hat_pd_r0_tom1.flac",
+       "TOM2": "cat_hat_pd_r0_tom2.flac",
+       "TOM3": "cat_hat_pd_r0_tom3.flac",
+       "HAT": "cat_hat_pd_r0_hat.flac",
+       "OH": "cat_hat_pd_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - hh foot (8 mics)"
+  },
+  {
+   "id": "cat_hat_op",
+   "name": "CAT HAT OP",
+   "family": "hat",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": 2.44,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_hat_op_r0_kick.flac",
+       "SNARE": "cat_hat_op_r0_snare.flac",
+       "TOM1": "cat_hat_op_r0_tom1.flac",
+       "TOM2": "cat_hat_op_r0_tom2.flac",
+       "TOM3": "cat_hat_op_r0_tom3.flac",
+       "HAT": "cat_hat_op_r0_hat.flac",
+       "OH": "cat_hat_op_r0_oh.flac"
+      },
+      {
+       "KICK": "cat_hat_op_r1_kick.flac",
+       "SNARE": "cat_hat_op_r1_snare.flac",
+       "TOM1": "cat_hat_op_r1_tom1.flac",
+       "TOM2": "cat_hat_op_r1_tom2.flac",
+       "TOM3": "cat_hat_op_r1_tom3.flac",
+       "HAT": "cat_hat_op_r1_hat.flac",
+       "OH": "cat_hat_op_r1_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - hh open (8 mics)"
+  },
+  {
+   "id": "cat_tom1",
+   "name": "CAT RACK",
+   "family": "tom",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": -0.79,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_tom1_r0_kick.flac",
+       "SNARE": "cat_tom1_r0_snare.flac",
+       "TOM1": "cat_tom1_r0_tom1.flac",
+       "TOM2": "cat_tom1_r0_tom2.flac",
+       "TOM3": "cat_tom1_r0_tom3.flac",
+       "HAT": "cat_tom1_r0_hat.flac",
+       "OH": "cat_tom1_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - tom 1 (8 mics)"
+  },
+  {
+   "id": "cat_tom2",
+   "name": "CAT FLOOR 1",
+   "family": "tom",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": 2.68,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_tom2_r0_kick.flac",
+       "SNARE": "cat_tom2_r0_snare.flac",
+       "TOM1": "cat_tom2_r0_tom1.flac",
+       "TOM2": "cat_tom2_r0_tom2.flac",
+       "TOM3": "cat_tom2_r0_tom3.flac",
+       "HAT": "cat_tom2_r0_hat.flac",
+       "OH": "cat_tom2_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - tom 2 (8 mics)"
+  },
+  {
+   "id": "cat_tom3",
+   "name": "CAT FLOOR 2",
+   "family": "tom",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": 5.42,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_tom3_r0_kick.flac",
+       "SNARE": "cat_tom3_r0_snare.flac",
+       "TOM1": "cat_tom3_r0_tom1.flac",
+       "TOM2": "cat_tom3_r0_tom2.flac",
+       "TOM3": "cat_tom3_r0_tom3.flac",
+       "HAT": "cat_tom3_r0_hat.flac",
+       "OH": "cat_tom3_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - tom 3 (8 mics)"
+  },
+  {
+   "id": "cat_tom1_rim",
+   "name": "CAT RACK RIM",
+   "family": "tom",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": 7.88,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_tom1_rim_r0_kick.flac",
+       "SNARE": "cat_tom1_rim_r0_snare.flac",
+       "TOM1": "cat_tom1_rim_r0_tom1.flac",
+       "TOM2": "cat_tom1_rim_r0_tom2.flac",
+       "TOM3": "cat_tom1_rim_r0_tom3.flac",
+       "HAT": "cat_tom1_rim_r0_hat.flac",
+       "OH": "cat_tom1_rim_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - tom 1 rim (8 mics)"
+  },
+  {
+   "id": "cat_tom2_rim",
+   "name": "CAT FLR1 RIM",
+   "family": "tom",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": 13.42,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_tom2_rim_r0_kick.flac",
+       "SNARE": "cat_tom2_rim_r0_snare.flac",
+       "TOM1": "cat_tom2_rim_r0_tom1.flac",
+       "TOM2": "cat_tom2_rim_r0_tom2.flac",
+       "TOM3": "cat_tom2_rim_r0_tom3.flac",
+       "HAT": "cat_tom2_rim_r0_hat.flac",
+       "OH": "cat_tom2_rim_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - tom 2 rim (8 mics)"
+  },
+  {
+   "id": "cat_tom3_rim",
+   "name": "CAT FLR2 RIM",
+   "family": "tom",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": 16.07,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_tom3_rim_r0_kick.flac",
+       "SNARE": "cat_tom3_rim_r0_snare.flac",
+       "TOM1": "cat_tom3_rim_r0_tom1.flac",
+       "TOM2": "cat_tom3_rim_r0_tom2.flac",
+       "TOM3": "cat_tom3_rim_r0_tom3.flac",
+       "HAT": "cat_tom3_rim_r0_hat.flac",
+       "OH": "cat_tom3_rim_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - tom 3 rim (8 mics)"
+  },
+  {
+   "id": "cat_crash1",
+   "name": "CAT CRASH 1",
+   "family": "cymbal",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": 9.35,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_crash1_r0_kick.flac",
+       "SNARE": "cat_crash1_r0_snare.flac",
+       "TOM1": "cat_crash1_r0_tom1.flac",
+       "TOM2": "cat_crash1_r0_tom2.flac",
+       "TOM3": "cat_crash1_r0_tom3.flac",
+       "HAT": "cat_crash1_r0_hat.flac",
+       "OH": "cat_crash1_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - crash 1 (8 mics)"
+  },
+  {
+   "id": "cat_crash2",
+   "name": "CAT CRASH 2",
+   "family": "cymbal",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": 12.19,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_crash2_r0_kick.flac",
+       "SNARE": "cat_crash2_r0_snare.flac",
+       "TOM1": "cat_crash2_r0_tom1.flac",
+       "TOM2": "cat_crash2_r0_tom2.flac",
+       "TOM3": "cat_crash2_r0_tom3.flac",
+       "HAT": "cat_crash2_r0_hat.flac",
+       "OH": "cat_crash2_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - crash 2 (8 mics)"
+  },
+  {
+   "id": "cat_crash3",
+   "name": "CAT CRASH 3",
+   "family": "cymbal",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": 16.04,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_crash3_r0_kick.flac",
+       "SNARE": "cat_crash3_r0_snare.flac",
+       "TOM1": "cat_crash3_r0_tom1.flac",
+       "TOM2": "cat_crash3_r0_tom2.flac",
+       "TOM3": "cat_crash3_r0_tom3.flac",
+       "HAT": "cat_crash3_r0_hat.flac",
+       "OH": "cat_crash3_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - crash 3 (8 mics)"
+  },
+  {
+   "id": "cat_ride",
+   "name": "CAT RIDE",
+   "family": "cymbal",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": 14.86,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_ride_r0_kick.flac",
+       "SNARE": "cat_ride_r0_snare.flac",
+       "TOM1": "cat_ride_r0_tom1.flac",
+       "TOM2": "cat_ride_r0_tom2.flac",
+       "TOM3": "cat_ride_r0_tom3.flac",
+       "HAT": "cat_ride_r0_hat.flac",
+       "OH": "cat_ride_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - ride (8 mics)"
+  },
+  {
+   "id": "cat_bell",
+   "name": "CAT BELL",
+   "family": "cymbal",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": 4.69,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_bell_r0_kick.flac",
+       "SNARE": "cat_bell_r0_snare.flac",
+       "TOM1": "cat_bell_r0_tom1.flac",
+       "TOM2": "cat_bell_r0_tom2.flac",
+       "TOM3": "cat_bell_r0_tom3.flac",
+       "HAT": "cat_bell_r0_hat.flac",
+       "OH": "cat_bell_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - ride bell (8 mics)"
+  },
+  {
+   "id": "cat_china",
+   "name": "CAT CHINA",
+   "family": "cymbal",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": 11.66,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_china_r0_kick.flac",
+       "SNARE": "cat_china_r0_snare.flac",
+       "TOM1": "cat_china_r0_tom1.flac",
+       "TOM2": "cat_china_r0_tom2.flac",
+       "TOM3": "cat_china_r0_tom3.flac",
+       "HAT": "cat_china_r0_hat.flac",
+       "OH": "cat_china_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - china (8 mics)"
+  },
+  {
+   "id": "cat_splash",
+   "name": "CAT SPLASH",
+   "family": "cymbal",
+   "kit": "CATALINA",
+   "multimic": true,
+   "gain_db": 7.26,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "KICK": "cat_splash_r0_kick.flac",
+       "SNARE": "cat_splash_r0_snare.flac",
+       "TOM1": "cat_splash_r0_tom1.flac",
+       "TOM2": "cat_splash_r0_tom2.flac",
+       "TOM3": "cat_splash_r0_tom3.flac",
+       "HAT": "cat_splash_r0_hat.flac",
+       "OH": "cat_splash_r0_oh.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - splash (8 mics)"
+  },
+  {
+   "id": "cat_hat_chick",
+   "name": "CAT CHICK",
+   "family": "hat",
+   "kit": "CATALINA",
+   "multimic": false,
+   "gain_db": -10.86,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "cat_hat_chick.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Gretsch Catalina Maple - hi-hat close from open (stereo mix)"
+  },
+  {
+   "id": "linn_kick",
+   "name": "LINN KICK",
+   "family": "kick",
+   "kit": "LINN",
+   "multimic": false,
+   "gain_db": -3.57,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "linn_kick.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "LinnDrum hit #003"
+  },
+  {
+   "id": "linn_snare",
+   "name": "LINN SNARE",
+   "family": "snare",
+   "kit": "LINN",
+   "multimic": false,
+   "gain_db": -1.77,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "linn_snare.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "LinnDrum hit #002"
+  },
+  {
+   "id": "linn_rim",
+   "name": "LINN RIM",
+   "family": "snare",
+   "kit": "LINN",
+   "multimic": false,
+   "gain_db": -4.94,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "linn_rim.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "LinnDrum hit #001"
+  },
+  {
+   "id": "linn_xstick",
+   "name": "LINN XSTICK",
+   "family": "snare",
+   "kit": "LINN",
+   "multimic": false,
+   "gain_db": -7.81,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "linn_xstick.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "LinnDrum hit #006"
+  },
+  {
+   "id": "linn_clap",
+   "name": "LINN CLAP",
+   "family": "perc",
+   "kit": "LINN",
+   "multimic": false,
+   "gain_db": -6.42,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "linn_clap.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "LinnDrum hit #011"
+  },
+  {
+   "id": "linn_hat_cl",
+   "name": "LINN HAT CL",
+   "family": "hat",
+   "kit": "LINN",
+   "multimic": false,
+   "gain_db": 0.79,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "linn_hat_cl.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "LinnDrum hit #012"
+  },
+  {
+   "id": "linn_hat_op",
+   "name": "LINN HAT OP",
+   "family": "hat",
+   "kit": "LINN",
+   "multimic": false,
+   "gain_db": 0.55,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "linn_hat_op.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "LinnDrum hit #013"
+  },
+  {
+   "id": "linn_tom_hi",
+   "name": "LINN TOM HI",
+   "family": "tom",
+   "kit": "LINN",
+   "multimic": false,
+   "gain_db": -6.6,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "linn_tom_hi.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "LinnDrum hit #016"
+  },
+  {
+   "id": "linn_tom_mid",
+   "name": "LINN TOM MID",
+   "family": "tom",
+   "kit": "LINN",
+   "multimic": false,
+   "gain_db": -6.72,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "linn_tom_mid.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "LinnDrum hit #014"
+  },
+  {
+   "id": "linn_tom_lo",
+   "name": "LINN TOM LO",
+   "family": "tom",
+   "kit": "LINN",
+   "multimic": false,
+   "gain_db": -7.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "linn_tom_lo.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "LinnDrum hit #015"
+  },
+  {
+   "id": "linn_tom_flr",
+   "name": "LINN TOM FLR",
+   "family": "tom",
+   "kit": "LINN",
+   "multimic": false,
+   "gain_db": -2.21,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "linn_tom_flr.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "LinnDrum hit #017"
+  },
+  {
+   "id": "linn_crash",
+   "name": "LINN CRASH",
+   "family": "cymbal",
+   "kit": "LINN",
+   "multimic": false,
+   "gain_db": -2.56,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "linn_crash.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "LinnDrum hit #004"
+  },
+  {
+   "id": "linn_ride",
+   "name": "LINN RIDE",
+   "family": "cymbal",
+   "kit": "LINN",
+   "multimic": false,
+   "gain_db": -5.98,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "linn_ride.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "LinnDrum hit #005"
+  },
+  {
+   "id": "linn_cowbell",
+   "name": "LINN COWBELL",
+   "family": "perc",
+   "kit": "LINN",
+   "multimic": false,
+   "gain_db": -11.94,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "linn_cowbell.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "LinnDrum hit #007"
+  },
+  {
+   "id": "linn_cabasa",
+   "name": "LINN CABASA",
+   "family": "perc",
+   "kit": "LINN",
+   "multimic": false,
+   "gain_db": -12.71,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "linn_cabasa.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "LinnDrum hit #010"
+  },
+  {
+   "id": "linn_conga_hi",
+   "name": "LINN CONGA H",
+   "family": "perc",
+   "kit": "LINN",
+   "multimic": false,
+   "gain_db": -9.48,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "linn_conga_hi.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "LinnDrum hit #009"
+  },
+  {
+   "id": "linn_conga_lo",
+   "name": "LINN CONGA L",
+   "family": "perc",
+   "kit": "LINN",
+   "multimic": false,
+   "gain_db": -9.71,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "linn_conga_lo.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "LinnDrum hit #008"
+  },
+  {
+   "id": "bucket_kick",
+   "name": "BUCKET BOOM",
+   "family": "kick",
+   "kit": "BUCKET",
+   "multimic": false,
+   "gain_db": -5.23,
+   "tune": -7.0,
+   "layers": [
+    {
+     "vel": 40,
+     "rr": [
+      {
+       "SELF": "bucket_kick_p_r1.flac"
+      },
+      {
+       "SELF": "bucket_kick_p_r2.flac"
+      },
+      {
+       "SELF": "bucket_kick_p_r3.flac"
+      },
+      {
+       "SELF": "bucket_kick_p_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 80,
+     "rr": [
+      {
+       "SELF": "bucket_kick_mf_r1.flac"
+      },
+      {
+       "SELF": "bucket_kick_mf_r2.flac"
+      },
+      {
+       "SELF": "bucket_kick_mf_r3.flac"
+      },
+      {
+       "SELF": "bucket_kick_mf_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "bucket_kick_f_r1.flac"
+      },
+      {
+       "SELF": "bucket_kick_f_r2.flac"
+      },
+      {
+       "SELF": "bucket_kick_f_r3.flac"
+      },
+      {
+       "SELF": "bucket_kick_f_r4.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "ABS bucket - openCenter (3 dynamics, round robin)"
+  },
+  {
+   "id": "bucket_snare",
+   "name": "BUCKET THUD",
+   "family": "snare",
+   "kit": "BUCKET",
+   "multimic": false,
+   "gain_db": -3.82,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 40,
+     "rr": [
+      {
+       "SELF": "bucket_snare_p_r1.flac"
+      },
+      {
+       "SELF": "bucket_snare_p_r2.flac"
+      },
+      {
+       "SELF": "bucket_snare_p_r3.flac"
+      },
+      {
+       "SELF": "bucket_snare_p_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 80,
+     "rr": [
+      {
+       "SELF": "bucket_snare_mf_r1.flac"
+      },
+      {
+       "SELF": "bucket_snare_mf_r2.flac"
+      },
+      {
+       "SELF": "bucket_snare_mf_r3.flac"
+      },
+      {
+       "SELF": "bucket_snare_mf_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "bucket_snare_f_r1.flac"
+      },
+      {
+       "SELF": "bucket_snare_f_r2.flac"
+      },
+      {
+       "SELF": "bucket_snare_f_r3.flac"
+      },
+      {
+       "SELF": "bucket_snare_f_r4.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "ABS bucket - mutedCenter (3 dynamics, round robin)"
+  },
+  {
+   "id": "bucket_rim",
+   "name": "BUCKET RIM",
+   "family": "snare",
+   "kit": "BUCKET",
+   "multimic": false,
+   "gain_db": -3.87,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 40,
+     "rr": [
+      {
+       "SELF": "bucket_rim_p_r1.flac"
+      },
+      {
+       "SELF": "bucket_rim_p_r2.flac"
+      },
+      {
+       "SELF": "bucket_rim_p_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 80,
+     "rr": [
+      {
+       "SELF": "bucket_rim_mf_r1.flac"
+      },
+      {
+       "SELF": "bucket_rim_mf_r2.flac"
+      },
+      {
+       "SELF": "bucket_rim_mf_r3.flac"
+      },
+      {
+       "SELF": "bucket_rim_mf_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "bucket_rim_f_r1.flac"
+      },
+      {
+       "SELF": "bucket_rim_f_r2.flac"
+      },
+      {
+       "SELF": "bucket_rim_f_r3.flac"
+      },
+      {
+       "SELF": "bucket_rim_f_r4.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "ABS bucket - rim (3 dynamics, round robin)"
+  },
+  {
+   "id": "bucket_tom",
+   "name": "BUCKET EDGE",
+   "family": "tom",
+   "kit": "BUCKET",
+   "multimic": false,
+   "gain_db": -5.79,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 40,
+     "rr": [
+      {
+       "SELF": "bucket_tom_p_r1.flac"
+      },
+      {
+       "SELF": "bucket_tom_p_r2.flac"
+      },
+      {
+       "SELF": "bucket_tom_p_r3.flac"
+      },
+      {
+       "SELF": "bucket_tom_p_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 80,
+     "rr": [
+      {
+       "SELF": "bucket_tom_mf_r1.flac"
+      },
+      {
+       "SELF": "bucket_tom_mf_r2.flac"
+      },
+      {
+       "SELF": "bucket_tom_mf_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "bucket_tom_f_r1.flac"
+      },
+      {
+       "SELF": "bucket_tom_f_r2.flac"
+      },
+      {
+       "SELF": "bucket_tom_f_r3.flac"
+      },
+      {
+       "SELF": "bucket_tom_f_r4.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "ABS bucket - edge (3 dynamics, round robin)"
+  },
+  {
+   "id": "bucket_side",
+   "name": "BUCKET SIDE",
+   "family": "perc",
+   "kit": "BUCKET",
+   "multimic": false,
+   "gain_db": -8.96,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 40,
+     "rr": [
+      {
+       "SELF": "bucket_side_p_r1.flac"
+      },
+      {
+       "SELF": "bucket_side_p_r2.flac"
+      },
+      {
+       "SELF": "bucket_side_p_r3.flac"
+      },
+      {
+       "SELF": "bucket_side_p_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 80,
+     "rr": [
+      {
+       "SELF": "bucket_side_mf_r1.flac"
+      },
+      {
+       "SELF": "bucket_side_mf_r2.flac"
+      },
+      {
+       "SELF": "bucket_side_mf_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "bucket_side_f_r1.flac"
+      },
+      {
+       "SELF": "bucket_side_f_r2.flac"
+      },
+      {
+       "SELF": "bucket_side_f_r3.flac"
+      },
+      {
+       "SELF": "bucket_side_f_r4.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "ABS bucket - side (3 dynamics, round robin)"
+  },
+  {
+   "id": "adufe_ag_open",
+   "name": "ADUFE G OPEN",
+   "family": "tom",
+   "kit": "ADUFE",
+   "multimic": false,
+   "gain_db": -6.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 25,
+     "rr": [
+      {
+       "SELF": "adufe_ag_open_pp.flac"
+      }
+     ]
+    },
+    {
+     "vel": 50,
+     "rr": [
+      {
+       "SELF": "adufe_ag_open_p.flac"
+      }
+     ]
+    },
+    {
+     "vel": 80,
+     "rr": [
+      {
+       "SELF": "adufe_ag_open_mf.flac"
+      }
+     ]
+    },
+    {
+     "vel": 105,
+     "rr": [
+      {
+       "SELF": "adufe_ag_open_f.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "adufe_ag_open_ff.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Adufe Grande - Open (5 dynamics)"
+  },
+  {
+   "id": "adufe_ag_slap",
+   "name": "ADUFE G SLAP",
+   "family": "snare",
+   "kit": "ADUFE",
+   "multimic": false,
+   "gain_db": -6.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 25,
+     "rr": [
+      {
+       "SELF": "adufe_ag_slap_pp.flac"
+      }
+     ]
+    },
+    {
+     "vel": 50,
+     "rr": [
+      {
+       "SELF": "adufe_ag_slap_p.flac"
+      }
+     ]
+    },
+    {
+     "vel": 80,
+     "rr": [
+      {
+       "SELF": "adufe_ag_slap_mf.flac"
+      }
+     ]
+    },
+    {
+     "vel": 105,
+     "rr": [
+      {
+       "SELF": "adufe_ag_slap_f.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "adufe_ag_slap_ff.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Adufe Grande - Slap (5 dynamics)"
+  },
+  {
+   "id": "adufe_ag_mute",
+   "name": "ADUFE G MUTE",
+   "family": "tom",
+   "kit": "ADUFE",
+   "multimic": false,
+   "gain_db": -7.55,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 25,
+     "rr": [
+      {
+       "SELF": "adufe_ag_mute_pp.flac"
+      }
+     ]
+    },
+    {
+     "vel": 50,
+     "rr": [
+      {
+       "SELF": "adufe_ag_mute_p.flac"
+      }
+     ]
+    },
+    {
+     "vel": 80,
+     "rr": [
+      {
+       "SELF": "adufe_ag_mute_mf.flac"
+      }
+     ]
+    },
+    {
+     "vel": 105,
+     "rr": [
+      {
+       "SELF": "adufe_ag_mute_f.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "adufe_ag_mute_ff.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Adufe Grande - Mute (5 dynamics)"
+  },
+  {
+   "id": "adufe_am_open",
+   "name": "ADUFE M OPEN",
+   "family": "tom",
+   "kit": "ADUFE",
+   "multimic": false,
+   "gain_db": -6.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 25,
+     "rr": [
+      {
+       "SELF": "adufe_am_open_pp.flac"
+      }
+     ]
+    },
+    {
+     "vel": 50,
+     "rr": [
+      {
+       "SELF": "adufe_am_open_p.flac"
+      }
+     ]
+    },
+    {
+     "vel": 80,
+     "rr": [
+      {
+       "SELF": "adufe_am_open_mf.flac"
+      }
+     ]
+    },
+    {
+     "vel": 105,
+     "rr": [
+      {
+       "SELF": "adufe_am_open_f.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "adufe_am_open_ff.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Adufe M\u00e9dio - Open (5 dynamics)"
+  },
+  {
+   "id": "adufe_am_slap",
+   "name": "ADUFE M SLAP",
+   "family": "snare",
+   "kit": "ADUFE",
+   "multimic": false,
+   "gain_db": -6.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 25,
+     "rr": [
+      {
+       "SELF": "adufe_am_slap_pp.flac"
+      }
+     ]
+    },
+    {
+     "vel": 50,
+     "rr": [
+      {
+       "SELF": "adufe_am_slap_p.flac"
+      }
+     ]
+    },
+    {
+     "vel": 80,
+     "rr": [
+      {
+       "SELF": "adufe_am_slap_mf.flac"
+      }
+     ]
+    },
+    {
+     "vel": 105,
+     "rr": [
+      {
+       "SELF": "adufe_am_slap_f.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "adufe_am_slap_ff.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Adufe M\u00e9dio - Slap (5 dynamics)"
+  },
+  {
+   "id": "adufe_am_mute",
+   "name": "ADUFE M MUTE",
+   "family": "tom",
+   "kit": "ADUFE",
+   "multimic": false,
+   "gain_db": -8.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 25,
+     "rr": [
+      {
+       "SELF": "adufe_am_mute_pp.flac"
+      }
+     ]
+    },
+    {
+     "vel": 50,
+     "rr": [
+      {
+       "SELF": "adufe_am_mute_p.flac"
+      }
+     ]
+    },
+    {
+     "vel": 80,
+     "rr": [
+      {
+       "SELF": "adufe_am_mute_mf.flac"
+      }
+     ]
+    },
+    {
+     "vel": 105,
+     "rr": [
+      {
+       "SELF": "adufe_am_mute_f.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "adufe_am_mute_ff.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Adufe M\u00e9dio - Mute (5 dynamics)"
+  },
+  {
+   "id": "adufe_af_open",
+   "name": "ADUFE F OPEN",
+   "family": "perc",
+   "kit": "ADUFE",
+   "multimic": false,
+   "gain_db": -6.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 25,
+     "rr": [
+      {
+       "SELF": "adufe_af_open_pp.flac"
+      }
+     ]
+    },
+    {
+     "vel": 50,
+     "rr": [
+      {
+       "SELF": "adufe_af_open_p.flac"
+      }
+     ]
+    },
+    {
+     "vel": 80,
+     "rr": [
+      {
+       "SELF": "adufe_af_open_mf.flac"
+      }
+     ]
+    },
+    {
+     "vel": 105,
+     "rr": [
+      {
+       "SELF": "adufe_af_open_f.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "adufe_af_open_ff.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Adufe Afina\u00e7\u00e3o - Open (5 dynamics)"
+  },
+  {
+   "id": "adufe_af_slap",
+   "name": "ADUFE F SLAP",
+   "family": "snare",
+   "kit": "ADUFE",
+   "multimic": false,
+   "gain_db": -0.98,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 25,
+     "rr": [
+      {
+       "SELF": "adufe_af_slap_pp.flac"
+      }
+     ]
+    },
+    {
+     "vel": 50,
+     "rr": [
+      {
+       "SELF": "adufe_af_slap_p.flac"
+      }
+     ]
+    },
+    {
+     "vel": 80,
+     "rr": [
+      {
+       "SELF": "adufe_af_slap_mf.flac"
+      }
+     ]
+    },
+    {
+     "vel": 105,
+     "rr": [
+      {
+       "SELF": "adufe_af_slap_f.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "adufe_af_slap_ff.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Adufe Afina\u00e7\u00e3o - Slap (5 dynamics)"
+  },
+  {
+   "id": "adufe_af_mute",
+   "name": "ADUFE F MUTE",
+   "family": "perc",
+   "kit": "ADUFE",
+   "multimic": false,
+   "gain_db": -8.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 25,
+     "rr": [
+      {
+       "SELF": "adufe_af_mute_pp.flac"
+      }
+     ]
+    },
+    {
+     "vel": 50,
+     "rr": [
+      {
+       "SELF": "adufe_af_mute_p.flac"
+      }
+     ]
+    },
+    {
+     "vel": 80,
+     "rr": [
+      {
+       "SELF": "adufe_af_mute_mf.flac"
+      }
+     ]
+    },
+    {
+     "vel": 105,
+     "rr": [
+      {
+       "SELF": "adufe_af_mute_f.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "adufe_af_mute_ff.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Adufe Afina\u00e7\u00e3o - Mute (5 dynamics)"
+  },
+  {
+   "id": "roto_1",
+   "name": "ROTO TOM 1",
+   "family": "tom",
+   "kit": "ROTO",
+   "multimic": false,
+   "gain_db": -6.88,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "roto_1_01.flac"
+      },
+      {
+       "SELF": "roto_1_02.flac"
+      },
+      {
+       "SELF": "roto_1_03.flac"
+      },
+      {
+       "SELF": "roto_1_04.flac"
+      },
+      {
+       "SELF": "roto_1_05.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Rototom 1 (5 round robins)"
+  },
+  {
+   "id": "roto_2",
+   "name": "ROTO TOM 2",
+   "family": "tom",
+   "kit": "ROTO",
+   "multimic": false,
+   "gain_db": -7.04,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "roto_2_01.flac"
+      },
+      {
+       "SELF": "roto_2_02.flac"
+      },
+      {
+       "SELF": "roto_2_03.flac"
+      },
+      {
+       "SELF": "roto_2_04.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Rototom 2 (4 round robins)"
+  },
+  {
+   "id": "roto_3",
+   "name": "ROTO TOM 3",
+   "family": "tom",
+   "kit": "ROTO",
+   "multimic": false,
+   "gain_db": -6.72,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "roto_3_01.flac"
+      },
+      {
+       "SELF": "roto_3_02.flac"
+      },
+      {
+       "SELF": "roto_3_03.flac"
+      },
+      {
+       "SELF": "roto_3_04.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Rototom 3 (4 round robins)"
+  },
+  {
+   "id": "swell",
+   "name": "SWELL",
+   "family": "cymbal",
+   "kit": "SWELL",
+   "multimic": false,
+   "gain_db": -6.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 22,
+     "rr": [
+      {
+       "SELF": "swell_pp_r1.flac"
+      },
+      {
+       "SELF": "swell_pp_r2.flac"
+      }
+     ]
+    },
+    {
+     "vel": 43,
+     "rr": [
+      {
+       "SELF": "swell_p_r1.flac"
+      },
+      {
+       "SELF": "swell_p_r2.flac"
+      }
+     ]
+    },
+    {
+     "vel": 64,
+     "rr": [
+      {
+       "SELF": "swell_mp_r1.flac"
+      },
+      {
+       "SELF": "swell_mp_r2.flac"
+      }
+     ]
+    },
+    {
+     "vel": 85,
+     "rr": [
+      {
+       "SELF": "swell_mf_r1.flac"
+      },
+      {
+       "SELF": "swell_mf_r2.flac"
+      }
+     ]
+    },
+    {
+     "vel": 106,
+     "rr": [
+      {
+       "SELF": "swell_f_r1.flac"
+      },
+      {
+       "SELF": "swell_f_r2.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "swell_ff_r1.flac"
+      },
+      {
+       "SELF": "swell_ff_r2.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Mallet cymbal swell, 2 s rise (6 dynamics x 2 rr)"
+  }
+ ]
+}
