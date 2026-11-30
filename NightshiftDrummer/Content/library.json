@@ -1962,6 +1962,3790 @@
     }
    ],
    "desc": "Mallet cymbal swell, 2 s rise (6 dynamics x 2 rr)"
+  },
+  {
+   "id": "march_center",
+   "name": "MARCH SNARE",
+   "family": "snare",
+   "kit": "MARCHING",
+   "multimic": false,
+   "gain_db": -3.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 47,
+     "rr": [
+      {
+       "SELF": "march_center_v47_r1.flac"
+      },
+      {
+       "SELF": "march_center_v47_r2.flac"
+      },
+      {
+       "SELF": "march_center_v47_r3.flac"
+      },
+      {
+       "SELF": "march_center_v47_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 63,
+     "rr": [
+      {
+       "SELF": "march_center_v63_r1.flac"
+      },
+      {
+       "SELF": "march_center_v63_r2.flac"
+      },
+      {
+       "SELF": "march_center_v63_r3.flac"
+      },
+      {
+       "SELF": "march_center_v63_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 79,
+     "rr": [
+      {
+       "SELF": "march_center_v79_r1.flac"
+      },
+      {
+       "SELF": "march_center_v79_r2.flac"
+      },
+      {
+       "SELF": "march_center_v79_r3.flac"
+      },
+      {
+       "SELF": "march_center_v79_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 95,
+     "rr": [
+      {
+       "SELF": "march_center_v95_r1.flac"
+      },
+      {
+       "SELF": "march_center_v95_r2.flac"
+      },
+      {
+       "SELF": "march_center_v95_r3.flac"
+      },
+      {
+       "SELF": "march_center_v95_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 111,
+     "rr": [
+      {
+       "SELF": "march_center_v111_r1.flac"
+      },
+      {
+       "SELF": "march_center_v111_r2.flac"
+      },
+      {
+       "SELF": "march_center_v111_r3.flac"
+      },
+      {
+       "SELF": "march_center_v111_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "march_center_v127_r1.flac"
+      },
+      {
+       "SELF": "march_center_v127_r2.flac"
+      },
+      {
+       "SELF": "march_center_v127_r3.flac"
+      },
+      {
+       "SELF": "march_center_v127_r4.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Marching snare - legcenter (6 dynamics, 4 rr, top mic)"
+  },
+  {
+   "id": "march_edge",
+   "name": "MARCH EDGE",
+   "family": "snare",
+   "kit": "MARCHING",
+   "multimic": false,
+   "gain_db": -3.84,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 47,
+     "rr": [
+      {
+       "SELF": "march_edge_v47_r1.flac"
+      },
+      {
+       "SELF": "march_edge_v47_r2.flac"
+      },
+      {
+       "SELF": "march_edge_v47_r3.flac"
+      },
+      {
+       "SELF": "march_edge_v47_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 63,
+     "rr": [
+      {
+       "SELF": "march_edge_v63_r1.flac"
+      },
+      {
+       "SELF": "march_edge_v63_r2.flac"
+      },
+      {
+       "SELF": "march_edge_v63_r3.flac"
+      },
+      {
+       "SELF": "march_edge_v63_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 79,
+     "rr": [
+      {
+       "SELF": "march_edge_v79_r1.flac"
+      },
+      {
+       "SELF": "march_edge_v79_r2.flac"
+      },
+      {
+       "SELF": "march_edge_v79_r3.flac"
+      },
+      {
+       "SELF": "march_edge_v79_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 95,
+     "rr": [
+      {
+       "SELF": "march_edge_v95_r1.flac"
+      },
+      {
+       "SELF": "march_edge_v95_r2.flac"
+      },
+      {
+       "SELF": "march_edge_v95_r3.flac"
+      },
+      {
+       "SELF": "march_edge_v95_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 111,
+     "rr": [
+      {
+       "SELF": "march_edge_v111_r1.flac"
+      },
+      {
+       "SELF": "march_edge_v111_r2.flac"
+      },
+      {
+       "SELF": "march_edge_v111_r3.flac"
+      },
+      {
+       "SELF": "march_edge_v111_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "march_edge_v127_r1.flac"
+      },
+      {
+       "SELF": "march_edge_v127_r2.flac"
+      },
+      {
+       "SELF": "march_edge_v127_r3.flac"
+      },
+      {
+       "SELF": "march_edge_v127_r4.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Marching snare - legedge (6 dynamics, 4 rr, top mic)"
+  },
+  {
+   "id": "march_rim",
+   "name": "MARCH RIM",
+   "family": "snare",
+   "kit": "MARCHING",
+   "multimic": false,
+   "gain_db": -3.01,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "march_rim_v127_r1.flac"
+      },
+      {
+       "SELF": "march_rim_v127_r2.flac"
+      },
+      {
+       "SELF": "march_rim_v127_r3.flac"
+      },
+      {
+       "SELF": "march_rim_v127_r4.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Marching snare - shotrim (1 dynamics, 4 rr, top mic)"
+  },
+  {
+   "id": "march_click",
+   "name": "MARCH CLICK",
+   "family": "snare",
+   "kit": "MARCHING",
+   "multimic": false,
+   "gain_db": -6.99,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 47,
+     "rr": [
+      {
+       "SELF": "march_click_v47_r1.flac"
+      },
+      {
+       "SELF": "march_click_v47_r2.flac"
+      },
+      {
+       "SELF": "march_click_v47_r3.flac"
+      },
+      {
+       "SELF": "march_click_v47_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 63,
+     "rr": [
+      {
+       "SELF": "march_click_v63_r1.flac"
+      },
+      {
+       "SELF": "march_click_v63_r2.flac"
+      },
+      {
+       "SELF": "march_click_v63_r3.flac"
+      },
+      {
+       "SELF": "march_click_v63_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 79,
+     "rr": [
+      {
+       "SELF": "march_click_v79_r1.flac"
+      },
+      {
+       "SELF": "march_click_v79_r2.flac"
+      },
+      {
+       "SELF": "march_click_v79_r3.flac"
+      },
+      {
+       "SELF": "march_click_v79_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 95,
+     "rr": [
+      {
+       "SELF": "march_click_v95_r1.flac"
+      },
+      {
+       "SELF": "march_click_v95_r2.flac"
+      },
+      {
+       "SELF": "march_click_v95_r3.flac"
+      },
+      {
+       "SELF": "march_click_v95_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 111,
+     "rr": [
+      {
+       "SELF": "march_click_v111_r1.flac"
+      },
+      {
+       "SELF": "march_click_v111_r2.flac"
+      },
+      {
+       "SELF": "march_click_v111_r3.flac"
+      },
+      {
+       "SELF": "march_click_v111_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "march_click_v127_r1.flac"
+      },
+      {
+       "SELF": "march_click_v127_r2.flac"
+      },
+      {
+       "SELF": "march_click_v127_r3.flac"
+      },
+      {
+       "SELF": "march_click_v127_r4.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Marching snare - clickrim (6 dynamics, 4 rr, top mic)"
+  },
+  {
+   "id": "march_flam",
+   "name": "MARCH FLAM",
+   "family": "snare",
+   "kit": "MARCHING",
+   "multimic": false,
+   "gain_db": -3.98,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 47,
+     "rr": [
+      {
+       "SELF": "march_flam_v47_r1.flac"
+      },
+      {
+       "SELF": "march_flam_v47_r2.flac"
+      },
+      {
+       "SELF": "march_flam_v47_r3.flac"
+      },
+      {
+       "SELF": "march_flam_v47_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 63,
+     "rr": [
+      {
+       "SELF": "march_flam_v63_r1.flac"
+      },
+      {
+       "SELF": "march_flam_v63_r2.flac"
+      },
+      {
+       "SELF": "march_flam_v63_r3.flac"
+      },
+      {
+       "SELF": "march_flam_v63_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 79,
+     "rr": [
+      {
+       "SELF": "march_flam_v79_r1.flac"
+      },
+      {
+       "SELF": "march_flam_v79_r2.flac"
+      },
+      {
+       "SELF": "march_flam_v79_r3.flac"
+      },
+      {
+       "SELF": "march_flam_v79_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 95,
+     "rr": [
+      {
+       "SELF": "march_flam_v95_r1.flac"
+      },
+      {
+       "SELF": "march_flam_v95_r2.flac"
+      },
+      {
+       "SELF": "march_flam_v95_r3.flac"
+      },
+      {
+       "SELF": "march_flam_v95_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 111,
+     "rr": [
+      {
+       "SELF": "march_flam_v111_r1.flac"
+      },
+      {
+       "SELF": "march_flam_v111_r2.flac"
+      },
+      {
+       "SELF": "march_flam_v111_r3.flac"
+      },
+      {
+       "SELF": "march_flam_v111_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "march_flam_v127_r1.flac"
+      },
+      {
+       "SELF": "march_flam_v127_r2.flac"
+      },
+      {
+       "SELF": "march_flam_v127_r3.flac"
+      },
+      {
+       "SELF": "march_flam_v127_r4.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Marching snare - flam (6 dynamics, 4 rr, top mic)"
+  },
+  {
+   "id": "march_buzz",
+   "name": "MARCH BUZZ",
+   "family": "snare",
+   "kit": "MARCHING",
+   "multimic": false,
+   "gain_db": -6.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 47,
+     "rr": [
+      {
+       "SELF": "march_buzz_v47_r1.flac"
+      },
+      {
+       "SELF": "march_buzz_v47_r2.flac"
+      },
+      {
+       "SELF": "march_buzz_v47_r3.flac"
+      },
+      {
+       "SELF": "march_buzz_v47_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 63,
+     "rr": [
+      {
+       "SELF": "march_buzz_v63_r1.flac"
+      },
+      {
+       "SELF": "march_buzz_v63_r2.flac"
+      },
+      {
+       "SELF": "march_buzz_v63_r3.flac"
+      },
+      {
+       "SELF": "march_buzz_v63_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 79,
+     "rr": [
+      {
+       "SELF": "march_buzz_v79_r1.flac"
+      },
+      {
+       "SELF": "march_buzz_v79_r2.flac"
+      },
+      {
+       "SELF": "march_buzz_v79_r3.flac"
+      },
+      {
+       "SELF": "march_buzz_v79_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 95,
+     "rr": [
+      {
+       "SELF": "march_buzz_v95_r1.flac"
+      },
+      {
+       "SELF": "march_buzz_v95_r2.flac"
+      },
+      {
+       "SELF": "march_buzz_v95_r3.flac"
+      },
+      {
+       "SELF": "march_buzz_v95_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 111,
+     "rr": [
+      {
+       "SELF": "march_buzz_v111_r1.flac"
+      },
+      {
+       "SELF": "march_buzz_v111_r2.flac"
+      },
+      {
+       "SELF": "march_buzz_v111_r3.flac"
+      },
+      {
+       "SELF": "march_buzz_v111_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "march_buzz_v127_r1.flac"
+      },
+      {
+       "SELF": "march_buzz_v127_r2.flac"
+      },
+      {
+       "SELF": "march_buzz_v127_r3.flac"
+      },
+      {
+       "SELF": "march_buzz_v127_r4.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Marching snare - buzzpressedcenter (6 dynamics, 4 rr, top mic)"
+  },
+  {
+   "id": "march_back",
+   "name": "MARCH BACK",
+   "family": "perc",
+   "kit": "MARCHING",
+   "multimic": false,
+   "gain_db": -7.93,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 47,
+     "rr": [
+      {
+       "SELF": "march_back_v47_r1.flac"
+      },
+      {
+       "SELF": "march_back_v47_r2.flac"
+      },
+      {
+       "SELF": "march_back_v47_r3.flac"
+      },
+      {
+       "SELF": "march_back_v47_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 63,
+     "rr": [
+      {
+       "SELF": "march_back_v63_r1.flac"
+      },
+      {
+       "SELF": "march_back_v63_r2.flac"
+      },
+      {
+       "SELF": "march_back_v63_r3.flac"
+      },
+      {
+       "SELF": "march_back_v63_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 79,
+     "rr": [
+      {
+       "SELF": "march_back_v79_r1.flac"
+      },
+      {
+       "SELF": "march_back_v79_r2.flac"
+      },
+      {
+       "SELF": "march_back_v79_r3.flac"
+      },
+      {
+       "SELF": "march_back_v79_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 95,
+     "rr": [
+      {
+       "SELF": "march_back_v95_r1.flac"
+      },
+      {
+       "SELF": "march_back_v95_r2.flac"
+      },
+      {
+       "SELF": "march_back_v95_r3.flac"
+      },
+      {
+       "SELF": "march_back_v95_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 111,
+     "rr": [
+      {
+       "SELF": "march_back_v111_r1.flac"
+      },
+      {
+       "SELF": "march_back_v111_r2.flac"
+      },
+      {
+       "SELF": "march_back_v111_r3.flac"
+      },
+      {
+       "SELF": "march_back_v111_r4.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "march_back_v127_r6.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Marching snare - backstick (6 dynamics, 4 rr, top mic)"
+  },
+  {
+   "id": "march_sticks",
+   "name": "MARCH STICKS",
+   "family": "perc",
+   "kit": "MARCHING",
+   "multimic": false,
+   "gain_db": -11.84,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 47,
+     "rr": [
+      {
+       "SELF": "march_sticks_v47_r1.flac"
+      }
+     ]
+    },
+    {
+     "vel": 63,
+     "rr": [
+      {
+       "SELF": "march_sticks_v63_r1.flac"
+      }
+     ]
+    },
+    {
+     "vel": 79,
+     "rr": [
+      {
+       "SELF": "march_sticks_v79_r1.flac"
+      }
+     ]
+    },
+    {
+     "vel": 95,
+     "rr": [
+      {
+       "SELF": "march_sticks_v95_r1.flac"
+      }
+     ]
+    },
+    {
+     "vel": 111,
+     "rr": [
+      {
+       "SELF": "march_sticks_v111_r1.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "march_sticks_v127_r1.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Marching snare - clicksticks (6 dynamics, 4 rr, top mic)"
+  },
+  {
+   "id": "tenor_1",
+   "name": "TENOR 1",
+   "family": "tom",
+   "kit": "TENORS",
+   "multimic": false,
+   "gain_db": -5.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 47,
+     "rr": [
+      {
+       "SELF": "tenor1_v47_r1.flac"
+      },
+      {
+       "SELF": "tenor1_v47_r2.flac"
+      },
+      {
+       "SELF": "tenor1_v47_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 63,
+     "rr": [
+      {
+       "SELF": "tenor1_v63_r1.flac"
+      },
+      {
+       "SELF": "tenor1_v63_r2.flac"
+      },
+      {
+       "SELF": "tenor1_v63_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 79,
+     "rr": [
+      {
+       "SELF": "tenor1_v79_r1.flac"
+      },
+      {
+       "SELF": "tenor1_v79_r2.flac"
+      },
+      {
+       "SELF": "tenor1_v79_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 95,
+     "rr": [
+      {
+       "SELF": "tenor1_v95_r1.flac"
+      },
+      {
+       "SELF": "tenor1_v95_r2.flac"
+      },
+      {
+       "SELF": "tenor1_v95_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 111,
+     "rr": [
+      {
+       "SELF": "tenor1_v111_r1.flac"
+      },
+      {
+       "SELF": "tenor1_v111_r2.flac"
+      },
+      {
+       "SELF": "tenor1_v111_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "tenor1_v127_r1.flac"
+      },
+      {
+       "SELF": "tenor1_v127_r2.flac"
+      },
+      {
+       "SELF": "tenor1_v127_r3.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Marching tenor drum 1 (6 dynamics, 3 rr, top mic)"
+  },
+  {
+   "id": "tenor_2",
+   "name": "TENOR 2",
+   "family": "tom",
+   "kit": "TENORS",
+   "multimic": false,
+   "gain_db": -5.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 47,
+     "rr": [
+      {
+       "SELF": "tenor2_v47_r1.flac"
+      },
+      {
+       "SELF": "tenor2_v47_r2.flac"
+      },
+      {
+       "SELF": "tenor2_v47_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 63,
+     "rr": [
+      {
+       "SELF": "tenor2_v63_r1.flac"
+      },
+      {
+       "SELF": "tenor2_v63_r2.flac"
+      },
+      {
+       "SELF": "tenor2_v63_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 79,
+     "rr": [
+      {
+       "SELF": "tenor2_v79_r1.flac"
+      },
+      {
+       "SELF": "tenor2_v79_r2.flac"
+      },
+      {
+       "SELF": "tenor2_v79_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 95,
+     "rr": [
+      {
+       "SELF": "tenor2_v95_r1.flac"
+      },
+      {
+       "SELF": "tenor2_v95_r2.flac"
+      },
+      {
+       "SELF": "tenor2_v95_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 111,
+     "rr": [
+      {
+       "SELF": "tenor2_v111_r1.flac"
+      },
+      {
+       "SELF": "tenor2_v111_r2.flac"
+      },
+      {
+       "SELF": "tenor2_v111_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "tenor2_v127_r1.flac"
+      },
+      {
+       "SELF": "tenor2_v127_r2.flac"
+      },
+      {
+       "SELF": "tenor2_v127_r3.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Marching tenor drum 2 (6 dynamics, 3 rr, top mic)"
+  },
+  {
+   "id": "tenor_3",
+   "name": "TENOR 3",
+   "family": "tom",
+   "kit": "TENORS",
+   "multimic": false,
+   "gain_db": -5.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 47,
+     "rr": [
+      {
+       "SELF": "tenor3_v47_r1.flac"
+      },
+      {
+       "SELF": "tenor3_v47_r2.flac"
+      },
+      {
+       "SELF": "tenor3_v47_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 63,
+     "rr": [
+      {
+       "SELF": "tenor3_v63_r1.flac"
+      },
+      {
+       "SELF": "tenor3_v63_r2.flac"
+      },
+      {
+       "SELF": "tenor3_v63_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 79,
+     "rr": [
+      {
+       "SELF": "tenor3_v79_r1.flac"
+      },
+      {
+       "SELF": "tenor3_v79_r2.flac"
+      },
+      {
+       "SELF": "tenor3_v79_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 95,
+     "rr": [
+      {
+       "SELF": "tenor3_v95_r1.flac"
+      },
+      {
+       "SELF": "tenor3_v95_r2.flac"
+      },
+      {
+       "SELF": "tenor3_v95_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 111,
+     "rr": [
+      {
+       "SELF": "tenor3_v111_r1.flac"
+      },
+      {
+       "SELF": "tenor3_v111_r2.flac"
+      },
+      {
+       "SELF": "tenor3_v111_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "tenor3_v127_r1.flac"
+      },
+      {
+       "SELF": "tenor3_v127_r2.flac"
+      },
+      {
+       "SELF": "tenor3_v127_r3.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Marching tenor drum 3 (6 dynamics, 3 rr, top mic)"
+  },
+  {
+   "id": "tenor_4",
+   "name": "TENOR 4",
+   "family": "tom",
+   "kit": "TENORS",
+   "multimic": false,
+   "gain_db": -5.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 47,
+     "rr": [
+      {
+       "SELF": "tenor4_v47_r1.flac"
+      },
+      {
+       "SELF": "tenor4_v47_r2.flac"
+      },
+      {
+       "SELF": "tenor4_v47_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 63,
+     "rr": [
+      {
+       "SELF": "tenor4_v63_r1.flac"
+      },
+      {
+       "SELF": "tenor4_v63_r2.flac"
+      },
+      {
+       "SELF": "tenor4_v63_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 79,
+     "rr": [
+      {
+       "SELF": "tenor4_v79_r1.flac"
+      },
+      {
+       "SELF": "tenor4_v79_r2.flac"
+      },
+      {
+       "SELF": "tenor4_v79_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 95,
+     "rr": [
+      {
+       "SELF": "tenor4_v95_r1.flac"
+      },
+      {
+       "SELF": "tenor4_v95_r2.flac"
+      },
+      {
+       "SELF": "tenor4_v95_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 111,
+     "rr": [
+      {
+       "SELF": "tenor4_v111_r1.flac"
+      },
+      {
+       "SELF": "tenor4_v111_r2.flac"
+      },
+      {
+       "SELF": "tenor4_v111_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "tenor4_v127_r1.flac"
+      },
+      {
+       "SELF": "tenor4_v127_r2.flac"
+      },
+      {
+       "SELF": "tenor4_v127_r3.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Marching tenor drum 4 (6 dynamics, 3 rr, top mic)"
+  },
+  {
+   "id": "tenor_5",
+   "name": "TENOR 5",
+   "family": "tom",
+   "kit": "TENORS",
+   "multimic": false,
+   "gain_db": -5.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 47,
+     "rr": [
+      {
+       "SELF": "tenor5_v47_r1.flac"
+      },
+      {
+       "SELF": "tenor5_v47_r2.flac"
+      },
+      {
+       "SELF": "tenor5_v47_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 63,
+     "rr": [
+      {
+       "SELF": "tenor5_v63_r1.flac"
+      },
+      {
+       "SELF": "tenor5_v63_r2.flac"
+      },
+      {
+       "SELF": "tenor5_v63_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 79,
+     "rr": [
+      {
+       "SELF": "tenor5_v79_r1.flac"
+      },
+      {
+       "SELF": "tenor5_v79_r2.flac"
+      },
+      {
+       "SELF": "tenor5_v79_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 95,
+     "rr": [
+      {
+       "SELF": "tenor5_v95_r1.flac"
+      },
+      {
+       "SELF": "tenor5_v95_r2.flac"
+      },
+      {
+       "SELF": "tenor5_v95_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 111,
+     "rr": [
+      {
+       "SELF": "tenor5_v111_r1.flac"
+      },
+      {
+       "SELF": "tenor5_v111_r2.flac"
+      },
+      {
+       "SELF": "tenor5_v111_r3.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "tenor5_v127_r1.flac"
+      },
+      {
+       "SELF": "tenor5_v127_r2.flac"
+      },
+      {
+       "SELF": "tenor5_v127_r3.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Marching tenor drum 5 (6 dynamics, 3 rr, top mic)"
+  },
+  {
+   "id": "x5_wild_01",
+   "name": "X5 WILD 01",
+   "family": "tom",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -1.88,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_wild_01.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Wild_Drums' note 1 (family guessed: tom)"
+  },
+  {
+   "id": "x5_wild_02",
+   "name": "X5 WILD 02",
+   "family": "tom",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -2.55,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_wild_02.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Wild_Drums' note 2 (family guessed: tom)"
+  },
+  {
+   "id": "x5_wild_03",
+   "name": "X5 WILD 03",
+   "family": "tom",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -4.04,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_wild_03.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Wild_Drums' note 3 (family guessed: tom)"
+  },
+  {
+   "id": "x5_wild_04",
+   "name": "X5 WILD 04",
+   "family": "tom",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -5.28,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_wild_04.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Wild_Drums' note 4 (family guessed: tom)"
+  },
+  {
+   "id": "x5_wild_05",
+   "name": "X5 WILD 05",
+   "family": "snare",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -5.97,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_wild_05.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Wild_Drums' note 5 (family guessed: snare)"
+  },
+  {
+   "id": "x5_wild_06",
+   "name": "X5 WILD 06",
+   "family": "cymbal",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -3.46,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_wild_06.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Wild_Drums' note 6 (family guessed: cymbal)"
+  },
+  {
+   "id": "x5_wild_07",
+   "name": "X5 WILD 07",
+   "family": "snare",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -3.72,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_wild_07.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Wild_Drums' note 7 (family guessed: snare)"
+  },
+  {
+   "id": "x5_wild_08",
+   "name": "X5 WILD 08",
+   "family": "cymbal",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -6.42,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_wild_08.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Wild_Drums' note 8 (family guessed: cymbal)"
+  },
+  {
+   "id": "x5_wild_09",
+   "name": "X5 WILD 09",
+   "family": "cymbal",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -1.56,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_wild_09.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Wild_Drums' note 9 (family guessed: cymbal)"
+  },
+  {
+   "id": "x5_rap_01",
+   "name": "X5 RAP 01",
+   "family": "kick",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -5.01,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_rap_01.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Rap_Tool_Kit' note 1 (family guessed: kick)"
+  },
+  {
+   "id": "x5_rap_02",
+   "name": "X5 RAP 02",
+   "family": "tom",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -6.41,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_rap_02.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Rap_Tool_Kit' note 2 (family guessed: tom)"
+  },
+  {
+   "id": "x5_rap_03",
+   "name": "X5 RAP 03",
+   "family": "tom",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -6.12,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_rap_03.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Rap_Tool_Kit' note 3 (family guessed: tom)"
+  },
+  {
+   "id": "x5_rap_04",
+   "name": "X5 RAP 04",
+   "family": "tom",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -7.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_rap_04.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Rap_Tool_Kit' note 4 (family guessed: tom)"
+  },
+  {
+   "id": "x5_rap_05",
+   "name": "X5 RAP 05",
+   "family": "snare",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -3.52,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_rap_05.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Rap_Tool_Kit' note 5 (family guessed: snare)"
+  },
+  {
+   "id": "x5_rap_06",
+   "name": "X5 RAP 06",
+   "family": "snare",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": 2.55,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_rap_06.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Rap_Tool_Kit' note 6 (family guessed: snare)"
+  },
+  {
+   "id": "x5_rap_07",
+   "name": "X5 RAP 07",
+   "family": "tom",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -4.73,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_rap_07.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Rap_Tool_Kit' note 7 (family guessed: tom)"
+  },
+  {
+   "id": "x5_rap_08",
+   "name": "X5 RAP 08",
+   "family": "hat",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": 1.7,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_rap_08.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Rap_Tool_Kit' note 8 (family guessed: hat)"
+  },
+  {
+   "id": "x5_rap_09",
+   "name": "X5 RAP 09",
+   "family": "snare",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": 4.88,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_rap_09.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Rap_Tool_Kit' note 9 (family guessed: snare)"
+  },
+  {
+   "id": "x5_rap_10",
+   "name": "X5 RAP 10",
+   "family": "snare",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": 4.93,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_rap_10.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Rap_Tool_Kit' note 10 (family guessed: snare)"
+  },
+  {
+   "id": "x5_rap_11",
+   "name": "X5 RAP 11",
+   "family": "snare",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": 4.75,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_rap_11.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Rap_Tool_Kit' note 11 (family guessed: snare)"
+  },
+  {
+   "id": "x5_ultra_01",
+   "name": "X5 ULTRA 01",
+   "family": "tom",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -3.35,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_ultra_01.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Ultra_Perc' note 1 (family guessed: tom)"
+  },
+  {
+   "id": "x5_ultra_02",
+   "name": "X5 ULTRA 02",
+   "family": "tom",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -3.94,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_ultra_02.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Ultra_Perc' note 2 (family guessed: tom)"
+  },
+  {
+   "id": "x5_ultra_03",
+   "name": "X5 ULTRA 03",
+   "family": "tom",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -4.83,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_ultra_03.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Ultra_Perc' note 3 (family guessed: tom)"
+  },
+  {
+   "id": "x5_ultra_04",
+   "name": "X5 ULTRA 04",
+   "family": "tom",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -7.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_ultra_04.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Ultra_Perc' note 4 (family guessed: tom)"
+  },
+  {
+   "id": "x5_ultra_05",
+   "name": "X5 ULTRA 05",
+   "family": "perc",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -5.84,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_ultra_05.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Ultra_Perc' note 5 (family guessed: perc)"
+  },
+  {
+   "id": "x5_ultra_06",
+   "name": "X5 ULTRA 06",
+   "family": "perc",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -8.35,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_ultra_06.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Ultra_Perc' note 6 (family guessed: perc)"
+  },
+  {
+   "id": "x5_ultra_07",
+   "name": "X5 ULTRA 07",
+   "family": "perc",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -3.04,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_ultra_07.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Ultra_Perc' note 7 (family guessed: perc)"
+  },
+  {
+   "id": "x5_ultra_08",
+   "name": "X5 ULTRA 08",
+   "family": "perc",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -5.86,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_ultra_08.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Ultra_Perc' note 8 (family guessed: perc)"
+  },
+  {
+   "id": "x5_ultra_09",
+   "name": "X5 ULTRA 09",
+   "family": "cymbal",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -0.46,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_ultra_09.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Ultra_Perc' note 9 (family guessed: cymbal)"
+  },
+  {
+   "id": "x5_ultra_10",
+   "name": "X5 ULTRA 10",
+   "family": "cymbal",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": 2.47,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_ultra_10.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Ultra_Perc' note 10 (family guessed: cymbal)"
+  },
+  {
+   "id": "x5_ultra_11",
+   "name": "X5 ULTRA 11",
+   "family": "cymbal",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": 5.64,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_ultra_11.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Ultra_Perc' note 11 (family guessed: cymbal)"
+  },
+  {
+   "id": "x5_stick_01",
+   "name": "X5 STICK 01",
+   "family": "tom",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -7.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_stick_01.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Stick_Split' note 1 (family guessed: tom)"
+  },
+  {
+   "id": "x5_stick_02",
+   "name": "X5 STICK 02",
+   "family": "tom",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -5.32,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_stick_02.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Stick_Split' note 2 (family guessed: tom)"
+  },
+  {
+   "id": "x5_stick_03",
+   "name": "X5 STICK 03",
+   "family": "tom",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -6.8,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_stick_03.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Stick_Split' note 3 (family guessed: tom)"
+  },
+  {
+   "id": "x5_stick_04",
+   "name": "X5 STICK 04",
+   "family": "tom",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -5.63,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_stick_04.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Stick_Split' note 4 (family guessed: tom)"
+  },
+  {
+   "id": "x5_stick_05",
+   "name": "X5 STICK 05",
+   "family": "tom",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -4.71,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_stick_05.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Stick_Split' note 5 (family guessed: tom)"
+  },
+  {
+   "id": "x5_stick_06",
+   "name": "X5 STICK 06",
+   "family": "perc",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -7.6,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_stick_06.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Stick_Split' note 6 (family guessed: perc)"
+  },
+  {
+   "id": "x5_stick_07",
+   "name": "X5 STICK 07",
+   "family": "perc",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -6.82,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_stick_07.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Stick_Split' note 7 (family guessed: perc)"
+  },
+  {
+   "id": "x5_stick_08",
+   "name": "X5 STICK 08",
+   "family": "perc",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -6.54,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_stick_08.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Stick_Split' note 8 (family guessed: perc)"
+  },
+  {
+   "id": "x5_stick_09",
+   "name": "X5 STICK 09",
+   "family": "perc",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -6.62,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_stick_09.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Stick_Split' note 9 (family guessed: perc)"
+  },
+  {
+   "id": "x5_stick_10",
+   "name": "X5 STICK 10",
+   "family": "cymbal",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": -3.83,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_stick_10.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Stick_Split' note 10 (family guessed: cymbal)"
+  },
+  {
+   "id": "x5_stick_11",
+   "name": "X5 STICK 11",
+   "family": "cymbal",
+   "kit": "X5DR",
+   "multimic": false,
+   "gain_db": 0.6,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "x5_stick_11.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "X5DR patch 'Stick_Split' note 11 (family guessed: cymbal)"
+  },
+  {
+   "id": "m1_drum_l",
+   "name": "M1 DRUM L",
+   "family": "tom",
+   "kit": "M1",
+   "multimic": false,
+   "gain_db": -7.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "m1_drum_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "M1 patch 'Drum 3' note 1 (family guessed: tom)"
+  },
+  {
+   "id": "m1_drum_m",
+   "name": "M1 DRUM M",
+   "family": "snare",
+   "kit": "M1",
+   "multimic": false,
+   "gain_db": -1.8,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "m1_drum_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "M1 patch 'Drum 3' note 2 (family guessed: snare)"
+  },
+  {
+   "id": "m1_drum_h",
+   "name": "M1 DRUM H",
+   "family": "snare",
+   "kit": "M1",
+   "multimic": false,
+   "gain_db": 5.42,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "m1_drum_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "M1 patch 'Drum 3' note 3 (family guessed: snare)"
+  },
+  {
+   "id": "m1_block_l",
+   "name": "M1 BLOCK L",
+   "family": "perc",
+   "kit": "M1",
+   "multimic": false,
+   "gain_db": -6.68,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "m1_block_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "M1 patch 'Block' note 1"
+  },
+  {
+   "id": "m1_block_m",
+   "name": "M1 BLOCK M",
+   "family": "perc",
+   "kit": "M1",
+   "multimic": false,
+   "gain_db": -7.7,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "m1_block_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "M1 patch 'Block' note 2"
+  },
+  {
+   "id": "m1_block_h",
+   "name": "M1 BLOCK H",
+   "family": "perc",
+   "kit": "M1",
+   "multimic": false,
+   "gain_db": -10.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "m1_block_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "M1 patch 'Block' note 3"
+  },
+  {
+   "id": "m1_metal_l",
+   "name": "M1 METAL L",
+   "family": "perc",
+   "kit": "M1",
+   "multimic": false,
+   "gain_db": -10.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "m1_metal_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "M1 patch 'Metal Hit#55' note 1"
+  },
+  {
+   "id": "m1_metal_m",
+   "name": "M1 METAL M",
+   "family": "perc",
+   "kit": "M1",
+   "multimic": false,
+   "gain_db": -6.9,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "m1_metal_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "M1 patch 'Metal Hit#55' note 2"
+  },
+  {
+   "id": "m1_metal_h",
+   "name": "M1 METAL H",
+   "family": "perc",
+   "kit": "M1",
+   "multimic": false,
+   "gain_db": -4.35,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "m1_metal_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "M1 patch 'Metal Hit#55' note 3"
+  },
+  {
+   "id": "k1_kickbass",
+   "name": "K1 KICKBASS",
+   "family": "kick",
+   "kit": "K1R",
+   "multimic": false,
+   "gain_db": -2.13,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "k1_kickbass.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "K1R patch 'Kick Bass' note 1"
+  },
+  {
+   "id": "k1_heavy",
+   "name": "K1 HEAVY",
+   "family": "perc",
+   "kit": "K1R",
+   "multimic": false,
+   "gain_db": -6.1,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "k1_heavy.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "K1R patch 'Heavy Hitter' note 1"
+  },
+  {
+   "id": "jv_syndrum_l",
+   "name": "JV SYNDRUM L",
+   "family": "tom",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -4.88,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_syndrum_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Synth_Drum' note 1"
+  },
+  {
+   "id": "jv_syndrum_m",
+   "name": "JV SYNDRUM M",
+   "family": "tom",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -4.57,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_syndrum_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Synth_Drum' note 2"
+  },
+  {
+   "id": "jv_syndrum_h",
+   "name": "JV SYNDRUM H",
+   "family": "tom",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -6.99,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_syndrum_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Synth_Drum' note 3"
+  },
+  {
+   "id": "jv_taiko_l",
+   "name": "JV TAIKO L",
+   "family": "tom",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -7.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_taiko_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Taiko' note 1"
+  },
+  {
+   "id": "jv_taiko_m",
+   "name": "JV TAIKO M",
+   "family": "tom",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -6.88,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_taiko_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Taiko' note 2"
+  },
+  {
+   "id": "jv_taiko_h",
+   "name": "JV TAIKO H",
+   "family": "tom",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -5.69,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_taiko_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Taiko' note 3"
+  },
+  {
+   "id": "jv_dynotom_l",
+   "name": "JV DYNOTOM L",
+   "family": "tom",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -7.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_dynotom_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Dyno_Toms' note 1"
+  },
+  {
+   "id": "jv_dynotom_m",
+   "name": "JV DYNOTOM M",
+   "family": "tom",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -6.49,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_dynotom_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Dyno_Toms' note 2"
+  },
+  {
+   "id": "jv_dynotom_h",
+   "name": "JV DYNOTOM H",
+   "family": "tom",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -5.7,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_dynotom_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Dyno_Toms' note 3"
+  },
+  {
+   "id": "jv_melotom_l",
+   "name": "JV MELOTOM L",
+   "family": "tom",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -6.96,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_melotom_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Melo._Tom_1' note 1"
+  },
+  {
+   "id": "jv_melotom_m",
+   "name": "JV MELOTOM M",
+   "family": "tom",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -6.13,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_melotom_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Melo._Tom_1' note 2"
+  },
+  {
+   "id": "jv_melotom_h",
+   "name": "JV MELOTOM H",
+   "family": "tom",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -6.02,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_melotom_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Melo._Tom_1' note 3"
+  },
+  {
+   "id": "jv_dnb_l",
+   "name": "JV DNB L",
+   "family": "tom",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -6.33,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_dnb_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Drum_n_Bass' note 1 (family guessed: tom)"
+  },
+  {
+   "id": "jv_dnb_m",
+   "name": "JV DNB M",
+   "family": "tom",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -6.22,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_dnb_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Drum_n_Bass' note 2 (family guessed: tom)"
+  },
+  {
+   "id": "jv_dnb_h",
+   "name": "JV DNB H",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -10.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_dnb_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Drum_n_Bass' note 3 (family guessed: perc)"
+  },
+  {
+   "id": "jv_808_cow_l",
+   "name": "JV 808 COW L",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -10.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_808_cow_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'FazzyCow_808' note 1"
+  },
+  {
+   "id": "jv_808_cow_m",
+   "name": "JV 808 COW M",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -9.32,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_808_cow_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'FazzyCow_808' note 2"
+  },
+  {
+   "id": "jv_808_cow_h",
+   "name": "JV 808 COW H",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -7.23,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_808_cow_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'FazzyCow_808' note 3"
+  },
+  {
+   "id": "jv_agogo_l",
+   "name": "JV AGOGO L",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -10.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_agogo_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Agogo' note 1"
+  },
+  {
+   "id": "jv_agogo_m",
+   "name": "JV AGOGO M",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -9.01,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_agogo_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Agogo' note 2"
+  },
+  {
+   "id": "jv_agogo_h",
+   "name": "JV AGOGO H",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -6.18,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_agogo_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Agogo' note 3"
+  },
+  {
+   "id": "jv_block_l",
+   "name": "JV BLOCK L",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -9.15,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_block_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Woodblock' note 1"
+  },
+  {
+   "id": "jv_block_m",
+   "name": "JV BLOCK M",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -9.43,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_block_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Woodblock' note 2"
+  },
+  {
+   "id": "jv_block_h",
+   "name": "JV BLOCK H",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -9.99,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_block_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Woodblock' note 3"
+  },
+  {
+   "id": "jv_nomad_l",
+   "name": "JV NOMAD L",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -10.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_nomad_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Nomad_Perc' note 1"
+  },
+  {
+   "id": "jv_nomad_m",
+   "name": "JV NOMAD M",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -8.18,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_nomad_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Nomad_Perc' note 2"
+  },
+  {
+   "id": "jv_nomad_h",
+   "name": "JV NOMAD H",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -5.96,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_nomad_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Nomad_Perc' note 3"
+  },
+  {
+   "id": "jv_breath_l",
+   "name": "JV BREATH L",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -9.97,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_breath_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Breath_Drum' note 1"
+  },
+  {
+   "id": "jv_breath_m",
+   "name": "JV BREATH M",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -10.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_breath_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Breath_Drum' note 2"
+  },
+  {
+   "id": "jv_breath_h",
+   "name": "JV BREATH H",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -8.66,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_breath_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Breath_Drum' note 3"
+  },
+  {
+   "id": "jv_iron_l",
+   "name": "JV IRON L",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -10.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_iron_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Iron_Hit' note 1"
+  },
+  {
+   "id": "jv_iron_m",
+   "name": "JV IRON M",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -9.77,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_iron_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Iron_Hit' note 2"
+  },
+  {
+   "id": "jv_iron_h",
+   "name": "JV IRON H",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -8.4,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_iron_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Iron_Hit' note 3"
+  },
+  {
+   "id": "jv_gloves_l",
+   "name": "JV GLOVES L",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -9.99,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_gloves_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'White_Gloves' note 1"
+  },
+  {
+   "id": "jv_gloves_m",
+   "name": "JV GLOVES M",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -7.35,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_gloves_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'White_Gloves' note 2"
+  },
+  {
+   "id": "jv_gloves_h",
+   "name": "JV GLOVES H",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -4.58,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_gloves_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'White_Gloves' note 3"
+  },
+  {
+   "id": "jv_rain_l",
+   "name": "JV RAIN L",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -9.75,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_rain_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Rain_Stick' note 1"
+  },
+  {
+   "id": "jv_rain_m",
+   "name": "JV RAIN M",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -9.57,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_rain_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Rain_Stick' note 2"
+  },
+  {
+   "id": "jv_rain_h",
+   "name": "JV RAIN H",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -9.92,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_rain_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Rain_Stick' note 3"
+  },
+  {
+   "id": "jv_barkit_l",
+   "name": "JV BARKIT L",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": 4.28,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_barkit_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Barkit' note 1"
+  },
+  {
+   "id": "jv_barkit_m",
+   "name": "JV BARKIT M",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -2.93,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_barkit_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Barkit' note 2"
+  },
+  {
+   "id": "jv_barkit_h",
+   "name": "JV BARKIT H",
+   "family": "perc",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -10.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_barkit_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Barkit' note 3"
+  },
+  {
+   "id": "jv_tenko_l",
+   "name": "JV TENKO L",
+   "family": "hat",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -11.12,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_tenko_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Hihat_Tenko' note 1"
+  },
+  {
+   "id": "jv_tenko_m",
+   "name": "JV TENKO M",
+   "family": "hat",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -9.25,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_tenko_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Hihat_Tenko' note 2"
+  },
+  {
+   "id": "jv_tenko_h",
+   "name": "JV TENKO H",
+   "family": "hat",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": 0.13,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_tenko_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Hihat_Tenko' note 3"
+  },
+  {
+   "id": "jv_gong_l",
+   "name": "JV GONG L",
+   "family": "cymbal",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -7.64,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_gong_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Gong__' note 1"
+  },
+  {
+   "id": "jv_gong_m",
+   "name": "JV GONG M",
+   "family": "cymbal",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -8.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_gong_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Gong__' note 2"
+  },
+  {
+   "id": "jv_gong_h",
+   "name": "JV GONG H",
+   "family": "cymbal",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -6.84,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_gong_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Gong__' note 3"
+  },
+  {
+   "id": "jv_rama_l",
+   "name": "JV RAMA L",
+   "family": "cymbal",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -5.03,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_rama_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Rama_Cymbals' note 1"
+  },
+  {
+   "id": "jv_rama_m",
+   "name": "JV RAMA M",
+   "family": "cymbal",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -8.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_rama_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Rama_Cymbals' note 2"
+  },
+  {
+   "id": "jv_rama_h",
+   "name": "JV RAMA H",
+   "family": "cymbal",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -6.02,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_rama_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Rama_Cymbals' note 3"
+  },
+  {
+   "id": "jv_rev_cym_l",
+   "name": "JV REV CYM L",
+   "family": "cymbal",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -7.62,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_rev_cym_l.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Reverse_Cym.' note 1"
+  },
+  {
+   "id": "jv_rev_cym_m",
+   "name": "JV REV CYM M",
+   "family": "cymbal",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -7.9,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_rev_cym_m.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Reverse_Cym.' note 2"
+  },
+  {
+   "id": "jv_rev_cym_h",
+   "name": "JV REV CYM H",
+   "family": "cymbal",
+   "kit": "JV-2080",
+   "multimic": false,
+   "gain_db": -7.4,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "jv_rev_cym_h.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "JV-2080 patch 'Reverse_Cym.' note 3"
+  },
+  {
+   "id": "bonk_kick_1",
+   "name": "BONK KICK 1",
+   "family": "kick",
+   "kit": "BONKERS",
+   "multimic": false,
+   "gain_db": 27.98,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "bonk_kick_1.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "One-shot sliced from BonkersBeat_Kick.wav"
+  },
+  {
+   "id": "bonk_snare_1",
+   "name": "BONK SNARE 1",
+   "family": "snare",
+   "kit": "BONKERS",
+   "multimic": false,
+   "gain_db": 8.9,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "bonk_snare_1.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "One-shot sliced from BonkersBeat_Snares.wav"
+  },
+  {
+   "id": "bonk_snare_2",
+   "name": "BONK SNARE 2",
+   "family": "snare",
+   "kit": "BONKERS",
+   "multimic": false,
+   "gain_db": 4.94,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "bonk_snare_2.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "One-shot sliced from BonkersBeat_Snares.wav"
+  },
+  {
+   "id": "bonk_snare_3",
+   "name": "BONK SNARE 3",
+   "family": "snare",
+   "kit": "BONKERS",
+   "multimic": false,
+   "gain_db": 5.41,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "bonk_snare_3.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "One-shot sliced from BonkersBeat_Snares.wav"
+  },
+  {
+   "id": "bonk_cym_1",
+   "name": "BONK CYM 1",
+   "family": "hat",
+   "kit": "BONKERS",
+   "multimic": false,
+   "gain_db": 1.31,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "bonk_cym_1.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "One-shot sliced from BonkersBeat_Cymbals.wav"
+  },
+  {
+   "id": "bonk_acc_1",
+   "name": "BONK ACC 1",
+   "family": "perc",
+   "kit": "BONKERS",
+   "multimic": false,
+   "gain_db": -4.15,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "bonk_acc_1.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "One-shot sliced from BonkersBeat_Accents.wav"
+  },
+  {
+   "id": "tuned_tom_1",
+   "name": "TUNED TOM 1",
+   "family": "tom",
+   "kit": "TUNED TOMS",
+   "multimic": false,
+   "gain_db": 28.71,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "tuned_tom_1.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "One-shot sliced from TunedToms_StutteredGroove.wav"
+  },
+  {
+   "id": "tuned_tom_2",
+   "name": "TUNED TOM 2",
+   "family": "tom",
+   "kit": "TUNED TOMS",
+   "multimic": false,
+   "gain_db": -7.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "tuned_tom_2.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "One-shot sliced from TunedToms_StutteredGroove.wav"
+  },
+  {
+   "id": "tuned_tom_3",
+   "name": "TUNED TOM 3",
+   "family": "tom",
+   "kit": "TUNED TOMS",
+   "multimic": false,
+   "gain_db": -7.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "tuned_tom_3.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "One-shot sliced from TunedToms_StutteredGroove.wav"
+  },
+  {
+   "id": "tuned_tom_4",
+   "name": "TUNED TOM 4",
+   "family": "tom",
+   "kit": "TUNED TOMS",
+   "multimic": false,
+   "gain_db": -7.0,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "tuned_tom_4.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "One-shot sliced from TunedToms_StutteredGroove.wav"
+  },
+  {
+   "id": "taiko_1",
+   "name": "TAIKO 1",
+   "family": "tom",
+   "kit": "TAIKO",
+   "multimic": false,
+   "gain_db": 29.59,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "taiko_1.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Taiko hit sliced from the Parhelion Taikos loops"
+  },
+  {
+   "id": "cuica_hi",
+   "name": "CUICA HI",
+   "family": "perc",
+   "kit": "CUICA",
+   "multimic": false,
+   "gain_db": -9.48,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "cuica_hi.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Cuica - high"
+  },
+  {
+   "id": "cuica_lo1",
+   "name": "CUICA LO 1",
+   "family": "perc",
+   "kit": "CUICA",
+   "multimic": false,
+   "gain_db": 1.33,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "cuica_lo1.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Cuica - low"
+  },
+  {
+   "id": "cuica_lo2",
+   "name": "CUICA LO 2",
+   "family": "perc",
+   "kit": "CUICA",
+   "multimic": false,
+   "gain_db": -0.84,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "cuica_lo2.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Cuica - low"
+  },
+  {
+   "id": "whacker",
+   "name": "WHACKER",
+   "family": "perc",
+   "kit": "WHACKER",
+   "multimic": false,
+   "gain_db": -8.68,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 21,
+     "rr": [
+      {
+       "SELF": "whacker_pp.flac"
+      }
+     ]
+    },
+    {
+     "vel": 42,
+     "rr": [
+      {
+       "SELF": "whacker_p.flac"
+      }
+     ]
+    },
+    {
+     "vel": 64,
+     "rr": [
+      {
+       "SELF": "whacker_mp.flac"
+      }
+     ]
+    },
+    {
+     "vel": 85,
+     "rr": [
+      {
+       "SELF": "whacker_mf.flac"
+      }
+     ]
+    },
+    {
+     "vel": 106,
+     "rr": [
+      {
+       "SELF": "whacker_f.flac"
+      }
+     ]
+    },
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "whacker_ff.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Cardboard whacker (6 dynamics)"
+  },
+  {
+   "id": "bowl_chopsti",
+   "name": "BOWL CHOPSTI",
+   "family": "perc",
+   "kit": "BOWL",
+   "multimic": false,
+   "gain_db": -10.09,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "bowl_chopsti.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Struck glass bowl (glassBowl_chopsticks)"
+  },
+  {
+   "id": "bowl_superba",
+   "name": "BOWL SUPERBA",
+   "family": "perc",
+   "kit": "BOWL",
+   "multimic": false,
+   "gain_db": -4.03,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "bowl_superba.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Struck glass bowl (glassBowl_superBall)"
+  },
+  {
+   "id": "click",
+   "name": "CLICK",
+   "family": "perc",
+   "kit": "CLICK",
+   "multimic": false,
+   "gain_db": -8.97,
+   "tune": 0.0,
+   "layers": [
+    {
+     "vel": 127,
+     "rr": [
+      {
+       "SELF": "click.flac"
+      }
+     ]
+    }
+   ],
+   "desc": "Metronome click"
   }
  ]
 }

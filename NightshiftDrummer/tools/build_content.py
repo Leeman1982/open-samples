@@ -26,6 +26,8 @@ from pathlib import Path
 
 import numpy as np
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))   # for ncw.py
+
 ROOT = Path(__file__).resolve().parents[2]           # repo root
 OUT = Path(__file__).resolve().parents[1] / "Content"
 SMP = OUT / "samples"
@@ -67,7 +69,21 @@ def read_wav_bytes(data: bytes):
 
 
 def read_wav(path: Path):
-    return read_wav_bytes(path.read_bytes())
+    try:
+        return read_wav_bytes(Path(path).read_bytes())
+    except Exception:
+        return read_ffmpeg(path)
+
+
+def read_ffmpeg(path):
+    """Any format ffmpeg understands (float WAV etc.) -> float32 (frames, ch), sr."""
+    info = json.loads(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries",
+                                      "stream=channels,sample_rate", "-of", "json", str(path)],
+                                     capture_output=True, text=True, check=True).stdout)["streams"][0]
+    ch, sr = int(info["channels"]), int(info["sample_rate"])
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-f", "f32le", "-acodec", "pcm_f32le", "-"],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(raw, dtype="<f4").reshape(-1, ch).copy(), sr
 
 
 def resample(x, sr):
@@ -94,13 +110,37 @@ def write_wav24(path: Path, x, sr):
         w.writeframes(b)
 
 
-def write_flac(name: str, x):
-    """x: (frames, ch) float. Writes samples/<name>.flac (24-bit) and returns the file name."""
+def write_wav16(path: Path, x, sr, seed=0):
+    rng = np.random.default_rng(seed)
+    d = (rng.random(x.shape) - rng.random(x.shape)) / 32768.0          # TPDF dither
+    v = np.clip(np.round((x + d) * 32767.0), -32768, 32767).astype("<i2")
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(x.shape[1])
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes(v.tobytes())
+
+
+def maybe_mono(x):
+    """Drop the second channel when it's a copy of the first (saves half the space)."""
+    if x.shape[1] == 2:
+        diff = np.sqrt(np.mean((x[:, 0] - x[:, 1]) ** 2))
+        rms = np.sqrt(np.mean(x[:, 0] ** 2)) + 1e-12
+        if diff < rms * 1e-3:
+            return x[:, :1]
+    return x
+
+
+def write_flac(name: str, x, bits=24):
+    """x: (frames, ch) float. Writes samples/<name>.flac and returns the file name."""
     SMP.mkdir(parents=True, exist_ok=True)
     dst = SMP / f"{name}.flac"
     with tempfile.TemporaryDirectory() as td:
         tmp = Path(td) / "t.wav"
-        write_wav24(tmp, x, SR)
+        if bits == 16:
+            write_wav16(tmp, x, SR, seed=len(name))
+        else:
+            write_wav24(tmp, x, SR)
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(tmp), "-c:a", "flac",
                         "-compression_level", "8", str(dst)], check=True)
     return dst.name
@@ -167,7 +207,11 @@ LEVEL_TARGETS = [
     ("sticks", -14), ("rim", -5), ("ride", -10), ("bell", -10), ("crash", -7), ("china", -7),
     ("splash", -9), ("swell", -9), ("kick", -6), ("snare", -5), ("tom", -7), ("roto", -7),
     ("open", -6), ("slap", -6), ("mute", -8),
+    ("click", -9), ("back", -10), ("buzz", -8), ("flam", -6), ("edge", -6), ("center", -5), ("tenor", -7),
+    ("gong", -9), ("cym", -8), ("cow", -11), ("agogo", -11), ("block", -11), ("taiko", -6),
 ]
+
+FAMILY_TARGET = {"kick": -6.0, "snare": -6.0, "tom": -7.0, "hat": -11.0, "cymbal": -8.0, "perc": -10.0}
 
 
 def level_target(sid):
@@ -385,6 +429,294 @@ def build_swells():
     add_source("swell", "SWELL", "cymbal", "SWELL", layers, gain_db=target_gain(arrays, level_target("swell")),
                desc="Mallet cymbal swell, 2 s rise (6 dynamics x 2 rr)")
 
+
+# --------------------------------------------------------------------------- shared helpers (v0.2)
+
+def classify(x):
+    """Rough family guess from the audio (used for unlabelled rompler / loop slices)."""
+    m = x.mean(axis=1)
+    s = m[: int(0.3 * SR)]
+    if len(s) < 256:
+        return "perc"
+    X = np.abs(np.fft.rfft(s * np.hanning(len(s)))) + 1e-12
+    fr = np.fft.rfftfreq(len(s), 1 / SR)
+    E = X ** 2
+    cent = float((X * fr).sum() / X.sum())
+    low = float(E[fr < 200].sum() / E.sum())
+    band = X[(fr > 200) & (fr < 12000)]
+    flat = float(np.exp(np.mean(np.log(band))) / np.mean(band)) if len(band) else 0.0
+    a = np.abs(m)
+    pk = a.max() + 1e-12
+    win = int(0.01 * SR)
+    n = len(a) // win
+    e = a[: n * win].reshape(n, win).max(axis=1)
+    below = np.where(e < pk * 10 ** (-40 / 20))[0]
+    after = below[below > int(np.argmax(e))]
+    dec = (after[0] if len(after) else n) * 0.01
+    if low > 0.8 and cent < 500:
+        return "kick" if dec < 0.9 else "tom"
+    if low > 0.45 and cent < 1500:
+        return "tom"
+    if cent > 5500:
+        return "hat" if dec < 0.5 else "cymbal"
+    if cent > 3500 and dec > 0.8:
+        return "cymbal"
+    if flat > 0.25 and cent > 900:
+        return "snare"
+    return "perc"
+
+
+def add_single(sid, name, family, kit, x, desc, bits=16, target=None, tune=0.0):
+    x = maybe_mono(x)
+    f = write_flac(sid, x, bits)
+    t = target if target is not None else FAMILY_TARGET.get(family, -9.0)
+    add_source(sid, name, family, kit, [{"vel": 127, "rr": [{"SELF": f}]}],
+               gain_db=target_gain([x], t), tune=tune, desc=desc)
+
+
+def detect_onsets(x, rise_db=6.0, floor_db=-36.0, min_gap=0.07):
+    """Onsets in a loop: frames whose energy jumps by rise_db over the previous ~20 ms."""
+    m = np.abs(x).max(axis=1)
+    hop = 128
+    n = len(m) // hop
+    e = 20 * np.log10(m[: n * hop].reshape(n, hop).max(axis=1) + 1e-9)
+    pk = e.max()
+    ons = []
+    back = max(1, int(0.02 * SR / hop))
+    for i in range(back, n):
+        if e[i] > pk + floor_db and e[i] - e[i - back:i].min() > rise_db and e[i] >= e[i - 1]:
+            if not ons or (i - ons[-1]) * hop / SR > min_gap:
+                ons.append(i)
+    # snap each onset to the true start inside its frame window
+    out = []
+    for i in ons:
+        s0 = max(0, (i - back) * hop)
+        seg = m[s0:(i + 2) * hop]
+        thr = seg.max() * 0.1
+        out.append(s0 + int(np.argmax(seg > thr)))
+    return out
+
+
+def pick_hits(x, max_hits, min_len=0.18, max_len=2.5, min_dist=0.22):
+    """Cleanest, most distinct one-shots from a loop/stem."""
+    ons = detect_onsets(x)
+    cands = []
+    for k, o in enumerate(ons):
+        end = ons[k + 1] if k + 1 < len(ons) else len(x)
+        if (end - o) / SR < min_len:
+            continue
+        seg = x[max(0, o - int(0.0015 * SR)): min(end, o + int(max_len * SR))]
+        pk = np.abs(seg).max() + 1e-12
+        pre = np.abs(x[max(0, o - int(0.02 * SR)): max(1, o - int(0.002 * SR))]).max() if o > int(0.02 * SR) else 0.0
+        clean = 20 * np.log10(pre / pk + 1e-9)          # how quiet it was just before the hit
+        mono = seg.mean(axis=1)[: int(0.25 * SR)]
+        X = np.abs(np.fft.rfft(mono * np.hanning(len(mono)))) + 1e-12
+        fr = np.fft.rfftfreq(len(mono), 1 / SR)
+        cent = np.log2((X * fr).sum() / X.sum() + 1.0)
+        low = (X[fr < 200] ** 2).sum() / (X ** 2).sum()
+        cands.append(dict(seg=seg, clean=clean, length=(end - o) / SR, pk=pk, feat=np.array([cent / 14.0, low])))
+    cands.sort(key=lambda c: (c["clean"] < -18, c["length"], c["pk"]), reverse=True)
+    chosen = []
+    for c in cands:
+        if c["clean"] > -6 and len(chosen) > 0:
+            continue
+        if min_dist <= 0 or all(np.linalg.norm(c["feat"] - o["feat"]) > min_dist * 0.25 for o in chosen):
+            chosen.append(c)
+        if len(chosen) >= max_hits:
+            break
+    return [c["seg"] for c in chosen]
+
+# --------------------------------------------------------------------------- MARCHING (Kontakt .ncw)
+
+MARCH = ROOT / "PercussionInstruments/Solo Marching Percussion/Samples"
+MARCH_SNARE_ARTS = [
+    # artic, source id, name, family
+    ("legcenter", "march_center", "MARCH SNARE", "snare"),
+    ("legedge", "march_edge", "MARCH EDGE", "snare"),
+    ("shotrim", "march_rim", "MARCH RIM", "snare"),
+    ("clickrim", "march_click", "MARCH CLICK", "snare"),
+    ("flam", "march_flam", "MARCH FLAM", "snare"),
+    ("buzzpressedcenter", "march_buzz", "MARCH BUZZ", "snare"),
+    ("backstick", "march_back", "MARCH BACK", "perc"),
+    ("clicksticks", "march_sticks", "MARCH STICKS", "perc"),
+]
+MARCH_MIC = "TP"      # top close mic (mono); one perspective only - see README
+MARCH_RR = 4
+
+
+def ncw_hit(path):
+    import ncw
+    x, sr = ncw.decode(path)
+    x = resample(x.astype(np.float32), sr)
+    x = maybe_mono(x)
+    if x.shape[1] == 2:
+        x = x[:, :1] * 0.5 + x[:, 1:] * 0.5
+    return x
+
+
+def build_marching():
+    print("MARCHING (snare + tenors, decoded from Kontakt .ncw)")
+    rx = re.compile(r"Snare_Solo_[A-G]#?\d_([A-Z]+)(\d*)_([a-z]+)\d*_(\d+)_(\d+)(?:-\[\d+\])?\.ncw$")
+    table = {}
+    for f in sorted((MARCH / "Snare").glob("*.ncw")):
+        m = rx.match(f.name)
+        if not m:
+            continue
+        persp, rr, art, lo, hi = m.group(1), int(m.group(2) or 1), m.group(3), int(m.group(4)), int(m.group(5))
+        table.setdefault(art, {}).setdefault((lo, hi), {}).setdefault(persp, {})[rr] = f
+    for art, sid, name, fam in MARCH_SNARE_ARTS:
+        if art not in table:
+            print("   (missing)", art)
+            continue
+        layers, arrays = [], []
+        for (lo, hi) in sorted(table[art]):
+            persps = table[art][(lo, hi)]
+            mic = MARCH_MIC if MARCH_MIC in persps else sorted(persps)[0]
+            rrs = []
+            for rr in sorted(persps[mic])[:MARCH_RR]:
+                (x,) = trim_group([ncw_hit(persps[mic][rr])], rel_db=-56, fade_ms=25, max_s=1.5)
+                arrays.append(x)
+                rrs.append({"SELF": write_flac(f"{sid}_v{hi}_r{rr}", x, 16)})
+            layers.append({"vel": hi, "rr": rrs})
+        add_source(sid, name, fam, "MARCHING", layers, gain_db=target_gain(arrays, level_target(sid)),
+                   desc=f"Marching snare - {art} ({len(layers)} dynamics, {MARCH_RR} rr, top mic)")
+
+    rx = re.compile(r"Tenor_Solo_[A-G]#?\d_(\d\d)legato_(\d+)_(\d+)_([A-Z]+)(\d+)\.ncw$")
+    tens = {}
+    for f in sorted((MARCH / "Tenor").glob("*legato*.ncw")):
+        m = rx.match(f.name)
+        if not m:
+            continue
+        drum, lo, hi, persp, rr = int(m.group(1)), int(m.group(2)), int(m.group(3)), m.group(4), int(m.group(5))
+        tens.setdefault(drum, {}).setdefault((lo, hi), {}).setdefault(persp, {})[rr] = f
+    for drum in sorted(tens):
+        layers, arrays = [], []
+        for (lo, hi) in sorted(tens[drum]):
+            persps = tens[drum][(lo, hi)]
+            mic = MARCH_MIC if MARCH_MIC in persps else sorted(persps)[0]
+            rrs = []
+            for rr in sorted(persps[mic])[:3]:
+                (x,) = trim_group([ncw_hit(persps[mic][rr])], rel_db=-52, fade_ms=60, max_s=1.6)
+                arrays.append(x)
+                rrs.append({"SELF": write_flac(f"tenor{drum}_v{hi}_r{rr}", x, 16)})
+            layers.append({"vel": hi, "rr": rrs})
+        add_source(f"tenor_{drum}", f"TENOR {drum}", "tom", "TENORS", layers,
+                   gain_db=target_gain(arrays, level_target("tenor")),
+                   desc=f"Marching tenor drum {drum} ({len(layers)} dynamics, 3 rr, top mic)")
+
+# --------------------------------------------------------------------------- ROMPLER DRUM PATCHES
+
+SYN = ROOT / "Synthesizers"
+ROMPLERS = [
+    # path, kit, name prefix, grid seconds (None = one note), notes, family (None = guess per note)
+    ("KorgSynthesizers/Korg X5DR/Samples/Wild_Drums.wav", "X5DR", "X5 WILD", 4.8, 11, None),
+    ("KorgSynthesizers/Korg X5DR/Samples/Rap_Tool_Kit.wav", "X5DR", "X5 RAP", 4.8, 11, None),
+    ("KorgSynthesizers/Korg X5DR/Samples/Ultra_Perc.wav", "X5DR", "X5 ULTRA", 4.8, 11, None),
+    ("KorgSynthesizers/Korg X5DR/Samples/Stick_Split.wav", "X5DR", "X5 STICK", 4.8, 11, None),
+    ("KorgSynthesizers/Korg M1/Samples/Drum 3.wav", "M1", "M1 DRUM", 9.6, 3, None),
+    ("KorgSynthesizers/Korg M1/Samples/Block.wav", "M1", "M1 BLOCK", 9.6, 3, "perc"),
+    ("KorgSynthesizers/Korg M1/Samples/Metal Hit#55.wav", "M1", "M1 METAL", 9.6, 3, "perc"),
+    ("KawaiSynthesizers/Kawai K1R/Samples/Kick Bass.wav", "K1R", "K1 KICKBASS", None, 1, "kick"),
+    ("KawaiSynthesizers/Kawai K1R/Samples/Heavy Hitter.wav", "K1R", "K1 HEAVY", None, 1, "perc"),
+]
+JV = "RolandSynthesizers/Roland JV-2080/Samples/"
+for _f, _n, _fam in [("Synth_Drum", "JV SYNDRUM", "tom"), ("Taiko", "JV TAIKO", "tom"), ("Dyno_Toms", "JV DYNOTOM", "tom"),
+                     ("Melo._Tom_1", "JV MELOTOM", "tom"), ("Drum_n_Bass", "JV DNB", None),
+                     ("FazzyCow_808", "JV 808 COW", "perc"), ("Agogo", "JV AGOGO", "perc"), ("Woodblock", "JV BLOCK", "perc"),
+                     ("Nomad_Perc", "JV NOMAD", "perc"), ("Breath_Drum", "JV BREATH", "perc"), ("Iron_Hit", "JV IRON", "perc"),
+                     ("White_Gloves", "JV GLOVES", "perc"), ("Rain_Stick", "JV RAIN", "perc"), ("Barkit", "JV BARKIT", "perc"),
+                     ("Hihat_Tenko", "JV TENKO", "hat"), ("Gong__", "JV GONG", "cymbal"),
+                     ("Rama_Cymbals", "JV RAMA", "cymbal"), ("Reverse_Cym.", "JV REV CYM", "cymbal")]:
+    ROMPLERS.append((JV + _f + ".wav", "JV-2080", _n, 7.2, 3, _fam))
+
+
+def build_romplers():
+    print("ROMPLERS (JV-2080 / X5DR / M1 / K1R drum patches)")
+    for path, kit, prefix, grid, notes, fam in ROMPLERS:
+        x, sr = read_wav(SYN / path)
+        x = resample(x, sr)
+        slices = [x] if grid is None else [x[int(k * grid * SR): int((k + 1) * grid * SR)] for k in range(notes)]
+        for k, seg in enumerate(slices):
+            if len(seg) < 1000 or np.abs(seg).max() < 10 ** (-40 / 20):
+                continue
+            family = fam or classify(seg)
+            cap = 4.5 if family == "cymbal" else 2.5
+            (y,) = trim_group([seg], rel_db=-54, fade_ms=50 if family != "cymbal" else 300, max_s=cap)
+            if notes == 1:
+                suffix = ""
+            elif notes == 3:
+                suffix = " " + "LMH"[k]
+            else:
+                suffix = f" {k + 1:02d}"
+            name = (prefix + suffix)[:12]
+            sid = re.sub(r"[^a-z0-9]+", "_", (prefix + suffix).lower()).strip("_")
+            add_single(sid, name, family, kit, y, f"{kit} patch '{Path(path).stem}' note {k + 1}"
+                       + ("" if fam else f" (family guessed: {family})"))
+
+# --------------------------------------------------------------------------- LOOP SLICES + MISC PERCUSSION
+
+LOOPS = ROOT / "PercussionInstruments/DrumLoops"
+PERC = ROOT / "PercussionInstruments"
+
+
+def build_slices():
+    print("SLICES (drum machine stems, tuned toms, taikos) + misc percussion")
+    jobs = [
+        (LOOPS / "DrumMachines/BonkersBeat/BonkersBeat_Kick.wav", "BONKERS", "BONK KICK", "kick", 3),
+        (LOOPS / "DrumMachines/BonkersBeat/BonkersBeat_Snares.wav", "BONKERS", "BONK SNARE", "snare", 3),
+        (LOOPS / "DrumMachines/BonkersBeat/BonkersBeat_Cymbals.wav", "BONKERS", "BONK CYM", None, 4),
+        (LOOPS / "DrumMachines/BonkersBeat/BonkersBeat_Accents.wav", "BONKERS", "BONK ACC", "perc", 3),
+        (LOOPS / "DrumMachines/TunedToms_StutteredGroove.wav", "TUNED TOMS", "TUNED TOM", "tom", 4),
+    ]
+    for path, kit, prefix, fam, n in jobs:
+        x, sr = read_wav(path)
+        x = resample(x, sr)
+        for k, seg in enumerate(pick_hits(x, n)):
+            family = fam or ("hat" if classify(seg) == "hat" else "cymbal")
+            (y,) = trim_group([seg], rel_db=-54, fade_ms=30)
+            name = f"{prefix} {k + 1}"[:12]
+            add_single(re.sub(r"[^a-z0-9]+", "_", name.lower()), name, family, kit, y,
+                       f"One-shot sliced from {path.name}")
+
+    # taiko ensemble loops -> big drum hits
+    taikos = []
+    for f in sorted((LOOPS / "BigDrums/ParhelionTaikos").glob("*.wav")):
+        x, sr = read_wav(f)
+        taikos += pick_hits(resample(x, sr), 2, min_len=0.35, max_len=2.5, min_dist=0)
+    for k, seg in enumerate(taikos[:5]):
+        (y,) = trim_group([seg], rel_db=-50, fade_ms=120)
+        fam = "kick" if classify(y) == "kick" else "tom"
+        add_single(f"taiko_{k + 1}", f"TAIKO {k + 1}", fam, "TAIKO", y, "Taiko hit sliced from the Parhelion Taikos loops")
+
+    # cuica
+    x, sr = read_wav(PERC / "Cuica/cuica_high.wav")
+    (y,) = trim_group([resample(x, sr)], rel_db=-50)
+    add_single("cuica_hi", "CUICA HI", "perc", "CUICA", y, "Cuica - high")
+    x, sr = read_wav(PERC / "Cuica/cuica_lo.wav")
+    for k, seg in enumerate(pick_hits(resample(x, sr), 2, min_len=0.3, min_dist=0)):
+        (y,) = trim_group([seg], rel_db=-50)
+        add_single(f"cuica_lo{k + 1}", f"CUICA LO {k + 1}", "perc", "CUICA", y, "Cuica - low")
+
+    # cardboard whacker: 6 real dynamics
+    layers, arrays = [], []
+    for dyn, vel in (("pp", 21), ("p", 42), ("mp", 64), ("mf", 85), ("f", 106), ("ff", 127)):
+        x, sr = read_wav(PERC / f"Cardboard Whacker/Samples/cardboardWhacker_a4_{dyn}.wav")
+        (y,) = trim_group([maybe_mono(resample(x, sr))], rel_db=-54)
+        arrays.append(y)
+        layers.append({"vel": vel, "rr": [{"SELF": write_flac(f"whacker_{dyn}", y, 24)}]})
+    add_source("whacker", "WHACKER", "perc", "WHACKER", layers, gain_db=target_gain(arrays, -9.0),
+               desc="Cardboard whacker (6 dynamics)")
+
+    # glass bowl (struck), metronome click
+    for f in sorted((PERC / "Glass Bowl - Struck/Samples").glob("*.wav"))[:2]:
+        x, sr = read_wav(f)
+        (y,) = trim_group([resample(x, sr)], rel_db=-50, fade_ms=200, max_s=4.0)
+        tag = f.stem.split("_")[-1].upper()[:7]
+        add_single("bowl_" + tag.lower(), "BOWL " + tag, "perc", "BOWL", y, f"Struck glass bowl ({f.stem})")
+    x, sr = read_wav(ROOT / "OneShotSamples/drBeat_MetronomeClick.wav")
+    (y,) = trim_group([resample(x, sr)], rel_db=-50)
+    add_single("click", "CLICK", "perc", "CLICK", y, "Metronome click", target=-12.0)
+
 # --------------------------------------------------------------------------- main
 
 def main():
@@ -399,6 +731,9 @@ def main():
     build_adufe()
     build_roto()
     build_swells()
+    build_marching()
+    build_romplers()
+    build_slices()
     (OUT / "library.json").write_text(json.dumps(library, indent=1, ensure_ascii=True))
     total = sum(f.stat().st_size for f in SMP.glob("*.flac"))
     print(f"\n{len(library['sources'])} sources, {len(list(SMP.glob('*.flac')))} files, {total/1e6:.1f} MB")

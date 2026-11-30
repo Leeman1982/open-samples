@@ -53,10 +53,104 @@ KitPage::KitPage (NightshiftProcessor& p) : Page (p, "SNARE", "KIT", 0)
     makeKSlots();
     addAndMakeVisible (prevKit);
     addAndMakeVisible (nextKit);
-    prevKit.textHeight = nextKit.textHeight = 26.0f;
+    addAndMakeVisible (sf2Button);
+    prevKit.textHeight = nextKit.textHeight = sf2Button.textHeight = 26.0f;
     prevKit.onClick = [this] { proc.applyKitPreset (proc.getKitPreset() - 1); repaint(); };
     nextKit.onClick = [this] { proc.applyKitPreset (proc.getKitPreset() + 1); repaint(); };
+    sf2Button.onClick = [this] { showSf2Menu(); };
+    sf2Button.setTooltip ("Load a SoundFont (.sf2) drum kit");
     setSlot (1);
+}
+
+void KitPage::showSoundMenu()
+{
+    const auto& cands = proc.kit.candidates[(size_t) slot];
+    const int current = (int) proc.getParam (slotParam (slot, "src"));
+    juce::PopupMenu menu;
+    menu.addSectionHeader (juce::String (slotDefs[slot].name) + " SOUND");
+    for (const auto& kitName : proc.library.getKits())
+    {
+        juce::PopupMenu sub;
+        bool any = false, ticked = false;
+        for (size_t c = 0; c < cands.size(); ++c)
+        {
+            const auto& src = proc.library.getSource (cands[c]);
+            if (src.kit != kitName)
+                continue;
+            sub.addItem ((int) c + 1, src.name, true, (int) c == current);
+            any = true;
+            ticked = ticked || (int) c == current;
+        }
+        if (any)
+            menu.addSubMenu (kitName, sub, true, nullptr, ticked);
+    }
+    menu.addSeparator();
+    auto sf2 = proc.getSf2Kit();
+    const int sf2Choice = proc.kit.sf2Choice (slot);
+    menu.addItem (sf2Choice + 1, sf2 != nullptr ? "SF2: " + sf2->presetName : juce::String ("SF2 KIT (LOAD A FILE FIRST)"),
+                  sf2 != nullptr, current == sf2Choice);
+
+    menu.showMenuAsync (juce::PopupMenu::Options().withTargetComponent (k[0].get()),
+                        [this, safe = juce::Component::SafePointer<KitPage> (this)] (int r)
+                        {
+                            if (safe == nullptr || r <= 0)
+                                return;
+                            proc.setParam (slotParam (slot, "src"), (float) (r - 1));
+                            proc.auditionPad (slot, 110);
+                            repaint();
+                        });
+}
+
+void KitPage::showSf2Menu()
+{
+    juce::PopupMenu menu;
+    menu.addSectionHeader ("SOUNDFONT");
+    menu.addItem (1, "LOAD SF2 FILE...");
+    if (const auto* f = proc.getSf2File())
+    {
+        juce::PopupMenu presets;
+        const auto& list = f->getPresets();
+        for (size_t i = 0; i < list.size() && i < 500; ++i)
+            presets.addItem (100 + (int) i,
+                             juce::String (list[i].bank) + ":" + juce::String (list[i].program).paddedLeft ('0', 3) + "  " + list[i].name,
+                             true, (int) i == proc.getSf2PresetIndex());
+        menu.addSubMenu ("PRESET (" + f->getFile().getFileName() + ")", presets);
+        menu.addItem (2, "USE SF2 ON ALL PADS", proc.getSf2Kit() != nullptr);
+    }
+    menu.addItem (3, "SF2 PLAYS NOTES WITHOUT A PAD", true, proc.getParam ("sf2_thru") > 0.5f);
+
+    menu.showMenuAsync (juce::PopupMenu::Options().withTargetComponent (&sf2Button),
+                        [this, safe = juce::Component::SafePointer<KitPage> (this)] (int r)
+                        {
+                            if (safe == nullptr || r <= 0)
+                                return;
+                            if (r == 1) loadSf2File();
+                            else if (r == 2) proc.applySf2ToAllPads();
+                            else if (r == 3) proc.setParam ("sf2_thru", proc.getParam ("sf2_thru") > 0.5f ? 0.0f : 1.0f);
+                            else if (r >= 100) proc.selectSf2Preset (r - 100, true);
+                            if (onStatus) onStatus (proc.getSf2Status());
+                            repaint();
+                        });
+}
+
+void KitPage::loadSf2File()
+{
+    chooser = std::make_unique<juce::FileChooser> ("Load a SoundFont drum kit",
+                                                   juce::File::getSpecialLocation (juce::File::userDocumentsDirectory), "*.sf2");
+    chooser->launchAsync (juce::FileBrowserComponent::openMode | juce::FileBrowserComponent::canSelectFiles,
+                          [this, safe = juce::Component::SafePointer<KitPage> (this)] (const juce::FileChooser& fc)
+                          {
+                              if (safe == nullptr)
+                                  return;
+                              const auto f = fc.getResult();
+                              if (! f.existsAsFile())
+                                  return;
+                              juce::String err;
+                              if (proc.openSf2 (f, err))
+                                  proc.selectSf2Preset (0, true);   // drum banks are listed first
+                              if (onStatus) onStatus (proc.getSf2Status());
+                              repaint();
+                          });
 }
 
 juce::String KitPage::promptText() const
@@ -70,6 +164,7 @@ void KitPage::setSlot (int s)
     title = slotDefs[slot].name;
     auto prm = [this] (const char* w) { return proc.state.getParameter (slotParam (slot, w)); };
     k[0]->bind (prm ("src"), "SOUND");
+    k[0]->onClick = [this] { showSoundMenu(); };
     k[1]->bind (prm ("lvl"), "LEVEL");
     k[2]->bind (prm ("pan"), "PAN");
     k[2]->bipolar = true;
@@ -105,6 +200,7 @@ void KitPage::resized()
     auto br = kitRow;
     nextKit.setBounds (br.removeFromRight (44).reduced (2));
     prevKit.setBounds (br.removeFromRight (44).reduced (2));
+    sf2Button.setBounds (br.removeFromRight (64).reduced (2));
     c.removeFromTop (8);
     layoutKGrid (c.removeFromTop (206), 2);
     c.removeFromTop (10);
@@ -115,10 +211,14 @@ void KitPage::paint (juce::Graphics& g)
 {
     Page::paint (g);
     const auto& presets = NightshiftProcessor::kitPresets();
-    auto kr = kitRow.toFloat().withTrimmedRight (96.0f);
-    frame (g, kitRow.toFloat().withTrimmedRight (92.0f), col::grid);
+    auto kr = kitRow.toFloat().withTrimmedRight (162.0f);
+    frame (g, kitRow.toFloat().withTrimmedRight (158.0f), col::grid);
     text (g, "KIT", kr.reduced (8.0f, 0.0f), col::redDim, 24.0f);
-    text (g, presets[(size_t) proc.getKitPreset()].name, kr.withTrimmedLeft (56.0f), col::amber, 30.0f);
+    juce::String kitName = presets[(size_t) proc.getKitPreset()].name;
+    if (kitName == "SF2 KIT")
+        if (auto sk = proc.getSf2Kit())
+            kitName = "SF2 " + sk->presetName.toUpperCase();
+    text (g, kitName, kr.withTrimmedLeft (56.0f).withTrimmedRight (50.0f), col::amber, 30.0f);
     text (g, juce::String (proc.getKitPreset() + 1) + "/" + juce::String ((int) presets.size()), kr.reduced (8.0f, 0.0f),
           col::redDim, 22.0f, juce::Justification::centredRight);
 
@@ -129,11 +229,17 @@ void KitPage::paint (juce::Graphics& g)
     {
         text (g, s, r.removeFromTop (24.0f), c, 24.0f);
     };
-    if (src != nullptr)
+    if (proc.slotUsesSf2 (slot) && src == nullptr)
+    {
+        auto sk = proc.getSf2Kit();
+        line (sk == nullptr ? juce::String ("> SF2 KIT - NO SOUNDFONT LOADED (SF2 BUTTON)")
+                            : "> " + sk->displayName().toUpperCase() + " HAS NO NOTE FOR THIS PAD", col::red);
+        line ("> TRIED NOTES " + juce::String (slotDefs[slot].sf2Notes), col::red);
+    }
+    else if (src != nullptr)
     {
         line ("> " + src->desc.toUpperCase(), col::red);
-        int rrTotal = 0;
-        for (auto n : src->layerRRCount) rrTotal += n;
+        const int rrTotal = src->totalHits();
         line ("> " + juce::String ((int) src->layerVel.size()) + " VEL LAYER" + (src->layerVel.size() > 1 ? "S" : "")
                   + "  " + juce::String (rrTotal) + " HIT" + (rrTotal > 1 ? "S" : "")
                   + (src->multimic ? "  8 MICS > BUSES" : "  > " + juce::String (busNames[slotDefs[slot].bus]) + " BUS")
@@ -146,7 +252,12 @@ void KitPage::paint (juce::Graphics& g)
     line ("> CLICK PADS TO PLAY  -  DRAG K SLOTS  -  DBL CLICK RESETS", col::redDim);
 }
 
-void KitPage::refresh() {}
+void KitPage::refresh()
+{
+    // keep "LOADING.." / SF2 status lines current
+    if (++refreshTick % 10 == 0)
+        repaint (info);
+}
 
 //==============================================================================
 GroovePage::GroovePage (NightshiftProcessor& p) : Page (p, "GROOVES", "SEQ", 2)
@@ -372,6 +483,7 @@ SysPage::SysPage (NightshiftProcessor& p) : Page (p, "SYSTEM", "SYSTEM", 4)
     makeKSlots();
     k[0]->bind (proc.state.getParameter ("sys_velcurve"), "VEL CURVE");
     k[1]->bind (proc.state.getParameter ("sys_vary"), "VARIATION");
+    k[2]->bind (proc.state.getParameter ("sf2_thru"), "SF2 THRU");
 
     map.header = "MIDI MAP";
     map.numRows = [] { return numSlots; };
@@ -440,8 +552,10 @@ void SysPage::paint (juce::Graphics& g)
     auto r = infoArea.toFloat();
     auto line = [&] (const juce::String& s, juce::Colour c) { text (g, s, r.removeFromTop (23.0f), c, 23.0f); };
     line ("> SOUNDS " + juce::String (proc.library.getNumSources()) + "  GROOVES " + juce::String (proc.grooves.getNumGrooves()), col::red);
-    line ("> SAMPLE RAM " + juce::String (juce::roundToInt ((double) proc.library.getLoadedBytes() / 1048576.0)) + " MB"
-              + (proc.library.isFullyLoaded() ? "" : " (LOADING)"), col::red);
+    line ("> SAMPLE RAM " + juce::String (juce::roundToInt ((double) proc.library.getLoadedBytes() / 1048576.0)) + " MB  "
+              + juce::String (proc.library.getLoadedCount()) + " SOUNDS LOADED"
+              + (proc.library.getPendingCount() > 0 ? " (+" + juce::String (proc.library.getPendingCount()) + ")" : juce::String()), col::red);
+    line ("> " + proc.getSf2Status().substring (0, 44), col::red);
     line ("> VOICES " + juce::String (proc.engine.getActiveVoices()) + "/" + juce::String (DrumEngine::maxVoices), col::red);
     r.removeFromTop (6.0f);
     line ("> SAMPLES  OPEN SAMPLES LIBRARY", col::redDim);

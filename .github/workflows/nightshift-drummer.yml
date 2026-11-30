@@ -50,9 +50,12 @@ jobs:
           if [ "$RUNNER_OS" = "Linux" ]; then TARGETS+=(NsRenderTest); fi
           for t in "${TARGETS[@]}"; do cmake --build build --config Release --target "$t" --parallel 4; done
 
-      - name: Offline render + UI test
+      - name: Offline render + UI + SF2 test
         if: runner.os == 'Linux'
-        run: xvfb-run -a ./build/NsRenderTest_artefacts/Release/NsRenderTest render-out
+        run: |
+          python3 -m pip install --quiet numpy
+          python3 NightshiftDrummer/tests/make_test_sf2.py ns_test.sf2
+          xvfb-run -a ./build/NsRenderTest_artefacts/Release/NsRenderTest render-out ns_test.sf2
 
       - name: Ad-hoc sign
         if: runner.os == 'macOS'

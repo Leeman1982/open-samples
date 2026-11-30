@@ -70,7 +70,7 @@ struct Splash : public juce::Component
     void tick()
     {
         ++ticks;
-        if (proc.library.isFullyLoaded())
+        if (ready())
             ++readyTicks;
         if (dismissed || readyTicks > 22)
         {
@@ -86,6 +86,13 @@ struct Splash : public juce::Component
 
     void mouseDown (const juce::MouseEvent&) override { dismissed = true; }
 
+    bool ready() const { return proc.library.getPendingCount() == 0 && proc.library.getLoadedCount() > 0; }
+    float progress() const
+    {
+        const float loaded = (float) proc.library.getLoadedCount(), pend = (float) proc.library.getPendingCount();
+        return loaded + pend > 0.0f ? loaded / (loaded + pend) : 0.0f;
+    }
+
     void paint (juce::Graphics& g) override
     {
         g.setOpacity (juce::jlimit (0.0f, 1.0f, alpha));
@@ -94,13 +101,14 @@ struct Splash : public juce::Component
         g.fillRect (r);
         juce::Graphics::ScopedSaveState ss (g);
 
-        const bool ok = proc.library.isFullyLoaded();
+        const bool ok = ready();
         const float x = 40.0f;
         text (g, "> NS-84 // DRUM SAMPLER", { x, 26.0f, 600.0f, 34.0f }, col::red, 36.0f);
         text (g, "> SAMPLE FONT", { x, 60.0f, 600.0f, 34.0f }, col::red, 36.0f);
-        text (g, ok ? "OK" : juce::String (juce::roundToInt (proc.library.getProgress() * 100.0f)) + "%",
+        text (g, ok ? "OK" : juce::String (juce::roundToInt (progress() * 100.0f)) + "%",
               { r.getWidth() - 200.0f, 60.0f, 160.0f, 34.0f }, col::redDim, 36.0f, juce::Justification::centredRight);
-        text (g, "> GROOVE ROM " + juce::String (proc.grooves.getNumGrooves()), { x, 94.0f, 600.0f, 34.0f }, col::red, 36.0f);
+        text (g, "> GROOVE ROM " + juce::String (proc.grooves.getNumGrooves()) + "  SOUNDS " + juce::String (proc.library.getNumSources()),
+              { x, 94.0f, 700.0f, 34.0f }, col::red, 36.0f);
         text (g, ok ? juce::String ("> READY") + ((ticks / 8) % 2 == 0 ? "_" : " ") : "> LOADING", { x, 128.0f, 600.0f, 34.0f },
               col::red, 36.0f);
 
@@ -113,7 +121,7 @@ struct Splash : public juce::Component
         auto bar = juce::Rectangle<float> (150.0f, 560.0f, 820.0f, 34.0f);
         g.setColour (col::orange);
         g.drawRect (bar, 2.0f);
-        g.fillRect (bar.reduced (5.0f).withWidth ((bar.getWidth() - 10.0f) * proc.library.getProgress()));
+        g.fillRect (bar.reduced (5.0f).withWidth ((bar.getWidth() - 10.0f) * progress()));
         text (g, ok ? "READY" : "LOADING", { 0.0f, 604.0f, r.getWidth(), 40.0f }, col::red, 40.0f, juce::Justification::centred);
         tag (g, "NS84", { r.getWidth() - 110.0f, r.getHeight() - 52.0f, 84.0f, 32.0f });
     }
@@ -165,7 +173,7 @@ struct NightshiftEditor::Content : public juce::Component
         addChildComponent (toast);
         toast.setInterceptsMouseClicks (false, false);
         addAndMakeVisible (splash);
-        if (proc.library.isFullyLoaded())
+        if (splash.ready())
             splash.dismissed = true;
 
         show (2);

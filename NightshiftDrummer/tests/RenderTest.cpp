@@ -111,15 +111,28 @@ int main (int argc, char** argv)
                                       : juce::File::getCurrentWorkingDirectory().getChildFile ("render-out"));
     outDir.createDirectory();
 
+    int failures = 0;
     auto proc = std::make_unique<NightshiftProcessor>();
+
+    // lazy loading: only the sounds on the pads get decoded
+    {
+        const auto t0 = juce::Time::getMillisecondCounterHiRes();
+        while (proc->library.getPendingCount() > 0 && juce::Time::getMillisecondCounterHiRes() - t0 < 20000)
+            juce::Thread::sleep (20);
+        const int loaded = proc->library.getLoadedCount();
+        const bool ok = loaded > 0 && loaded <= ns::numSlots && proc->library.getPendingCount() == 0;
+        std::cout << "lazy load: " << loaded << " of " << proc->library.getNumSources() << " sounds decoded for the default kit, "
+                  << proc->library.getLoadedBytes() / 1048576 << " MB, "
+                  << (int) (juce::Time::getMillisecondCounterHiRes() - t0) << " ms" << (ok ? " OK" : " FAILED") << "\n";
+        if (! ok) ++failures;
+    }
+
     const auto tLoad = juce::Time::getMillisecondCounterHiRes();
     proc->library.loadAllNow();
     std::cout << "samples loaded: " << proc->library.getNumSources() << " sources, "
               << proc->library.getLoadedBytes() / 1048576 << " MB RAM, "
               << (int) (juce::Time::getMillisecondCounterHiRes() - tLoad) << " ms\n";
     std::cout << "grooves: " << proc->grooves.getNumGrooves() << " in " << proc->grooves.getStyles().size() << " styles\n";
-
-    int failures = 0;
     for (int i = 0; i < proc->library.getNumSources(); ++i)
     {
         const auto& s = proc->library.getSource (i);
@@ -164,6 +177,12 @@ int main (int argc, char** argv)
         { "math78",    "VERSE A + FILL",  5, "demo_math78_frame.wav",      4 },
         { "dreampop",  "CHORUS B",        6, "demo_dreampop_lofi.wav",     4 },
         { "punk",      "VERSE B",         0, "demo_punk.wav",              4 },
+        { "hardcore",  "VERSE A + FILL",  7, "demo_hardcore_marching.wav", 4 },
+        { "dancepunk", "CHORUS C",        8, "demo_dancepunk_x5.wav",      4 },
+        { "funkrock",  "CHORUS B",        9, "demo_funk_rompler90.wav",    4 },
+        { "motorik",   "VERSE C",        10, "demo_motorik_bonkers.wav",   4 },
+        { "psych",     "VERSE B + FILL", 11, "demo_psych_taiko.wav",       4 },
+        { "garage",    "VERSE A + FILL", 12, "demo_garage_junkyard.wav",   4 },
     };
     proc->setParam ("g_sync", 1.0f);   // FREE: own tempo, no host
     proc->setParam ("g_loop", 1.0f);
@@ -238,7 +257,114 @@ int main (int argc, char** argv)
         proc->setPlayHead (nullptr);
     }
 
-    // 6) UI snapshots
+    // 6) SoundFont 2: generated test font with known contents
+    const juce::File testSf2 (argc > 2 ? juce::File::getCurrentWorkingDirectory().getChildFile (argv[2]) : juce::File());
+    if (testSf2.existsAsFile())
+    {
+        juce::String err;
+        bool ok = proc->openSf2 (testSf2, err);
+        const auto* f = proc->getSf2File();
+        ok = ok && f != nullptr && f->getPresets().size() == 2 && f->getPresets()[0].bank == 128
+             && f->getPresets()[0].name == "NS TEST KIT";
+        if (ok)
+            proc->selectSf2Preset (0, true, false);
+        auto kit = proc->getSf2Kit();
+        juce::StringArray problems;
+        auto check = [&] (bool c, const char* what) { if (! c) problems.add (what); };
+        check (kit != nullptr, "kit built");
+        if (kit != nullptr)
+        {
+            const auto* k36 = kit->sourceForNote (36);
+            check (k36 != nullptr && k36->layers.size() == 2 && k36->layers[0].velHi == 63 && k36->layers[1].velHi == 127, "kick 2 vel layers");
+            const auto* sn = kit->sourceForNote (38);
+            check (sn != nullptr && sn->layers.size() == 1 && sn->layers[0].rr[0].mics.size() == 2
+                   && sn->layers[0].rr[0].mics[0].pan < -0.9f && sn->layers[0].rr[0].mics[1].pan > 0.9f, "snare stereo pair");
+            check (kit->sourceForNote (42) != nullptr && kit->sourceForNote (42)->exclusiveClass == 1, "hat exclusive class");
+            check (kit->sourceForNote (49) != nullptr && kit->sourceForNote (49)->layers[0].rr[0].looped, "crash loop");
+            check (kit->slotNote[0] == 36 && kit->slotNote[8] == -1 && kit->sourceForNote (75) != nullptr, "pad note mapping");
+            check (proc->slotUsesSf2 (0) && proc->slotUsesSf2 (23), "SF2 applied to all pads");
+        }
+
+        // render: soft kick, hard kick, THRU clave, open hat choked by closed hat, looped crash that must end
+        struct Ev { double t; int note, vel; };
+        const Ev evs[] = { { 0.0, 36, 40 }, { 0.6, 36, 120 }, { 1.2, 38, 110 }, { 1.8, 75, 120 },
+                           { 2.4, 46, 120 }, { 2.5, 42, 100 }, { 3.0, 49, 120 } };
+        auto st = renderToFile (*proc, 7.5, outDir.getChildFile ("sf2_test.wav"), [&] (juce::MidiBuffer& m, int64_t pos)
+        {
+            for (const auto& e : evs)
+            {
+                const auto t = (int64_t) (e.t * sr);
+                if (t >= pos && t < pos + block)
+                    m.addEvent (juce::MidiMessage::noteOn (10, e.note, (juce::uint8) e.vel), (int) (t - pos));
+            }
+        });
+        juce::AudioFormatManager fm;
+        fm.registerBasicFormats();
+        std::unique_ptr<juce::AudioFormatReader> rd (fm.createReaderFor (outDir.getChildFile ("sf2_test.wav")));
+        juce::AudioBuffer<float> a (2, (int) rd->lengthInSamples);
+        rd->read (&a, 0, a.getNumSamples(), 0, true, true);
+        auto peak = [&] (double t0, double t1) { return a.getMagnitude ((int) (t0 * sr), (int) ((t1 - t0) * sr)); };
+        auto rms = [&] (double t0, double t1) { return a.getRMSLevel (0, (int) (t0 * sr), (int) ((t1 - t0) * sr)); };
+        const float soft = peak (0.0, 0.5), hard = peak (0.6, 1.1), clave = peak (1.8, 1.9);
+        const float hatRing = rms (2.62, 2.9), hatOpen = rms (2.42, 2.49), tail = rms (6.8, 7.4), crash = rms (3.1, 3.5);
+        check (hard > soft * 2.0f, "velocity layers audible");
+        check (clave > 0.003f, "SF2 THRU note plays");
+        check (hatRing < hatOpen * 0.05f, "open hat choked");
+        check (crash > 0.001f && tail < 1.0e-4f, "looped crash plays then ends");
+        check (! st.nan, "no NaN");
+        std::cout << "sf2 test font: kick soft/hard " << juce::Decibels::gainToDecibels (soft) << "/" << juce::Decibels::gainToDecibels (hard)
+                  << " dB, thru clave " << juce::Decibels::gainToDecibels (clave) << " dB, hat ring " << juce::Decibels::gainToDecibels (hatRing)
+                  << " vs " << juce::Decibels::gainToDecibels (hatOpen) << " dB, crash tail " << juce::Decibels::gainToDecibels (tail) << " dB"
+                  << (problems.isEmpty() ? " OK" : " FAILED: " + problems.joinIntoString (", ")) << "\n";
+        if (! problems.isEmpty()) ++failures;
+
+        // state: a fresh instance re-opens the SF2 and keeps the pads on it
+        juce::MemoryBlock mb;
+        proc->getStateInformation (mb);
+        auto fresh = std::make_unique<NightshiftProcessor>();
+        fresh->setStateInformation (mb.getData(), (int) mb.getSize());
+        for (int i = 0; i < 100 && fresh->getSf2Kit() == nullptr; ++i)
+            juce::MessageManager::getInstance()->runDispatchLoopUntil (20);
+        const bool restored = fresh->getSf2Kit() != nullptr && fresh->slotUsesSf2 (0) && fresh->getSf2Kit()->presetName == "NS TEST KIT";
+        std::cout << "sf2 state restore: " << (restored ? "OK" : "FAILED") << "\n";
+        if (! restored) ++failures;
+        fresh.reset();
+    }
+
+    // 7) a real SoundFont (optional 3rd argument)
+    const juce::File realSf2 (argc > 3 ? juce::File::getCurrentWorkingDirectory().getChildFile (argv[3]) : juce::File());
+    if (realSf2.existsAsFile())
+    {
+        juce::String err;
+        if (proc->openSf2 (realSf2, err))
+        {
+            proc->selectSf2Preset (0, true, false);
+            auto kit = proc->getSf2Kit();
+            int notes = 0;
+            if (kit != nullptr)
+                for (int n = 0; n < 128; ++n) notes += kit->sourceForNote (n) != nullptr ? 1 : 0;
+            int pads = 0;
+            if (kit != nullptr)
+                for (int sl = 0; sl < ns::numSlots; ++sl) pads += kit->slotNote[(size_t) sl] >= 0 ? 1 : 0;
+            proc->selectGroove (findGroove (*proc, "altrock", "CHORUS A + FILL"), true);
+            auto st = renderToFile (*proc, 8.0, outDir.getChildFile ("demo_sf2_" + realSf2.getFileNameWithoutExtension().toLowerCase() + ".wav"));
+            proc->setParam ("g_play", 0.0f);
+            const bool ok = kit != nullptr && notes > 10 && st.peak > 0.01f && ! st.nan;
+            std::cout << "real sf2 " << realSf2.getFileName() << ": " << proc->getSf2File()->getPresets().size() << " presets, kit '"
+                      << (kit ? kit->presetName : juce::String ("-")) << "' " << notes << " notes, " << (kit ? kit->zoneCount : 0)
+                      << " zones, " << pads << "/" << ns::numSlots << " pads covered, groove peak "
+                      << juce::Decibels::gainToDecibels (st.peak) << " dB" << (ok ? " OK" : " FAILED") << "\n";
+            if (! ok) ++failures;
+        }
+        else
+        {
+            std::cout << "real sf2 open FAILED: " << err << "\n";
+            ++failures;
+        }
+    }
+    proc->applyKitPreset (0);
+
+    // 8) UI snapshots
     {
         std::unique_ptr<juce::AudioProcessorEditor> ed (proc->createEditorAndMakeActive());
         auto* e = dynamic_cast<NightshiftEditor*> (ed.get());
@@ -266,6 +392,15 @@ int main (int argc, char** argv)
             pump (190 + p * 7);
             juce::MessageManager::getInstance()->runDispatchLoopUntil (120);
             snapshot (*e, outDir.getChildFile ("ui_0" + juce::String (p + 1) + "_" + names[p] + ".png"));
+        }
+        if (proc->getSf2Kit() != nullptr)
+        {
+            proc->applySf2ToAllPads();
+            e->showPage (0);
+            e->selectPad (0);
+            pump (200);
+            juce::MessageManager::getInstance()->runDispatchLoopUntil (120);
+            snapshot (*e, outDir.getChildFile ("ui_06_kit_sf2.png"));
         }
         proc->setParam ("g_play", 0.0f);
         ed.reset();

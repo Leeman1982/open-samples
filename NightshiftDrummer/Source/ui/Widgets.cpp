@@ -41,6 +41,7 @@ void KSlot::unbind()
     setN = nullptr;
     textFn = nullptr;
     textOverride = nullptr;
+    onClick = nullptr;
     customSteps = 0;
     label = {};
     bipolar = false;
@@ -118,6 +119,7 @@ void KSlot::mouseDown (const juce::MouseEvent&)
         return;
     dragStart = getNorm();
     dragging = true;
+    moved = false;
     if (attachment != nullptr)
         attachment->beginGesture();
     if (onTouch) onTouch (label, getValueText());
@@ -128,6 +130,9 @@ void KSlot::mouseDrag (const juce::MouseEvent& e)
 {
     if (! dragging)
         return;
+    if (e.getDistanceFromDragStart() < 3 && ! moved)
+        return;
+    moved = true;
     const float dy = (float) -e.getDistanceFromDragStartY();
     const int steps = numSteps();
     float v;
@@ -149,6 +154,8 @@ void KSlot::mouseUp (const juce::MouseEvent&)
     if (dragging && attachment != nullptr)
         attachment->endGesture();
     dragging = false;
+    if (! moved && onClick)
+        onClick();
     repaint();
 }
 

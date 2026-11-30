@@ -5,7 +5,7 @@
 #include "DrumEngine.h"
 #include "GroovePlayer.h"
 
-class NightshiftProcessor : public juce::AudioProcessor
+class NightshiftProcessor : public juce::AudioProcessor, private juce::Timer
 {
 public:
     struct KitPreset
@@ -16,7 +16,7 @@ public:
     };
 
     NightshiftProcessor();
-    ~NightshiftProcessor() override = default;
+    ~NightshiftProcessor() override;
 
     void prepareToPlay (double sampleRate, int samplesPerBlock) override;
     void releaseResources() override {}
@@ -55,8 +55,19 @@ public:
     float getParam (const juce::String& id) const         { return state.getRawParameterValue (id)->load(); }
     juce::String sourceNameFor (int slot) const;
     const ns::Source* sourceFor (int slot) const;
+    bool slotUsesSf2 (int slot) const;
     int noteForSlot (int slot) const;
     void resetNoteMap();
+    int resolveSource (const juce::String& spec) const;   // "id" or "@KIT:family:n"
+
+    // SoundFont 2 (message thread)
+    bool openSf2 (const juce::File&, juce::String& error);
+    void selectSf2Preset (int presetListIndex, bool applyToAllPads, bool async = true);
+    std::shared_ptr<const ns::Sf2Kit> getSf2Kit() const;
+    const ns::Sf2File* getSf2File() const noexcept        { return sf2File.get(); }
+    int getSf2PresetIndex() const noexcept                { return sf2PresetIndex; }
+    juce::String getSf2Status() const                     { const juce::ScopedLock sl (statusLock); return sf2Status; }
+    void applySf2ToAllPads();
 
     ns::SampleLibrary library;
     ns::GrooveLibrary grooves;
@@ -76,11 +87,25 @@ private:
     juce::AudioProcessorValueTreeState::ParameterLayout createLayout();
     static ns::KitModel makeKit (const ns::SampleLibrary&);
 
+    void timerCallback() override;
+    void wantPadSounds();
+    void installSf2Kit (std::shared_ptr<const ns::Sf2Kit>, bool applyToAllPads);
+    void setSf2Status (const juce::String& s)             { const juce::ScopedLock sl (statusLock); sf2Status = s; }
+
     std::array<int, 128> gmSlot {};                          // fixed GM map used by the grooves
+    std::shared_ptr<ns::Sf2File> sf2File;
+    std::shared_ptr<const ns::Sf2Kit> sf2Current, audioKit;
+    std::vector<std::shared_ptr<const ns::Sf2Kit>> sf2Retired;
+    juce::SpinLock sf2Lock;
+    juce::CriticalSection statusLock;
+    juce::String sf2Status { "NO SF2 LOADED" };
+    int sf2PresetIndex = -1;
+    std::atomic<float>* sf2Thru = nullptr;
     juce::AbstractFifo uiFifo { 256 };
     std::array<std::pair<int, int>, 256> uiEvents {};
     std::vector<ns::GroovePlayer::Trigger> triggers;
     int kitPresetIndex = 0;
 
+    JUCE_DECLARE_WEAK_REFERENCEABLE (NightshiftProcessor)
     JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (NightshiftProcessor)
 };

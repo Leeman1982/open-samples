@@ -5,7 +5,7 @@
 namespace ns
 {
 inline constexpr const char* productName = "Nightshift 84 Drummer";
-inline constexpr const char* versionString = "0.1.0";
+inline constexpr const char* versionString = "0.2.0";
 
 enum Bus
 {
@@ -37,33 +37,34 @@ struct SlotDef
     const char* families;       // comma list of source families this pad can use
     const char* defaultSource;  // library source id
     int hatRole;                // 0 none, 1 closed, 2 pedal, 3 open (choke logic)
+    const char* sf2Notes;       // SF2 kit note for this pad, then fallbacks
 };
 
 inline constexpr SlotDef slotDefs[] = {
-    { "kick",    "KICK",     36, 35, busKick,  "kick,tom",       "cat_kick",      0 },
-    { "snare",   "SNARE",    38, -1, busSnare, "snare,perc",     "cat_snare",     0 },
-    { "rim",     "RIMSHOT",  40, -1, busSnare, "snare,perc",     "cat_rim",       0 },
-    { "xstick",  "XSTICK",   37, -1, busSnare, "snare,perc",     "cat_xstick",    0 },
-    { "clap",    "CLAP",     39, -1, busPerc,  "perc,snare",     "cat_clap",      0 },
-    { "hatcl",   "HAT CL",   42, -1, busHat,   "hat",            "cat_hat_cl",    1 },
-    { "hatpd",   "HAT PD",   44, -1, busHat,   "hat",            "cat_hat_pd",    2 },
-    { "hatop",   "HAT OP",   46, -1, busHat,   "hat",            "cat_hat_op",    3 },
-    { "tom1",    "TOM 1",    48, 50, busTom1,  "tom,perc,kick",  "cat_tom1",      0 },
-    { "tom2",    "TOM 2",    45, 47, busTom2,  "tom,perc,kick",  "cat_tom2",      0 },
-    { "tom3",    "TOM 3",    41, 43, busTom3,  "tom,perc,kick",  "cat_tom3",      0 },
-    { "crash1",  "CRASH 1",  49, -1, busOH,    "cymbal",         "cat_crash1",    0 },
-    { "crash2",  "CRASH 2",  57, -1, busOH,    "cymbal",         "cat_crash2",    0 },
-    { "ride",    "RIDE",     51, 59, busOH,    "cymbal",         "cat_ride",      0 },
-    { "bell",    "BELL",     53, -1, busOH,    "cymbal",         "cat_bell",      0 },
-    { "china",   "CHINA",    52, -1, busOH,    "cymbal",         "cat_china",     0 },
-    { "splash",  "SPLASH",   55, -1, busOH,    "cymbal",         "cat_splash",    0 },
-    { "crash3",  "CRASH 3",  28, -1, busOH,    "cymbal",         "cat_crash3",    0 },
-    { "cowbell", "COWBELL",  56, -1, busPerc,  "perc",           "linn_cowbell",  0 },
-    { "tamb",    "SHAKER",   54, -1, busPerc,  "perc",           "linn_cabasa",   0 },
-    { "congahi", "CONGA HI", 62, 63, busPerc,  "perc,tom",       "linn_conga_hi", 0 },
-    { "congalo", "CONGA LO", 64, -1, busPerc,  "perc,tom",       "linn_conga_lo", 0 },
-    { "sticks",  "STICKS",   31, -1, busPerc,  "perc",           "cat_sticks",    0 },
-    { "swell",   "SWELL",    27, -1, busOH,    "cymbal",         "swell",         0 },
+    { "kick",    "KICK",     36, 35, busKick,  "kick,tom",       "cat_kick",      0, "36,35" },
+    { "snare",   "SNARE",    38, -1, busSnare, "snare,perc",     "cat_snare",     0, "38,40" },
+    { "rim",     "RIMSHOT",  40, -1, busSnare, "snare,perc",     "cat_rim",       0, "40,38" },
+    { "xstick",  "XSTICK",   37, -1, busSnare, "snare,perc",     "cat_xstick",    0, "37" },
+    { "clap",    "CLAP",     39, -1, busPerc,  "perc,snare",     "cat_clap",      0, "39" },
+    { "hatcl",   "HAT CL",   42, -1, busHat,   "hat",            "cat_hat_cl",    1, "42" },
+    { "hatpd",   "HAT PD",   44, -1, busHat,   "hat",            "cat_hat_pd",    2, "44,42" },
+    { "hatop",   "HAT OP",   46, -1, busHat,   "hat",            "cat_hat_op",    3, "46" },
+    { "tom1",    "TOM 1",    48, 50, busTom1,  "tom,perc,kick",  "cat_tom1",      0, "48,50,47" },
+    { "tom2",    "TOM 2",    45, 47, busTom2,  "tom,perc,kick",  "cat_tom2",      0, "45,47" },
+    { "tom3",    "TOM 3",    41, 43, busTom3,  "tom,perc,kick",  "cat_tom3",      0, "41,43" },
+    { "crash1",  "CRASH 1",  49, -1, busOH,    "cymbal",         "cat_crash1",    0, "49,57" },
+    { "crash2",  "CRASH 2",  57, -1, busOH,    "cymbal",         "cat_crash2",    0, "57,49" },
+    { "ride",    "RIDE",     51, 59, busOH,    "cymbal",         "cat_ride",      0, "51,59" },
+    { "bell",    "BELL",     53, -1, busOH,    "cymbal",         "cat_bell",      0, "53,51" },
+    { "china",   "CHINA",    52, -1, busOH,    "cymbal",         "cat_china",     0, "52,49" },
+    { "splash",  "SPLASH",   55, -1, busOH,    "cymbal",         "cat_splash",    0, "55,49" },
+    { "crash3",  "CRASH 3",  28, -1, busOH,    "cymbal",         "cat_crash3",    0, "57,49" },
+    { "cowbell", "COWBELL",  56, -1, busPerc,  "perc",           "linn_cowbell",  0, "56" },
+    { "tamb",    "SHAKER",   54, -1, busPerc,  "perc",           "linn_cabasa",   0, "54,69,70" },
+    { "congahi", "CONGA HI", 62, 63, busPerc,  "perc,tom",       "linn_conga_hi", 0, "63,62" },
+    { "congalo", "CONGA LO", 64, -1, busPerc,  "perc,tom",       "linn_conga_lo", 0, "64" },
+    { "sticks",  "STICKS",   31, -1, busPerc,  "perc",           "cat_sticks",    0, "31,75,37" },
+    { "swell",   "SWELL",    27, -1, busOH,    "cymbal",         "swell",         0, "59,49" },
 };
 inline constexpr int numSlots = (int) (sizeof (slotDefs) / sizeof (slotDefs[0]));
 

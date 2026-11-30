@@ -21,6 +21,7 @@ public:
 
     std::function<juce::String()> textOverride;
     std::function<void (const juce::String&, const juce::String&)> onTouch;   // toast
+    std::function<void()> onClick;                                             // click without drag
     bool bipolar = false;
 
     juce::String getLabel() const { return label; }
@@ -53,6 +54,7 @@ private:
 
     float dragStart = 0.0f;
     bool dragging = false;
+    bool moved = false;
 };
 
 //==============================================================================

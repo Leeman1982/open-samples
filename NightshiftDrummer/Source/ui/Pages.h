@@ -39,9 +39,14 @@ public:
 
 private:
     juce::String promptText() const override;
+    void showSoundMenu();
+    void showSf2Menu();
+    void loadSf2File();
     int slot = 1;
-    LcdButton prevKit { "<" }, nextKit { ">" };
+    LcdButton prevKit { "<" }, nextKit { ">" }, sf2Button { "SF2" };
     juce::Rectangle<int> kitRow, info;
+    std::unique_ptr<juce::FileChooser> chooser;
+    int refreshTick = 0;
 };
 
 class GroovePage : public Page

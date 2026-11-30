@@ -83,7 +83,10 @@ void DrumEngine::prepare (double sr, int maxBlock)
 void DrumEngine::reset()
 {
     for (auto& v : voices)
+    {
         v.active = false;
+        v.kitRef.reset();
+    }
     room.reset();
     comp.reset();
     ageLP.reset();
@@ -99,12 +102,66 @@ void DrumEngine::chokeSlot (int slot, float ms)
             v.chokeStep = juce::jmax (v.chokeStep, step);
 }
 
+DrumEngine::Voice& DrumEngine::allocate (int slot)
+{
+    // per-pad polyphony cap
+    if (slot >= 0)
+    {
+        int count = 0;
+        Voice* oldest = nullptr;
+        for (auto& v : voices)
+            if (v.active && v.slot == slot && v.chokeStep <= 0.0f)
+            {
+                ++count;
+                if (oldest == nullptr || v.order < oldest->order)
+                    oldest = &v;
+            }
+        if (count >= maxVoicesPerSlot && oldest != nullptr)
+            oldest->chokeStep = 1.0f / (float) (sampleRate * 0.012);
+    }
+
+    for (auto& v : voices)
+        if (! v.active)
+            return v;
+    Voice* target = &voices[0];
+    for (auto& v : voices)
+        if (v.order < target->order)
+            target = &v;
+    return *target;
+}
+
 void DrumEngine::trigger (int slot, int velocity, int offset)
 {
     if (slot < 0 || slot >= numSlots || velocity <= 0)
         return;
 
-    // hi-hat: closed / pedal / chick cut the open hat, a new open hat cuts the last one
+    const auto& prm = sp[(size_t) slot];
+    const int choice = (int) p (prm.src);
+    const Source* src = nullptr;
+    std::shared_ptr<const Sf2Kit> kitRef;
+    if (kit.isSf2 (slot, choice))
+    {
+        if (sf2 == nullptr)
+            return;
+        src = sf2->sourceForSlot (slot);
+        kitRef = sf2;
+    }
+    else
+    {
+        const int si = kit.sourceFor (slot, choice);
+        if (si < 0)
+            return;
+        src = &library.getSource (si);
+        if (! src->ready.load (std::memory_order_acquire))
+        {
+            library.want (si);
+            return;
+        }
+    }
+    if (src == nullptr || src->layers.empty())
+        return;
+
+    // hi-hat: closed / pedal cut the open hat, a new open hat cuts the last one
     const int role = slotDefs[slot].hatRole;
     if (role == 1 || role == 2)
         for (int s = 0; s < numSlots; ++s)
@@ -113,42 +170,36 @@ void DrumEngine::trigger (int slot, int velocity, int offset)
     if (role == 3)
         chokeSlot (slot, 45.0f);
 
-    // per-pad polyphony cap
-    int count = 0;
-    Voice* oldest = nullptr;
-    for (auto& v : voices)
-        if (v.active && v.slot == slot && v.chokeStep <= 0.0f)
-        {
-            ++count;
-            if (oldest == nullptr || v.order < oldest->order)
-                oldest = &v;
-        }
-    if (count >= maxVoicesPerSlot && oldest != nullptr)
-        oldest->chokeStep = 1.0f / (float) (sampleRate * 0.012);
-
-    Voice* target = nullptr;
-    for (auto& v : voices)
-        if (! v.active) { target = &v; break; }
-    if (target == nullptr)
-    {
-        for (auto& v : voices)
-            if (target == nullptr || v.order < target->order)
-                target = &v;
-    }
-    startVoice (*target, slot, velocity, offset);
+    Setup st;
+    st.levelDb = p (prm.lvl);
+    st.pan = p (prm.pan);
+    st.tune = p (prm.tune);
+    st.decay = p (prm.dcy);
+    st.velSens = p (prm.vel);
+    st.vary = p (prm.vary);
+    launch (allocate (slot), *src, std::move (kitRef), slot, slotDefs[slot].bus, st, velocity, offset);
 }
 
-void DrumEngine::startVoice (Voice& v, int slot, int velocity, int offset)
+void DrumEngine::triggerSf2Note (int note, int velocity, int offset)
 {
-    const auto& prm = sp[(size_t) slot];
-    const int si = kit.sourceFor (slot, (int) p (prm.src));
-    if (si < 0)
+    if (sf2 == nullptr || velocity <= 0)
         return;
-    const Source& src = library.getSource (si);
-    if (! src.ready.load (std::memory_order_acquire) || src.layers.empty())
+    const Source* src = sf2->sourceForNote (note);
+    if (src == nullptr || src->layers.empty())
         return;
+    launch (allocate (-1), *src, sf2, -1, busPerc, Setup(), velocity, offset);
+}
 
-    // velocity curve (SYSTEM page)
+void DrumEngine::launch (Voice& v, const Source& src, std::shared_ptr<const Sf2Kit> kitRef, int slot, int bus,
+                         const Setup& st, int velocity, int offset)
+{
+    // SF2 exclusive classes (e.g. hi-hat groups inside a SoundFont kit)
+    if (src.exclusiveClass > 0)
+        for (auto& o : voices)
+            if (o.active && o.src != nullptr && o.src->exclusiveClass == src.exclusiveClass
+                && o.kitRef != nullptr && o.kitRef.get() == kitRef.get() && o.src != &src)
+                o.chokeStep = juce::jmax (o.chokeStep, 1.0f / (float) (sampleRate * 0.02));
+
     const float curve = p (velCurve);
     const float v01 = std::pow (juce::jlimit (1, 127, velocity) / 127.0f, curve);
     const int vel = juce::jlimit (1, 127, (int) std::round (v01 * 127.0f));
@@ -160,58 +211,45 @@ void DrumEngine::startVoice (Voice& v, int slot, int velocity, int offset)
     if (layer.rr.empty())
         return;
 
-    int& rr = rrCounters[(size_t) si];
+    int& rr = src.index >= 0 ? rrCounters[(size_t) src.index] : sf2RR[(size_t) juce::jlimit (0, 127, src.note)];
     const Hit& hit = layer.rr[(size_t) (rr++ % (int) layer.rr.size())];
-    if (hit.mics.empty() || hit.length < 4)
+    if (hit.mics.empty() || hit.lengthSec <= 0.0)
         return;
 
     const bool layered = src.layers.size() > 1;
-    const float sens = p (prm.vel);
-    const float vary = p (prm.vary) * p (humanSound);
+    const float vary = st.vary * p (humanSound);
 
     // Single-layer samples get dynamics from gain + a velocity-tracked low-pass (soft hits are darker).
-    // Multi-layer samples already change timbre, so only a gentle gain curve within the layer.
-    const float velGain = std::pow (v01, (layered ? 0.6f : 1.7f) * sens);
+    const float velGain = std::pow (v01, (layered ? 0.6f : 1.7f) * st.velSens);
     const float rrGain = juce::Decibels::decibelsToGain ((random.nextFloat() * 2.0f - 1.0f) * 1.5f * vary);
 
+    v = Voice();
     v.active = true;
     v.slot = slot;
+    v.bus = bus;
     v.src = &src;
     v.hit = &hit;
-    v.pos = 0.0;
+    v.kitRef = std::move (kitRef);
     v.delay = juce::jmax (0, offset);
-    v.gain = src.gain * velGain * rrGain * juce::Decibels::decibelsToGain (p (prm.lvl), -60.0f);
-    v.choke = 1.0f;
-    v.chokeStep = 0.0f;
+    v.gain = src.gain * velGain * rrGain * juce::Decibels::decibelsToGain (st.levelDb, -60.0f);
+    v.pan = st.pan;
     v.order = ++voiceCounter;
-    std::fill (std::begin (v.lpState), std::end (v.lpState), 0.0f);
 
-    const float semis = src.tune + p (prm.tune) + (random.nextFloat() * 2.0f - 1.0f) * 0.18f * vary;
-    v.inc = (library.getNativeRate() / sampleRate) * std::pow (2.0, semis / 12.0);
+    const float semis = src.tune + st.tune + (random.nextFloat() * 2.0f - 1.0f) * 0.18f * vary;
+    v.rate = std::pow (2.0, semis / 12.0) / sampleRate;
 
     float cutoff = 20000.0f;
     if (! layered)
-        cutoff = juce::jlimit (1400.0f, 20000.0f, 20000.0f * std::pow (v01, 1.3f * sens)
+        cutoff = juce::jlimit (1400.0f, 20000.0f, 20000.0f * std::pow (v01, 1.3f * st.velSens)
                                                     * (1.0f + (random.nextFloat() - 0.5f) * 0.2f * vary));
     v.lpCoef = cutoff >= 19000.0f ? 1.0f
                                   : 1.0f - std::exp (-juce::MathConstants<float>::twoPi * cutoff / (float) sampleRate);
 
-    const float pan = p (prm.pan);
-    const float theta = (pan + 1.0f) * juce::MathConstants<float>::pi * 0.25f;
-    v.panL = std::cos (theta) * juce::MathConstants<float>::sqrt2;
-    v.panR = std::sin (theta) * juce::MathConstants<float>::sqrt2;
+    const double len = hit.lengthSec;
+    const double d = st.decay;
+    v.fadeStart = d >= 0.995 ? 1.0e12 : len * d * d;
+    v.fadeLen = d >= 0.995 ? 1.0 : juce::jmax (0.02, len * 0.1 * d);
 
-    const float d = p (prm.dcy);
-    if (d >= 0.995f)
-    {
-        v.fadeStart = 1.0e12;
-        v.fadeLen = 1.0;
-    }
-    else
-    {
-        v.fadeStart = hit.length * d * d;
-        v.fadeLen = juce::jmax (0.02 * library.getNativeRate(), hit.length * 0.1 * d);
-    }
 }
 
 static inline float hermite (const float* d, int len, double pos) noexcept
@@ -241,8 +279,8 @@ void DrumEngine::renderVoice (Voice& v, int numSamples)
     v.delay = 0;
     const int n = numSamples - start;
     const Hit& hit = *v.hit;
+    const double endSec = hit.lengthSec;
 
-    // per-sample envelope (choke + decay) shared by every mic channel
     float env[2048];
     int done = 0;
     while (done < n)
@@ -251,46 +289,65 @@ void DrumEngine::renderVoice (Voice& v, int numSamples)
         bool finished = false;
         for (int i = 0; i < chunk; ++i)
         {
-            const double pos = v.pos + (double) (done + i) * v.inc;
+            const double t = v.pos + (double) (done + i) * v.rate;
             float e = v.choke;
             if (v.chokeStep > 0.0f)
             {
                 e = v.choke - v.chokeStep * (float) (done + i);
                 if (e <= 0.0f) { e = 0.0f; finished = true; }
             }
-            if (pos > v.fadeStart)
+            if (t > v.fadeStart)
             {
-                const float f = 1.0f - (float) ((pos - v.fadeStart) / v.fadeLen);
-                if (f <= 0.0f) { finished = true; }
+                const float f = 1.0f - (float) ((t - v.fadeStart) / v.fadeLen);
+                if (f <= 0.0f) finished = true;
                 e *= juce::jmax (0.0f, f);
             }
+            if (t >= endSec)
+            {
+                e = 0.0f;
+                finished = true;
+            }
+            if (hit.hasEnv)
+                e *= hit.envelope (v.elapsed + (double) (done + i) / sampleRate);
             env[i] = e * v.gain;
         }
 
         int stateIdx = 0;
-        const int slotBus = slotDefs[v.slot].bus;
         for (const auto& m : hit.mics)
         {
-            const int bus = busForMic (m.mic, slotBus);
-            const int nch = m.audio.getNumChannels();
-            const int len = m.audio.getNumSamples();
+            const auto& buf = *m.audio;
+            const int bus = busForMic (m.mic, v.bus);
+            const int nch = buf.getNumChannels();
+            const int len = buf.getNumSamples();
+            const double step = m.pitchedRate();
+            const bool loop = m.loopEnd > m.loopStart + 4 && m.loopEnd <= len;
+            const double loopLen = loop ? (double) (m.loopEnd - m.loopStart) : 1.0;
             float* outL = busBuffers.getWritePointer (bus * 2, start + done);
             float* outR = busBuffers.getWritePointer (bus * 2 + 1, start + done);
 
+            const float pan = juce::jlimit (-1.0f, 1.0f, v.pan + (m.hasPan ? m.pan : 0.0f));
+            const float theta = (pan + 1.0f) * juce::MathConstants<float>::pi * 0.25f;
+            const float cl = std::cos (theta) * juce::MathConstants<float>::sqrt2;
+            const float cr = std::sin (theta) * juce::MathConstants<float>::sqrt2;
+            const float monoL = cl * m.gain, monoR = cr * m.gain;                     // constant power (mono)
+            const float balL = juce::jmin (1.0f, cl * cl) * m.gain;                  // balance law (stereo)
+            const float balR = juce::jmin (1.0f, cr * cr) * m.gain;
+
             for (int ch = 0; ch < juce::jmin (2, nch); ++ch)
             {
-                const float* data = m.audio.getReadPointer (ch);
-                float& lp = v.lpState[juce::jmin (23, stateIdx++)];
+                const float* data = buf.getReadPointer (ch);
+                float& lp = v.lpState[juce::jmin (31, stateIdx++)];
                 float gl, gr;
-                if (nch == 1)  { gl = v.panL; gr = v.panR; }
-                else           { gl = ch == 0 ? juce::jmin (1.0f, v.panL * v.panL) : 0.0f;   // balance law for stereo
-                                 gr = ch == 1 ? juce::jmin (1.0f, v.panR * v.panR) : 0.0f; }
+                if (nch == 1) { gl = monoL; gr = monoR; }
+                else          { gl = ch == 0 ? balL : 0.0f; gr = ch == 1 ? balR : 0.0f; }
                 for (int i = 0; i < chunk; ++i)
                 {
-                    const double pos = v.pos + (double) (done + i) * v.inc;
-                    if (pos >= (double) (len - 1))
+                    double idx = (v.pos + (double) (done + i) * v.rate) * step;
+                    if (loop && idx >= (double) m.loopEnd)
+                        idx = (double) m.loopStart + std::fmod (idx - (double) m.loopStart, loopLen);
+                    if (idx >= (double) (len - 1))
                         break;
-                    float x = hermite (data, len, pos);
+                    float x = hermite (data, len, idx);
                     lp += v.lpCoef * (x - lp);
                     x = lp * env[i];
                     outL[i] += x * gl;
@@ -303,15 +360,20 @@ void DrumEngine::renderVoice (Voice& v, int numSamples)
         if (finished)
         {
             v.active = false;
+            v.kitRef.reset();
             return;
         }
     }
 
-    v.pos += (double) n * v.inc;
+    v.pos += (double) n * v.rate;
+    v.elapsed += (double) n / sampleRate;
     if (v.chokeStep > 0.0f)
         v.choke -= v.chokeStep * (float) n;
-    if (v.pos >= (double) (hit.length - 1) || v.choke <= 0.0f)
+    if (v.pos >= endSec || v.choke <= 0.0f)
+    {
         v.active = false;
+        v.kitRef.reset();
+    }
 }
 
 //==============================================================================
@@ -323,6 +385,14 @@ void DrumEngine::render (juce::AudioBuffer<float>& main, std::array<juce::AudioB
         roomIn.setSize (2, n, false, false, true);
     }
     busBuffers.clear (0, n);
+
+    // make sure every sound currently on a pad gets decoded (lazy loading)
+    for (int sl = 0; sl < numSlots; ++sl)
+    {
+        const int choice = (int) p (sp[(size_t) sl].src);
+        if (! kit.isSf2 (sl, choice))
+            library.want (kit.sourceFor (sl, choice));
+    }
 
     int count = 0;
     for (auto& v : voices)
