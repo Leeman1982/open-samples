@@ -1,0 +1,35 @@
+NIGHTSHIFT 84 DRUMMER  v0.2  -  macOS (Apple Silicon + Intel)
+==============================================================
+
+WHAT'S IN HERE
+  Nightshift 84 Drummer.vst3       VST3 plugin (Ableton, Cubase, Reaper, Bitwig, Studio One, FL...)
+  Nightshift 84 Drummer.component  Audio Unit (Logic Pro, GarageBand, MainStage, Ableton...)
+  Nightshift 84 Drummer.app        Standalone app (no DAW needed)
+
+INSTALL
+1. Unzip.
+2. Copy the plugin(s) you need:
+     .vst3       ->  ~/Library/Audio/Plug-Ins/VST3/
+     .component  ->  ~/Library/Audio/Plug-Ins/Components/
+   (In Finder press Cmd+Shift+G and paste the folder path. Create the folder if missing.)
+3. IMPORTANT - this build is not notarized by Apple, so macOS blocks it
+   ("damaged" / "can't be opened" / plugin missing in the DAW). Open Terminal and run:
+
+     xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/"Nightshift 84 Drummer.vst3"
+     xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/Components/"Nightshift 84 Drummer.component"
+
+   For the standalone app: right-click it > Open > Open (first launch only),
+   or run the same xattr command on the .app.
+4. Restart the DAW / rescan plugins. Logic: Settings > Plug-in Manager > Reset & Rescan.
+
+USE
+- GROOVE page: pick a style + groove, PLAY jams along with the DAW, drag DRAG MIDI onto a track.
+- KIT page: click pads to hear them, K1 SOUND picks samples, < > switches 14 kits,
+  SF2 button loads a SoundFont (.sf2) drum kit.
+- General MIDI drum map (C1 = kick, D1 = snare, F#1 = closed hat...).
+
+NOTES
+- macOS 10.13 or newer. Free/personal build, ad-hoc signed (not Developer ID).
+- Samples: Open Samples library - free to use in music, not for resale.
+- Built with JUCE (AGPLv3). Source code:
+  https://github.com/Leeman1982/open-samples/tree/nightshift-drummer-v0.2/NightshiftDrummer

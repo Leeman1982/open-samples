@@ -15,6 +15,9 @@ jobs:
         include:
           - { os: windows-latest, name: windows }
           - { os: macos-latest,   name: macos }
+          # second macOS job on an Intel runner: Apple-silicon runners have repeatedly
+          # been unavailable; both jobs produce the same universal (arm64 + x86_64) build
+          - { os: macos-15-intel, name: macos-intel-runner }
           - { os: ubuntu-24.04,   name: linux }
     runs-on: ${{ matrix.os }}
 
@@ -65,14 +68,34 @@ jobs:
           codesign --force --deep -s - "AU/Nightshift 84 Drummer.component"
           codesign --force --deep -s - "Standalone/Nightshift 84 Drummer.app"
 
+      - name: Check universal binary + validate Audio Unit
+        if: runner.os == 'macOS'
+        continue-on-error: true
+        run: |
+          R=build/NightshiftDrummer_artefacts/Release
+          lipo -archs "$R/VST3/Nightshift 84 Drummer.vst3/Contents/MacOS/Nightshift 84 Drummer"
+          lipo -archs "$R/AU/Nightshift 84 Drummer.component/Contents/MacOS/Nightshift 84 Drummer"
+          mkdir -p ~/Library/Audio/Plug-Ins/Components
+          cp -R "$R/AU/Nightshift 84 Drummer.component" ~/Library/Audio/Plug-Ins/Components/
+          killall -9 AudioComponentRegistrar 2>/dev/null || true
+          auval -v aumu Ns84 Nsft
+
       - name: Package
         shell: bash
         run: |
           mkdir -p dist
           R=build/NightshiftDrummer_artefacts/Release
-          cp -R "$R/VST3/Nightshift 84 Drummer.vst3" dist/
-          if [ -d "$R/AU" ]; then cp -R "$R/AU/Nightshift 84 Drummer.component" dist/; fi
-          mkdir -p dist/Standalone && cp -R "$R/Standalone/." dist/Standalone/
+          if [ "$RUNNER_OS" = "macOS" ]; then
+            # ditto keeps permissions, symlinks and signatures (artifact upload would drop them)
+            mkdir -p mac && cp -R "$R/VST3/Nightshift 84 Drummer.vst3" "$R/AU/Nightshift 84 Drummer.component" \
+              "$R/Standalone/Nightshift 84 Drummer.app" mac/
+            cp NightshiftDrummer/packaging/INSTALL-mac.txt mac/INSTALL.txt
+            ditto -c -k --sequesterRsrc mac "dist/Nightshift84-Drummer-v0.2-macOS.zip"
+          else
+            cp -R "$R/VST3/Nightshift 84 Drummer.vst3" dist/
+            mkdir -p dist/Standalone && cp -R "$R/Standalone/." dist/Standalone/
+            if [ "$RUNNER_OS" = "Windows" ]; then cp NightshiftDrummer/packaging/INSTALL-windows.txt dist/INSTALL.txt; fi
+          fi
           cp NightshiftDrummer/README.md dist/
 
       - uses: actions/upload-artifact@v4
